@@ -116,3 +116,9 @@ The previous Formula of Everything engineering site is preserved in Git branch `
 Run `python3 scripts/character_portraits.py --csv portrait-audit.csv` to list portrait coverage across anime, film, and television profiles. Without `--apply`, it only audits the pages. The report counts pages, not distinct characters; several series have both a short profile and a longer dossier.
 
 Use `--apply` to add portraits from existing repository artwork where the series and character match. It leaves existing portraits in place and does not guess on ambiguous or missing artwork. Review any new asset's character, source, and reuse rights before adding it to this repository.
+
+### Generated fan illustrations
+
+When reusable artwork is unavailable, approved illustrations can be stored under `assets/characters/fan-illustrations/<series>/`. Register their relative paths in `assets/characters/generated-portraits.json` under the series slug and exact profile slug. Map alternate profile slugs to the same image only after confirming they depict the same character. The script labels these images as **AI-generated fan illustrations**, not official artwork. Existing verified images take priority, and no third-party image needs to load when opening a profile.
+
+For the first Bleach set, the [official character guide](https://bleach-anime.com/en/character/) served as an identity reference; its artwork was not copied into this repository.

@@ -16,6 +16,12 @@
   object-fit: contain;
   background: var(--bg, #080b13);
 }
+.archive-character-portrait[data-fan-illustration] {
+  width: min(100%, 21rem);
+}
+.archive-character-portrait[data-fan-illustration] img {
+  aspect-ratio: auto;
+}
 .archive-character-portrait figcaption {
   padding: .55rem .7rem;
   color: var(--muted, #a4b4bc);

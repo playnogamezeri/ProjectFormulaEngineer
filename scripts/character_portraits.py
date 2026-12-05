@@ -3,6 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 import csv
 from html import escape, unescape
+import json
 import os
 from pathlib import Path
 import re
@@ -11,11 +12,12 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'assets' / 'characters'
+MANIFEST = ASSETS / 'generated-portraits.json'
 CSS = ROOT / 'assets' / 'character-portrait.css'
 SCOPES = {'anime': 'universes/characters', 'film': 'characters', 'television': 'television/characters'}
 IMAGE = re.compile(r'<img\b[^>]*?\bsrc\s*=\s*["\']([^"\']+)["\'][^>]*>', re.I)
 HEADING = re.compile(r'<h1\b[^>]*>(.*?)</h1\s*>', re.I | re.S)
-BLEACH_SLOT = re.compile(r'<div class="portrait">[^<]*(?:<br\s*/?>[^<]*)*ARTWORK NOT YET ATTACHED</div>\s*<p class="note">The portrait slot is intentionally marked; no image is being represented as uploaded\.</p>', re.I)
+BLEACH_SLOT = re.compile(r'<div class="portrait">[^<]*(?:<br\s*/?>[^<]*)*ARTWORK NOT YET ATTACHED</div>\s*<p class="note">(?:The portrait slot is intentionally marked; no image is being represented as uploaded|Portrait slot retained until (?:an|a verified) image asset is attached to the repository)\.</p>', re.I)
 
 # No fuzzy matches: short names and reused names can point to different characters.
 # Each exception is qualified by series, and has an explicitly selected asset.
@@ -65,10 +67,14 @@ def relative(page, path):
 
 def render(page, body, heading, asset, name):
     src = escape(relative(page, asset), quote=True)
-    figure = (f'<figure class="archive-character-portrait" data-character-portrait>'
+    generated = asset.is_relative_to(ASSETS / 'fan-illustrations')
+    attrs = ' data-fan-illustration' if generated else ''
+    dimensions = 'width="500" height="330"' if generated else 'width="240" height="320"'
+    caption = f'{escape(name)} · AI-generated fan illustration' if generated else escape(name)
+    figure = (f'<figure class="archive-character-portrait" data-character-portrait{attrs}>'
               f'<img src="{src}" alt="{escape(name, quote=True)} character portrait" '
-              'width="240" height="320" decoding="async">'
-              f'<figcaption>{escape(name)}</figcaption></figure>')
+              f'{dimensions} decoding="async">'
+              f'<figcaption>{caption}</figcaption></figure>')
     if BLEACH_SLOT.search(body):
         body = BLEACH_SLOT.sub(lambda _: figure, body, count=1)
     else:
@@ -77,6 +83,14 @@ def render(page, body, heading, asset, name):
     return re.sub(r'</head\s*>', lambda m: link + m[0], body, count=1, flags=re.I)
 
 def audit(apply):
+    manifest = json.loads(MANIFEST.read_text(encoding='utf-8')) if MANIFEST.exists() else {}
+    approved = {}
+    for series, records in manifest.items():
+        for key, path in records.items():
+            asset = (ASSETS / path).resolve()
+            if not asset.is_relative_to(ASSETS / 'fan-illustrations') or not asset.is_file():
+                raise ValueError(f'Missing or invalid fan illustration: {path}')
+            approved[series, key] = asset
     pages = []
     used = defaultdict(set)
     for scope, directory in SCOPES.items():
@@ -112,6 +126,8 @@ def audit(apply):
                     asset = matches[0]
             elif series == 'dragon-ball-z' and key in {'goku', 'gohan', 'vegeta', 'piccolo'} and (ASSETS/(key+'.svg')).is_file():
                 asset = ASSETS/(key+'.svg')
+            if not asset and not exact:
+                asset = approved.get((series, key))
             if asset and re.search(r'</head\s*>',body,re.I):
                 status = 'added' if apply else 'available'
                 if apply:
