@@ -83,15 +83,40 @@ def render(page, body, heading, asset, name):
     link = f'<link rel="stylesheet" href="{relative(page, CSS)}" data-portrait-styles>'
     return re.sub(r'</head\s*>', lambda m: link + m[0], body, count=1, flags=re.I)
 
+def anime_asset(series, key):
+    if (p := ALIASES.get((series, key))) and (ASSETS / p).is_file():
+        return ASSETS / p
+    if series == 'attack-on-titan' and key in AOT and (ASSETS / (key+'.jpg')).is_file():
+        return ASSETS / (key+'.jpg')
+    if series == 'beelzebub' and (ASSETS / (key+'.jpg')).is_file() and (ASSETS / ('beelzebub-'+key+'.svg')).is_file():
+        return ASSETS / (key+'.jpg')
+    if series == 'black-clover':
+        matches = [p for ext in ('.png','.jpg','.webp') if (p := ASSETS/'Portraits'/(key+ext)).is_file()]
+        if len(matches) == 1:
+            return matches[0]
+    if series == 'dragon-ball-z' and key in {'goku', 'gohan', 'vegeta', 'piccolo'} and (ASSETS/(key+'.svg')).is_file():
+        return ASSETS/(key+'.svg')
+    return None
+
 def audit(apply):
     manifest = json.loads(MANIFEST.read_text(encoding='utf-8')) if MANIFEST.exists() else {}
     approved = {}
-    for series, records in manifest.items():
+    for group, records in manifest.items():
+        scope, sep, series = group.partition('/')
+        if not sep:
+            scope, series = 'anime', scope  # Legacy anime-only manifest keys.
+        if scope not in SCOPES or not series or slug(series) != series:
+            raise ValueError(f'Invalid portrait group: {group}')
         for key, path in records.items():
+            if slug(key) != key:
+                raise ValueError(f'Invalid profile slug: {key}')
             asset = (ASSETS / path).resolve()
             if not asset.is_relative_to(ASSETS / 'fan-illustrations') or not asset.is_file():
                 raise ValueError(f'Missing or invalid fan illustration: {path}')
-            approved[series, key] = asset
+            qualified = scope, series, key
+            if qualified in approved:
+                raise ValueError(f'Duplicate portrait mapping: {group}/{key}')
+            approved[qualified] = asset
     pages = []
     used = defaultdict(set)
     for scope, directory in SCOPES.items():
@@ -104,31 +129,23 @@ def audit(apply):
             series, key = names(page) if scope == 'anime' else (page.parent.name, slug(page.stem))
             tags = IMAGE.findall(body)
             found = next((a for v in tags if (a := local_asset(page, v))), None)
-            if found and scope == 'anime':
-                used[series, key].add(found)
+            if found:
+                used[scope, series, key].add(found)
             pages.append((scope, series, key, page, body, title, name, tags, found))
     rows = []
     for scope, series, key, page, body, title, name, tags, found in pages:
         asset = found
         status = 'present' if found else 'needs-review' if tags else 'missing'
-        if status == 'missing' and scope == 'anime' and series:
-            exact = used[series, key]
+        if status == 'missing' and series:
+            qualified = scope, series, key
+            exact = used[qualified]
             if len(exact) == 1:
                 asset = next(iter(exact))
-            elif (p := ALIASES.get((series, key))) and (ASSETS / p).is_file():
-                asset = ASSETS / p
-            elif series == 'attack-on-titan' and key in AOT and (ASSETS / (key+'.jpg')).is_file():
-                asset = ASSETS / (key+'.jpg')
-            elif series == 'beelzebub' and (ASSETS / (key+'.jpg')).is_file() and (ASSETS / ('beelzebub-'+key+'.svg')).is_file():
-                asset = ASSETS / (key+'.jpg')
-            elif series == 'black-clover' and not exact:
-                matches = [p for ext in ('.png','.jpg','.webp') if (p := ASSETS/'Portraits'/(key+ext)).is_file()]
-                if len(matches) == 1:
-                    asset = matches[0]
-            elif series == 'dragon-ball-z' and key in {'goku', 'gohan', 'vegeta', 'piccolo'} and (ASSETS/(key+'.svg')).is_file():
-                asset = ASSETS/(key+'.svg')
-            if not asset and not exact:
-                asset = approved.get((series, key))
+            if not exact:
+                if scope == 'anime':
+                    asset = anime_asset(series, key)
+                if not asset:
+                    asset = approved.get(qualified)
             if asset and re.search(r'</head\s*>',body,re.I):
                 status = 'added' if apply else 'available'
                 if apply:
