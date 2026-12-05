@@ -17,7 +17,7 @@ CSS = ROOT / 'assets' / 'character-portrait.css'
 SCOPES = {'anime': 'universes/characters', 'film': 'characters', 'television': 'television/characters'}
 IMAGE = re.compile(r'<img\b[^>]*?\bsrc\s*=\s*["\']([^"\']+)["\'][^>]*>', re.I)
 HEADING = re.compile(r'<h1\b[^>]*>(.*?)</h1\s*>', re.I | re.S)
-BLEACH_SLOT = re.compile(r'<div class="portrait">[^<]*(?:<br\s*/?>[^<]*)*ARTWORK NOT YET ATTACHED</div>\s*<p class="note">(?:The portrait slot is intentionally marked; no image is being represented as uploaded|Portrait slot retained until (?:an|a verified) image asset is attached to the repository)\.</p>', re.I)
+BLEACH_SLOT = re.compile(r'<div class="portrait">[^<]*(?:<br\s*/?>[^<]*)*ARTWORK NOT YET ATTACHED</div>(?:\s*<p class="note">(?:The portrait slot is intentionally marked; no image is being represented as uploaded|Portrait slot retained until (?:an|a verified) image asset is attached to the repository)\.</p>)?', re.I)
 
 # No fuzzy matches: short names and reused names can point to different characters.
 # Each exception is qualified by series, and has an explicitly selected asset.
@@ -26,6 +26,7 @@ ALIASES = {
     ('bleach', 'rukia-kuchiki'): 'rukia.svg',
     ('bleach', 'orihime-inoue'): 'orihime.svg',
     ('bleach', 'uryu-ishida'): 'uryu.svg',
+    ('bleach', 'ury-ishida'): 'uryu.svg',
     ('naruto', 'naruto-uzumaki'): 'naruto.svg',
     ('naruto', 'sasuke-uchiha'): 'sasuke.svg',
     ('naruto', 'sakura-haruno'): 'sakura.svg',
