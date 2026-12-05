@@ -110,3 +110,9 @@ Open `index.html` in a modern browser. The current site is primarily static and 
 ## Archive
 
 The previous Formula of Everything engineering site is preserved in Git branch `archive/formula-engineer-2026-11-15`.
+
+## Character portrait coverage
+
+Run `python3 scripts/character_portraits.py --csv portrait-audit.csv` to list portrait coverage across anime, film, and television profiles. Without `--apply`, it only audits the pages. The report counts pages, not distinct characters; several series have both a short profile and a longer dossier.
+
+Use `--apply` to add portraits from existing repository artwork where the series and character match. It leaves existing portraits in place and does not guess on ambiguous or missing artwork. Review any new asset's character, source, and reuse rights before adding it to this repository.
