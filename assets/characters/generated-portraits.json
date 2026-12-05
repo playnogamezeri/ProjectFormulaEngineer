@@ -123,5 +123,67 @@
     "yuzu-kurosaki": "fan-illustrations/anime/bleach/yuzu-kurosaki.webp",
     "yylfordt-granz": "fan-illustrations/anime/bleach/yylfordt-granz.webp",
     "zommari-rureaux": "fan-illustrations/anime/bleach/zommari-rureaux.webp"
+  },
+  "anime/code-geass": {
+    "c-c": "fan-illustrations/anime/code-geass/c-c.webp",
+    "charles-zi-britannia": "fan-illustrations/anime/code-geass/charles-zi-britannia.webp",
+    "cornelia-li-britannia": "fan-illustrations/anime/code-geass/cornelia-li-britannia.webp",
+    "euphemia-li-britannia": "fan-illustrations/anime/code-geass/euphemia-li-britannia.webp",
+    "jeremiah-gottwald": "fan-illustrations/anime/code-geass/jeremiah-gottwald.webp",
+    "kallen-kouzuki": "fan-illustrations/anime/code-geass/kallen-kouzuki.webp",
+    "lelouch-vi-britannia": "fan-illustrations/anime/code-geass/lelouch-vi-britannia.webp",
+    "nunnally-vi-britannia": "fan-illustrations/anime/code-geass/nunnally-vi-britannia.webp",
+    "schneizel-el-britannia": "fan-illustrations/anime/code-geass/schneizel-el-britannia.webp",
+    "suzaku-kururugi": "fan-illustrations/anime/code-geass/suzaku-kururugi.webp"
+  },
+  "anime/cowboy-bebop": {
+    "edward-wong": "fan-illustrations/anime/cowboy-bebop/edward-wong.webp",
+    "ein": "fan-illustrations/anime/cowboy-bebop/ein.webp",
+    "electra-ovirowa": "fan-illustrations/anime/cowboy-bebop/electra-ovirowa.webp",
+    "faye-valentine": "fan-illustrations/anime/cowboy-bebop/faye-valentine.webp",
+    "gren-eckener": "fan-illustrations/anime/cowboy-bebop/gren-eckener.webp",
+    "jet-black": "fan-illustrations/anime/cowboy-bebop/jet-black.webp",
+    "julia": "fan-illustrations/anime/cowboy-bebop/julia.webp",
+    "spike-spiegel": "fan-illustrations/anime/cowboy-bebop/spike-spiegel.webp",
+    "vicious": "fan-illustrations/anime/cowboy-bebop/vicious.webp",
+    "vincent-volaju": "fan-illustrations/anime/cowboy-bebop/vincent-volaju.webp"
+  },
+  "anime/death-note": {
+    "l-lawliet": "fan-illustrations/anime/death-note/l-lawliet.webp",
+    "light-yagami": "fan-illustrations/anime/death-note/light-yagami.webp",
+    "mello-mihael-keehl": "fan-illustrations/anime/death-note/mello-mihael-keehl.webp",
+    "misa-amane": "fan-illustrations/anime/death-note/misa-amane.webp",
+    "near-nate-river": "fan-illustrations/anime/death-note/near-nate-river.webp",
+    "rem": "fan-illustrations/anime/death-note/rem.webp",
+    "ryuk": "fan-illustrations/anime/death-note/ryuk.webp",
+    "soichiro-yagami": "fan-illustrations/anime/death-note/soichiro-yagami.webp",
+    "teru-mikami": "fan-illustrations/anime/death-note/teru-mikami.webp",
+    "touta-matsuda": "fan-illustrations/anime/death-note/touta-matsuda.webp"
+  },
+  "anime/naruto": {
+    "itachi-uchiha": "fan-illustrations/anime/naruto/itachi-uchiha.webp",
+    "jiraiya": "fan-illustrations/anime/naruto/jiraiya.webp",
+    "madara-uchiha": "fan-illustrations/anime/naruto/madara-uchiha.webp",
+    "nagato-pain": "fan-illustrations/anime/naruto/nagato-pain.webp",
+    "obito-uchiha": "fan-illustrations/anime/naruto/obito-uchiha.webp",
+    "orochimaru": "fan-illustrations/anime/naruto/orochimaru.webp"
+  },
+  "film/war-for-the-planet-of-the-apes": {
+    "bad-ape": "fan-illustrations/film/war-for-the-planet-of-the-apes/bad-ape.webp",
+    "caesar": "fan-illustrations/film/war-for-the-planet-of-the-apes/caesar.webp",
+    "colonel-mccullough": "fan-illustrations/film/war-for-the-planet-of-the-apes/colonel-mccullough.webp",
+    "maurice": "fan-illustrations/film/war-for-the-planet-of-the-apes/maurice.webp",
+    "nova": "fan-illustrations/film/war-for-the-planet-of-the-apes/nova.webp",
+    "red": "fan-illustrations/film/war-for-the-planet-of-the-apes/red.webp",
+    "rocket": "fan-illustrations/film/war-for-the-planet-of-the-apes/rocket.webp",
+    "winter": "fan-illustrations/film/war-for-the-planet-of-the-apes/winter.webp"
+  },
+  "television/the-office-us": {
+    "andy-bernard": "fan-illustrations/television/the-office-us/andy-bernard.webp",
+    "dwight-schrute": "fan-illustrations/television/the-office-us/dwight-schrute.webp",
+    "jim-halpert": "fan-illustrations/television/the-office-us/jim-halpert.webp",
+    "michael-scott": "fan-illustrations/television/the-office-us/michael-scott.webp",
+    "pam-beesly": "fan-illustrations/television/the-office-us/pam-beesly.webp",
+    "ryan-howard": "fan-illustrations/television/the-office-us/ryan-howard.webp"
   }
 }

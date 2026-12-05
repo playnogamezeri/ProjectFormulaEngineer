@@ -18,6 +18,10 @@ SCOPES = {'anime': 'universes/characters', 'film': 'characters', 'television': '
 IMAGE = re.compile(r'<img\b[^>]*?\bsrc\s*=\s*["\']([^"\']+)["\'][^>]*>', re.I)
 HEADING = re.compile(r'<h1\b[^>]*>(.*?)</h1\s*>', re.I | re.S)
 BLEACH_SLOT = re.compile(r'<div class="portrait">[^<]*(?:<br\s*/?>[^<]*)*ARTWORK NOT YET ATTACHED</div>(?:\s*<p class="note">(?:The portrait slot is intentionally marked; no image is being represented as uploaded|Portrait slot retained until (?:an|a verified) image asset is attached to the repository)\.</p>)?', re.I)
+TV_SLOT = re.compile(
+    r'<div class="poster-placeholder">\s*<b>CHARACTER PORTRAIT SLOT · PENDING VERIFIED ARTWORK</b>'
+    r'\s*<span>[^<]*</span>\s*<div class="caption">[^<]*</div>\s*</div>', re.I)
+
 
 # No fuzzy matches: short names and reused names can point to different characters.
 # Each exception is qualified by series, and has an explicitly selected asset.
@@ -78,6 +82,9 @@ def render(page, body, heading, asset, name):
               f'<figcaption>{caption}</figcaption></figure>')
     if BLEACH_SLOT.search(body):
         body = BLEACH_SLOT.sub(lambda _: figure, body, count=1)
+    elif TV_SLOT.search(body):
+        body = TV_SLOT.sub(lambda _: figure, body, count=1)
+        body = body.replace('Character Visual Identity &amp; Archive Slot', 'Character Visual Identity', 1)
     else:
         body = body[:heading.end()] + '\n' + figure + '\n' + body[heading.end():]
     link = f'<link rel="stylesheet" href="{relative(page, CSS)}" data-portrait-styles>'
@@ -125,7 +132,8 @@ def audit(apply):
             title = HEADING.search(body)
             if not title:
                 continue
-            name = unescape(re.sub(r'<[^>]+>', '', title[1])).strip()
+            name_html = re.sub(r'<br\s*/?>', ' ', title[1], flags=re.I)
+            name = ' '.join(unescape(re.sub(r'<[^>]+>', '', name_html)).split())
             series, key = names(page) if scope == 'anime' else (page.parent.name, slug(page.stem))
             tags = IMAGE.findall(body)
             found = next((a for v in tags if (a := local_asset(page, v))), None)
