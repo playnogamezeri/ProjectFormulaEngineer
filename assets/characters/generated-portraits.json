@@ -124,6 +124,18 @@
     "yylfordt-granz": "fan-illustrations/anime/bleach/yylfordt-granz.webp",
     "zommari-rureaux": "fan-illustrations/anime/bleach/zommari-rureaux.webp"
   },
+  "anime/chainsaw-man": {
+    "aki-hayakawa": "fan-illustrations/anime/chainsaw-man/aki-hayakawa.webp",
+    "asa-mitaka-yoru": "fan-illustrations/anime/chainsaw-man/asa-mitaka-yoru.webp",
+    "denji": "fan-illustrations/anime/chainsaw-man/denji.webp",
+    "kishibe": "fan-illustrations/anime/chainsaw-man/kishibe.webp",
+    "kobeni-higashiyama": "fan-illustrations/anime/chainsaw-man/kobeni-higashiyama.webp",
+    "li-l-d-death-devil": "fan-illustrations/anime/chainsaw-man/li-l-d-death-devil.webp",
+    "makima": "fan-illustrations/anime/chainsaw-man/makima.webp",
+    "pochita": "fan-illustrations/anime/chainsaw-man/pochita.webp",
+    "power": "fan-illustrations/anime/chainsaw-man/power.webp",
+    "reze": "fan-illustrations/anime/chainsaw-man/reze.webp"
+  },
   "anime/code-geass": {
     "c-c": "fan-illustrations/anime/code-geass/c-c.webp",
     "charles-zi-britannia": "fan-illustrations/anime/code-geass/charles-zi-britannia.webp",
@@ -160,6 +172,30 @@
     "teru-mikami": "fan-illustrations/anime/death-note/teru-mikami.webp",
     "touta-matsuda": "fan-illustrations/anime/death-note/touta-matsuda.webp"
   },
+  "anime/demon-slayer": {
+    "akaza-hakuji": "fan-illustrations/anime/demon-slayer/akaza-hakuji.webp",
+    "giyu-tomioka": "fan-illustrations/anime/demon-slayer/giyu-tomioka.webp",
+    "inosuke-hashibira": "fan-illustrations/anime/demon-slayer/inosuke-hashibira.webp",
+    "kokushibo": "fan-illustrations/anime/demon-slayer/kokushibo.webp",
+    "kyojuro-rengoku": "fan-illustrations/anime/demon-slayer/kyojuro-rengoku.webp",
+    "muzan-kibutsuji": "fan-illustrations/anime/demon-slayer/muzan-kibutsuji.webp",
+    "nezuko-kamado": "fan-illustrations/anime/demon-slayer/nezuko-kamado.webp",
+    "shinobu-kocho": "fan-illustrations/anime/demon-slayer/shinobu-kocho.webp",
+    "tanjiro-kamado": "fan-illustrations/anime/demon-slayer/tanjiro-kamado.webp",
+    "zenitsu-agatsuma": "fan-illustrations/anime/demon-slayer/zenitsu-agatsuma.webp"
+  },
+  "anime/jujutsu-kaisen": {
+    "choso": "fan-illustrations/anime/jujutsu-kaisen/choso.webp",
+    "kenjaku": "fan-illustrations/anime/jujutsu-kaisen/kenjaku.webp",
+    "mahito": "fan-illustrations/anime/jujutsu-kaisen/mahito.webp",
+    "maki-zen-in": "fan-illustrations/anime/jujutsu-kaisen/maki-zen-in.webp",
+    "megumi-fushiguro": "fan-illustrations/anime/jujutsu-kaisen/megumi-fushiguro.webp",
+    "nobara-kugisaki": "fan-illustrations/anime/jujutsu-kaisen/nobara-kugisaki.webp",
+    "ryomen-sukuna": "fan-illustrations/anime/jujutsu-kaisen/ryomen-sukuna.webp",
+    "satoru-gojo": "fan-illustrations/anime/jujutsu-kaisen/satoru-gojo.webp",
+    "yuji-itadori": "fan-illustrations/anime/jujutsu-kaisen/yuji-itadori.webp",
+    "yuta-okkotsu": "fan-illustrations/anime/jujutsu-kaisen/yuta-okkotsu.webp"
+  },
   "anime/naruto": {
     "itachi-uchiha": "fan-illustrations/anime/naruto/itachi-uchiha.webp",
     "jiraiya": "fan-illustrations/anime/naruto/jiraiya.webp",
@@ -167,6 +203,38 @@
     "nagato-pain": "fan-illustrations/anime/naruto/nagato-pain.webp",
     "obito-uchiha": "fan-illustrations/anime/naruto/obito-uchiha.webp",
     "orochimaru": "fan-illustrations/anime/naruto/orochimaru.webp"
+  },
+  "anime/one-piece": {
+    "dr-vegapunk": "fan-illustrations/anime/one-piece/dr-vegapunk.webp",
+    "imu": "fan-illustrations/anime/one-piece/imu.webp",
+    "marshall-d-teach-blackbeard": "fan-illustrations/anime/one-piece/marshall-d-teach-blackbeard.webp",
+    "monkey-d-dragon": "fan-illustrations/anime/one-piece/monkey-d-dragon.webp",
+    "monkey-d-luffy": "fan-illustrations/anime/one-piece/monkey-d-luffy.webp",
+    "nami": "fan-illustrations/anime/one-piece/nami.webp",
+    "nico-robin": "fan-illustrations/anime/one-piece/nico-robin.webp",
+    "roronoa-zoro": "fan-illustrations/anime/one-piece/roronoa-zoro.webp",
+    "sanji": "fan-illustrations/anime/one-piece/sanji.webp",
+    "shanks": "fan-illustrations/anime/one-piece/shanks.webp"
+  },
+  "film/avatar": {
+    "grace-augustine": "fan-illustrations/film/avatar/grace-augustine.webp",
+    "jake-sully": "fan-illustrations/film/avatar/jake-sully.webp",
+    "miles-quaritch": "fan-illustrations/film/avatar/miles-quaritch.webp",
+    "moat": "fan-illustrations/film/avatar/moat.webp",
+    "neytiri": "fan-illustrations/film/avatar/neytiri.webp",
+    "parker-selfridge": "fan-illustrations/film/avatar/parker-selfridge.webp",
+    "trudy-chacon": "fan-illustrations/film/avatar/trudy-chacon.webp",
+    "tsutey": "fan-illustrations/film/avatar/tsutey.webp"
+  },
+  "film/dawn-of-the-planet-of-the-apes": {
+    "blue-eyes": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/blue-eyes.webp",
+    "caesar": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/caesar.webp",
+    "cornelia": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/cornelia.webp",
+    "dreyfus": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/dreyfus.webp",
+    "ellie": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/ellie.webp",
+    "koba": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/koba.webp",
+    "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
+    "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
   },
   "film/war-for-the-planet-of-the-apes": {
     "bad-ape": "fan-illustrations/film/war-for-the-planet-of-the-apes/bad-ape.webp",
@@ -177,6 +245,14 @@
     "red": "fan-illustrations/film/war-for-the-planet-of-the-apes/red.webp",
     "rocket": "fan-illustrations/film/war-for-the-planet-of-the-apes/rocket.webp",
     "winter": "fan-illustrations/film/war-for-the-planet-of-the-apes/winter.webp"
+  },
+  "television/breaking-bad": {
+    "gustavo-gus-fring": "fan-illustrations/television/breaking-bad/gustavo-gus-fring.webp",
+    "hank-schrader": "fan-illustrations/television/breaking-bad/hank-schrader.webp",
+    "jesse-pinkman": "fan-illustrations/television/breaking-bad/jesse-pinkman.webp",
+    "saul-goodman-mike-ehrmantraut": "fan-illustrations/television/breaking-bad/saul-goodman-mike-ehrmantraut.webp",
+    "skyler-white": "fan-illustrations/television/breaking-bad/skyler-white.webp",
+    "walter-white-heisenberg": "fan-illustrations/television/breaking-bad/walter-white-heisenberg.webp"
   },
   "television/the-office-us": {
     "andy-bernard": "fan-illustrations/television/the-office-us/andy-bernard.webp",

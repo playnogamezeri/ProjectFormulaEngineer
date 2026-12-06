@@ -123,4 +123,10 @@ When reusable artwork is unavailable, approved illustrations can be stored under
 
 For the first Bleach set, the [official character guide](https://bleach-anime.com/en/character/) served as an identity reference; its artwork was not copied into this repository.
 
+The December 6 set used the original publishers or studios as identity references only. The images attached to profiles are newly generated fan illustrations, not copied promotional stills:
+
+- Anime: [Jujutsu Kaisen](https://jujutsukaisen.jp/character/), [Demon Slayer](https://demonslayer-anime.com/infinitycastle/character/), [Chainsaw Man](https://www.chainsawman.dog/tvseries/character/) and [Reze Arc](https://chainsawman.dog/movie_reze/), [One Piece](https://one-piece.com/character/).
+- Film: [Avatar (2009)](https://www.avatar.com/movies/avatar/), [Dawn of the Planet of the Apes (2014)](https://www.20thcenturystudios.com/movies/dawn-of-the-planet-of-the-apes).
+- Television: [Breaking Bad](https://www.sonypictures.com/tv/breakingbad).
+
 For a reviewed contact sheet, `python3 scripts/install_portrait_sheet.py SHEET COLLECTION/TITLE ROWSxCOLS SLUG...` (requires Pillow) splits equal tiles into individual WebPs and registers exact missing profile slugs in row order. Use `-` to skip a tile. Review the sheet for correct identities, order, and crop before registering; the script checks paths and coverage, not who is pictured.
