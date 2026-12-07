@@ -36,6 +36,21 @@ class PortraitsTest(unittest.TestCase):
         path.touch()
         return path
 
+    def test_reviewed_roster_is_not_labeled_new_fan_art(self):
+        target = self.page('universes/characters/example/alex.html')
+        other = self.page('characters/example/alex.html')
+        asset = 'reused-roster-portraits/example/alex.webp'
+        source = 'example-roster.png'
+        self.asset(asset)
+        self.asset(source)
+        (self.assets / 'reused-roster-portraits.json').write_text(json.dumps({
+            'anime/example': {'alex': {'asset': asset, 'source': source, 'crop': [0, 0, 240, 320]}}
+        }))
+        self.assertIn('added', [row[4] for row in portraits.audit(True)])
+        self.assertIn('MOTION4I roster artwork', target.read_text())
+        self.assertNotIn('data-fan-illustration', target.read_text())
+        self.assertNotIn('<img', other.read_text())
+
     def test_collection_and_title_isolation(self):
         pages = {scope: self.page(f'{root}/example/alex.html')
                  for scope, root in portraits.SCOPES.items()}

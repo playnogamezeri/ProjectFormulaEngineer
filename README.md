@@ -130,3 +130,11 @@ The December 6 set used the original publishers or studios as identity reference
 - Television: [Breaking Bad](https://www.sonypictures.com/tv/breakingbad).
 
 For a reviewed contact sheet, `python3 scripts/install_portrait_sheet.py SHEET COLLECTION/TITLE ROWSxCOLS SLUG...` (requires Pillow) splits equal tiles into individual WebPs and registers exact missing profile slugs in row order. Use `-` to skip a tile. Review the sheet for correct identities, order, and crop before registering; the script checks paths and coverage, not who is pictured.
+
+### December 7 portrait sources
+
+The Akame ga Kill! and Berserk profile crops reuse artwork already displayed in the MOTION4I repository. The exact portrait, original roster asset, and crop bounds are recorded in `assets/characters/reused-roster-portraits.json`. Alternate dossiers share the crop only when the named identity and form match. The [Akame ga Kill! character guide](https://akame.tv/character.html) and [Berserk Memorial Edition character guide](https://berserk-me.com/character/) were identity references only; no imagery from those sites was copied.
+
+The [Paramount cast guide for Interstellar](https://www.paramountpictures.com/movies/interstellar) and [AFI Catalog entry](https://catalog.afi.com/Film/70145-INTERSTELLAR) served as identity references for new, labeled fan illustrations. No production stills were reused.
+
+The [Peacock guide for Brooklyn Nine-Nine](https://www.peacocktv.com/stream-tv/brooklyn-nine-nine) served as the cast and identity reference for six new, labeled fan illustrations. No promotional photography was copied.

@@ -236,6 +236,16 @@
     "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
     "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
   },
+  "film/interstellar": {
+    "amelia-brand": "fan-illustrations/film/interstellar/amelia-brand.webp",
+    "dr-mann": "fan-illustrations/film/interstellar/dr-mann.webp",
+    "joseph-cooper": "fan-illustrations/film/interstellar/joseph-cooper.webp",
+    "murph-cooper": "fan-illustrations/film/interstellar/murph-cooper.webp",
+    "professor-brand": "fan-illustrations/film/interstellar/professor-brand.webp",
+    "romilly": "fan-illustrations/film/interstellar/romilly.webp",
+    "tars": "fan-illustrations/film/interstellar/tars.webp",
+    "tom-cooper": "fan-illustrations/film/interstellar/tom-cooper.webp"
+  },
   "film/war-for-the-planet-of-the-apes": {
     "bad-ape": "fan-illustrations/film/war-for-the-planet-of-the-apes/bad-ape.webp",
     "caesar": "fan-illustrations/film/war-for-the-planet-of-the-apes/caesar.webp",
@@ -253,6 +263,14 @@
     "saul-goodman-mike-ehrmantraut": "fan-illustrations/television/breaking-bad/saul-goodman-mike-ehrmantraut.webp",
     "skyler-white": "fan-illustrations/television/breaking-bad/skyler-white.webp",
     "walter-white-heisenberg": "fan-illustrations/television/breaking-bad/walter-white-heisenberg.webp"
+  },
+  "television/brooklyn-nine-nine": {
+    "amy-santiago": "fan-illustrations/television/brooklyn-nine-nine/amy-santiago.webp",
+    "captain-raymond-holt": "fan-illustrations/television/brooklyn-nine-nine/captain-raymond-holt.webp",
+    "charles-boyle": "fan-illustrations/television/brooklyn-nine-nine/charles-boyle.webp",
+    "jake-peralta": "fan-illustrations/television/brooklyn-nine-nine/jake-peralta.webp",
+    "rosa-diaz": "fan-illustrations/television/brooklyn-nine-nine/rosa-diaz.webp",
+    "terry-jeffords": "fan-illustrations/television/brooklyn-nine-nine/terry-jeffords.webp"
   },
   "television/the-office-us": {
     "andy-bernard": "fan-illustrations/television/the-office-us/andy-bernard.webp",

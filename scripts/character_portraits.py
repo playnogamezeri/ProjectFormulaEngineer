@@ -75,7 +75,8 @@ def render(page, body, heading, asset, name):
     generated = asset.is_relative_to(ASSETS / 'fan-illustrations')
     attrs = ' data-fan-illustration' if generated else ''
     dimensions = 'width="500" height="330"' if generated else 'width="240" height="320"'
-    caption = f'{escape(name)} · AI-generated fan illustration' if generated else escape(name)
+    reused = asset.is_relative_to(ASSETS / 'reused-roster-portraits')
+    caption = f'{escape(name)} · AI-generated fan illustration' if generated else f'{escape(name)} · MOTION4I roster artwork' if reused else escape(name)
     figure = (f'<figure class="archive-character-portrait" data-character-portrait{attrs}>'
               f'<img src="{src}" alt="{escape(name, quote=True)} character portrait" '
               f'{dimensions} decoding="async">'
@@ -123,6 +124,23 @@ def audit(apply):
             qualified = scope, series, key
             if qualified in approved:
                 raise ValueError(f'Duplicate portrait mapping: {group}/{key}')
+            approved[qualified] = asset
+    roster_path = ASSETS / 'reused-roster-portraits.json'
+    roster = json.loads(roster_path.read_text(encoding='utf-8')) if roster_path.exists() else {}
+    for group, records in roster.items():
+        scope, sep, series = group.partition('/')
+        if not sep or scope not in SCOPES or slug(series) != series:
+            raise ValueError(f'Invalid roster group: {group}')
+        for key, record in records.items():
+            asset = (ASSETS / record['asset']).resolve()
+            source = (ASSETS / record['source']).resolve()
+            qualified = scope, series, key
+            if slug(key) != key or qualified in approved:
+                raise ValueError(f'Invalid or duplicate roster mapping: {group}/{key}')
+            if not asset.is_relative_to(ASSETS / 'reused-roster-portraits') or not asset.is_file():
+                raise ValueError(f'Missing roster portrait: {record["asset"]}')
+            if not source.is_relative_to(ASSETS) or not source.is_file():
+                raise ValueError(f'Missing roster source: {record["source"]}')
             approved[qualified] = asset
     pages = []
     used = defaultdict(set)
