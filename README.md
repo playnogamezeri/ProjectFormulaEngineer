@@ -138,3 +138,13 @@ The Akame ga Kill! and Berserk profile crops reuse artwork already displayed in 
 The [Paramount cast guide for Interstellar](https://www.paramountpictures.com/movies/interstellar) and [AFI Catalog entry](https://catalog.afi.com/Film/70145-INTERSTELLAR) served as identity references for new, labeled fan illustrations. No production stills were reused.
 
 The [Peacock guide for Brooklyn Nine-Nine](https://www.peacocktv.com/stream-tv/brooklyn-nine-nine) served as the cast and identity reference for six new, labeled fan illustrations. No promotional photography was copied.
+
+### December 8 portrait sources
+
+Four alternate dossiers for Attack on Titan and Beelzebub now use the same existing local character portraits as their matching profiles. Each alias is restricted to the exact anime series and dossier slug.
+
+The [official Fullmetal Alchemist: Brotherhood character guide](https://fullmetalalchemistusa.com/character/), [TV Tokyo's Fairy Tail character guide](https://www.tv-tokyo.co.jp/anime/fairytail2015/chara/), and the [Television Academy’s The Wire entry](https://www.televisionacademy.com/shows/wire) were used to check character identities. New images are labeled fan illustrations, not studio artwork.
+
+[Warner Bros.’ Inception film page](https://www.warnerbros.com/movies/inception) was the film reference for the newly illustrated Inception profiles. No production stills were reused.
+
+The [20th Century Studios film guide](https://www.20thcenturystudios.com/movies/rise-of-the-planet-of-the-apes) served as the Rise of the Planet of the Apes reference. Portraits are new fan illustrations for the 2011 film rather than images reused from the later films.

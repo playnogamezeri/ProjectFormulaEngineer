@@ -101,6 +101,23 @@ class PortraitsTest(unittest.TestCase):
         self.assertIn('id="poster"><h2>Character Visual Identity</h2><figure', body)
         self.assertNotIn('PENDING VERIFIED ARTWORK', body)
 
+    def test_alternate_anime_dossiers_use_only_series_scoped_artwork(self):
+        cases = {
+            'attack-on-titan/hange-zo': 'hange-zoe.jpg',
+            'beelzebub/baby-beel-beelzebub-iv': 'kaiser-iv.jpg',
+            'beelzebub/hildegarde-hilda': 'hildegard.jpg',
+            'beelzebub/zenj-r-saotome': 'zenjuro-saotome.jpg',
+        }
+        for profile, artwork in cases.items():
+            with self.subTest(profile=profile):
+                path = self.page(f'universes/characters/{profile}.html')
+                other = self.page(f'characters/{profile}.html')
+                self.asset(artwork)
+                portraits.audit(True)
+                self.assertIn(artwork, path.read_text())
+                self.assertNotIn('<img', other.read_text())
+        self.assertNotIn('added', [row[4] for row in portraits.audit(True)])
+
     def test_unknown_or_missing_files_are_rejected(self):
         self.asset('fan-illustrations/example/alex.webp')
         for manifest in (

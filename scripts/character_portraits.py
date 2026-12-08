@@ -26,6 +26,11 @@ TV_SLOT = re.compile(
 # No fuzzy matches: short names and reused names can point to different characters.
 # Each exception is qualified by series, and has an explicitly selected asset.
 ALIASES = {
+    # Alternate dossiers for the same existing portrait subjects.
+    ('attack-on-titan', 'hange-zo'): 'hange-zoe.jpg',
+    ('beelzebub', 'baby-beel-beelzebub-iv'): 'kaiser-iv.jpg',
+    ('beelzebub', 'hildegarde-hilda'): 'hildegard.jpg',
+    ('beelzebub', 'zenj-r-saotome'): 'zenjuro-saotome.jpg',
     ('bleach', 'ichigo-kurosaki'): 'ichigo.svg',
     ('bleach', 'rukia-kuchiki'): 'rukia.svg',
     ('bleach', 'orihime-inoue'): 'orihime.svg',

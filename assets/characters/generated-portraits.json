@@ -184,6 +184,30 @@
     "tanjiro-kamado": "fan-illustrations/anime/demon-slayer/tanjiro-kamado.webp",
     "zenitsu-agatsuma": "fan-illustrations/anime/demon-slayer/zenitsu-agatsuma.webp"
   },
+  "anime/fairy-tail": {
+    "acnologia": "fan-illustrations/anime/fairy-tail/acnologia.webp",
+    "erza-scarlet": "fan-illustrations/anime/fairy-tail/erza-scarlet.webp",
+    "gajeel-redfox": "fan-illustrations/anime/fairy-tail/gajeel-redfox.webp",
+    "gray-fullbuster": "fan-illustrations/anime/fairy-tail/gray-fullbuster.webp",
+    "happy": "fan-illustrations/anime/fairy-tail/happy.webp",
+    "lucy-heartfilia": "fan-illustrations/anime/fairy-tail/lucy-heartfilia.webp",
+    "makarov-dreyar": "fan-illustrations/anime/fairy-tail/makarov-dreyar.webp",
+    "natsu-dragneel": "fan-illustrations/anime/fairy-tail/natsu-dragneel.webp",
+    "wendy-marvell": "fan-illustrations/anime/fairy-tail/wendy-marvell.webp",
+    "zeref-dragneel": "fan-illustrations/anime/fairy-tail/zeref-dragneel.webp"
+  },
+  "anime/fullmetal-alchemist-brotherhood": {
+    "alphonse-elric": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/alphonse-elric.webp",
+    "edward-elric": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/edward-elric.webp",
+    "father": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/father.webp",
+    "king-bradley-wrath": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/king-bradley-wrath.webp",
+    "ling-yao": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/ling-yao.webp",
+    "riza-hawkeye": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/riza-hawkeye.webp",
+    "roy-mustang": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/roy-mustang.webp",
+    "scar": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/scar.webp",
+    "van-hohenheim": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/van-hohenheim.webp",
+    "winry-rockbell": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/winry-rockbell.webp"
+  },
   "anime/jujutsu-kaisen": {
     "choso": "fan-illustrations/anime/jujutsu-kaisen/choso.webp",
     "kenjaku": "fan-illustrations/anime/jujutsu-kaisen/kenjaku.webp",
@@ -236,6 +260,16 @@
     "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
     "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
   },
+  "film/inception": {
+    "ariadne": "fan-illustrations/film/inception/ariadne.webp",
+    "arthur": "fan-illustrations/film/inception/arthur.webp",
+    "dom-cobb": "fan-illustrations/film/inception/dom-cobb.webp",
+    "eames": "fan-illustrations/film/inception/eames.webp",
+    "mal-cobb": "fan-illustrations/film/inception/mal-cobb.webp",
+    "robert-fischer": "fan-illustrations/film/inception/robert-fischer.webp",
+    "saito": "fan-illustrations/film/inception/saito.webp",
+    "yusuf": "fan-illustrations/film/inception/yusuf.webp"
+  },
   "film/interstellar": {
     "amelia-brand": "fan-illustrations/film/interstellar/amelia-brand.webp",
     "dr-mann": "fan-illustrations/film/interstellar/dr-mann.webp",
@@ -245,6 +279,16 @@
     "romilly": "fan-illustrations/film/interstellar/romilly.webp",
     "tars": "fan-illustrations/film/interstellar/tars.webp",
     "tom-cooper": "fan-illustrations/film/interstellar/tom-cooper.webp"
+  },
+  "film/rise-of-the-planet-of-the-apes": {
+    "caesar": "fan-illustrations/film/rise-of-the-planet-of-the-apes/caesar.webp",
+    "caroline-aranha": "fan-illustrations/film/rise-of-the-planet-of-the-apes/caroline-aranha.webp",
+    "charles-rodman": "fan-illustrations/film/rise-of-the-planet-of-the-apes/charles-rodman.webp",
+    "dodge-landon": "fan-illustrations/film/rise-of-the-planet-of-the-apes/dodge-landon.webp",
+    "john-landon": "fan-illustrations/film/rise-of-the-planet-of-the-apes/john-landon.webp",
+    "koba": "fan-illustrations/film/rise-of-the-planet-of-the-apes/koba.webp",
+    "steven-jacobs": "fan-illustrations/film/rise-of-the-planet-of-the-apes/steven-jacobs.webp",
+    "will-rodman": "fan-illustrations/film/rise-of-the-planet-of-the-apes/will-rodman.webp"
   },
   "film/war-for-the-planet-of-the-apes": {
     "bad-ape": "fan-illustrations/film/war-for-the-planet-of-the-apes/bad-ape.webp",
@@ -279,5 +323,13 @@
     "michael-scott": "fan-illustrations/television/the-office-us/michael-scott.webp",
     "pam-beesly": "fan-illustrations/television/the-office-us/pam-beesly.webp",
     "ryan-howard": "fan-illustrations/television/the-office-us/ryan-howard.webp"
+  },
+  "television/the-wire": {
+    "det-bunk-moreland": "fan-illustrations/television/the-wire/det-bunk-moreland.webp",
+    "det-jimmy-mcnulty": "fan-illustrations/television/the-wire/det-jimmy-mcnulty.webp",
+    "det-lester-freamon": "fan-illustrations/television/the-wire/det-lester-freamon.webp",
+    "lt-cedric-daniels": "fan-illustrations/television/the-wire/lt-cedric-daniels.webp",
+    "omar-little": "fan-illustrations/television/the-wire/omar-little.webp",
+    "russell-stringer-bell": "fan-illustrations/television/the-wire/russell-stringer-bell.webp"
   }
 }
