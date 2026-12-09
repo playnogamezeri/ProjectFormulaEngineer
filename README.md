@@ -110,3 +110,55 @@ Open `index.html` in a modern browser. The current site is primarily static and 
 ## Archive
 
 The previous Formula of Everything engineering site is preserved in Git branch `archive/formula-engineer-2026-11-15`.
+
+## Character portrait coverage
+
+Run `python3 scripts/character_portraits.py --csv portrait-audit.csv` to list portrait coverage across anime, film, and television profiles. Without `--apply`, it only audits the pages. The report counts pages, not distinct characters; several series have both a short profile and a longer dossier.
+
+Use `--apply` to add portraits from existing repository artwork where the series and character match. It leaves existing portraits in place and does not guess on ambiguous or missing artwork. Review any new asset's character, source, and reuse rights before adding it to this repository.
+
+### Generated fan illustrations
+
+When reusable artwork is unavailable, approved illustrations can be stored under `assets/characters/fan-illustrations/<series>/`. Register their relative paths in `assets/characters/generated-portraits.json` under a `collection/title-slug` group such as `anime/bleach`, `film/avengers-endgame`, or `television/friends`, and then the exact profile slug. Older anime-only group names (such as `bleach`) still work, but do not list the same profile in both formats. Map alternate profile slugs to the same image only after confirming they depict the same character. The script labels these images as **AI-generated fan illustrations**, not official artwork. Existing verified images take priority, and no third-party image needs to load when opening a profile.
+
+For the first Bleach set, the [official character guide](https://bleach-anime.com/en/character/) served as an identity reference; its artwork was not copied into this repository.
+
+The December 6 set used the original publishers or studios as identity references only. The images attached to profiles are newly generated fan illustrations, not copied promotional stills:
+
+- Anime: [Jujutsu Kaisen](https://jujutsukaisen.jp/character/), [Demon Slayer](https://demonslayer-anime.com/infinitycastle/character/), [Chainsaw Man](https://www.chainsawman.dog/tvseries/character/) and [Reze Arc](https://chainsawman.dog/movie_reze/), [One Piece](https://one-piece.com/character/).
+- Film: [Avatar (2009)](https://www.avatar.com/movies/avatar/), [Dawn of the Planet of the Apes (2014)](https://www.20thcenturystudios.com/movies/dawn-of-the-planet-of-the-apes).
+- Television: [Breaking Bad](https://www.sonypictures.com/tv/breakingbad).
+
+For a reviewed contact sheet, `python3 scripts/install_portrait_sheet.py SHEET COLLECTION/TITLE ROWSxCOLS SLUG...` (requires Pillow) splits equal tiles into individual WebPs and registers exact missing profile slugs in row order. Use `-` to skip a tile. Review the sheet for correct identities, order, and crop before registering; the script checks paths and coverage, not who is pictured.
+
+### December 7 portrait sources
+
+The Akame ga Kill! and Berserk profile crops reuse artwork already displayed in the MOTION4I repository. The exact portrait, original roster asset, and crop bounds are recorded in `assets/characters/reused-roster-portraits.json`. Alternate dossiers share the crop only when the named identity and form match. The [Akame ga Kill! character guide](https://akame.tv/character.html) and [Berserk Memorial Edition character guide](https://berserk-me.com/character/) were identity references only; no imagery from those sites was copied.
+
+The [Paramount cast guide for Interstellar](https://www.paramountpictures.com/movies/interstellar) and [AFI Catalog entry](https://catalog.afi.com/Film/70145-INTERSTELLAR) served as identity references for new, labeled fan illustrations. No production stills were reused.
+
+The [Peacock guide for Brooklyn Nine-Nine](https://www.peacocktv.com/stream-tv/brooklyn-nine-nine) served as the cast and identity reference for six new, labeled fan illustrations. No promotional photography was copied.
+
+### December 8 portrait sources
+
+Four alternate dossiers for Attack on Titan and Beelzebub now use the same existing local character portraits as their matching profiles. Each alias is restricted to the exact anime series and dossier slug.
+
+The [official Fullmetal Alchemist: Brotherhood character guide](https://fullmetalalchemistusa.com/character/), [TV Tokyo's Fairy Tail character guide](https://www.tv-tokyo.co.jp/anime/fairytail2015/chara/), and the [Television Academy’s The Wire entry](https://www.televisionacademy.com/shows/wire) were used to check character identities. New images are labeled fan illustrations, not studio artwork.
+
+[Warner Bros.’ Inception film page](https://www.warnerbros.com/movies/inception) was the film reference for the newly illustrated Inception profiles. No production stills were reused.
+
+The [20th Century Studios film guide](https://www.20thcenturystudios.com/movies/rise-of-the-planet-of-the-apes) served as the Rise of the Planet of the Apes reference. Portraits are new fan illustrations for the 2011 film rather than images reused from the later films.
+
+### December 9 portrait sources
+
+Newly illustrated profiles use labeled, original fan art. The source guides below were consulted for identity and continuity only; the draft does not include official stills from them.
+
+- [My Hero Academia character guide](https://heroaca.com/character/)
+- [Solo Leveling anime character guide](https://sololeveling-anime.net/character/)
+- [Friends series guide](https://www.tbs.com/shows/friends)
+- [Warner Bros. Gran Torino film page](https://www.warnerbros.com/movies/gran-torino)
+- [Amblin’s Cast Away film page](https://amblin.com/movie/cast-away/)
+- [Berserk Memorial Edition character guide](https://berserk-me.com/character/)
+- [NARUTO's official Boruto guide](https://naruto-official.com/en/special/tbv)
+
+The Boruto batch depicts the Boruto era instead of reusing younger Naruto-era character portraits. The Berserk batch depicts Femto in his transformed form, separate from Griffith's existing human portrait.

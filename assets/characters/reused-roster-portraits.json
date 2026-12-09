@@ -1,0 +1,226 @@
+{
+  "anime/akame-ga-kill": {
+    "aria": {
+      "asset": "reused-roster-portraits/akame-ga-kill/aria.webp",
+      "crop": [
+        1329,
+        621,
+        1526,
+        846
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "bulat": {
+      "asset": "reused-roster-portraits/akame-ga-kill/bulat.webp",
+      "crop": [
+        7,
+        323,
+        232,
+        567
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "chelsea": {
+      "asset": "reused-roster-portraits/akame-ga-kill/chelsea.webp",
+      "crop": [
+        451,
+        323,
+        649,
+        567
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "esdeath": {
+      "asset": "reused-roster-portraits/akame-ga-kill/esdeath.webp",
+      "crop": [
+        662,
+        323,
+        867,
+        567
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "general-esdeath": {
+      "asset": "reused-roster-portraits/akame-ga-kill/esdeath.webp",
+      "crop": [
+        662,
+        323,
+        867,
+        567
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "kurome": {
+      "asset": "reused-roster-portraits/akame-ga-kill/kurome.webp",
+      "crop": [
+        881,
+        323,
+        1088,
+        567
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "leone": {
+      "asset": "reused-roster-portraits/akame-ga-kill/leone.webp",
+      "crop": [
+        667,
+        7,
+        867,
+        267
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "lubbock": {
+      "asset": "reused-roster-portraits/akame-ga-kill/lubbock.webp",
+      "crop": [
+        1320,
+        7,
+        1526,
+        267
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "mine": {
+      "asset": "reused-roster-portraits/akame-ga-kill/mine.webp",
+      "crop": [
+        880,
+        7,
+        1088,
+        267
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "najenda": {
+      "asset": "reused-roster-portraits/akame-ga-kill/najenda.webp",
+      "crop": [
+        457,
+        7,
+        655,
+        267
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "sery-u": {
+      "asset": "reused-roster-portraits/akame-ga-kill/seryu-ubiquitous.webp",
+      "crop": [
+        1103,
+        323,
+        1307,
+        567
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "seryu-ubiquitous": {
+      "asset": "reused-roster-portraits/akame-ga-kill/seryu-ubiquitous.webp",
+      "crop": [
+        1103,
+        323,
+        1307,
+        567
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "sheele": {
+      "asset": "reused-roster-portraits/akame-ga-kill/sheele.webp",
+      "crop": [
+        1102,
+        7,
+        1307,
+        267
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "tatsumi": {
+      "asset": "reused-roster-portraits/akame-ga-kill/tatsumi.webp",
+      "crop": [
+        244,
+        7,
+        445,
+        267
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    },
+    "wave": {
+      "asset": "reused-roster-portraits/akame-ga-kill/wave.webp",
+      "crop": [
+        1324,
+        323,
+        1526,
+        567
+      ],
+      "source": "file_00000000877c81fdb8b221da266f8b9c.png"
+    }
+  },
+  "anime/berserk": {
+    "casca": {
+      "asset": "reused-roster-portraits/berserk/casca.webp",
+      "crop": [
+        748,
+        43,
+        1017,
+        446
+      ],
+      "source": "Berserk-chibi-seven.png"
+    },
+    "farnese": {
+      "asset": "reused-roster-portraits/berserk/farnese.webp",
+      "crop": [
+        1611,
+        59,
+        1864,
+        405
+      ],
+      "source": "Berserk-chibi-seven.png"
+    },
+    "griffith": {
+      "asset": "reused-roster-portraits/berserk/griffith.webp",
+      "crop": [
+        438,
+        24,
+        738,
+        464
+      ],
+      "source": "Berserk-chibi-seven.png"
+    },
+    "guts": {
+      "asset": "reused-roster-portraits/berserk/guts.webp",
+      "crop": [
+        97,
+        14,
+        411,
+        430
+      ],
+      "source": "Berserk-chibi-seven.png"
+    },
+    "puck": {
+      "asset": "reused-roster-portraits/berserk/puck.webp",
+      "crop": [
+        1023,
+        235,
+        1246,
+        527
+      ],
+      "source": "Berserk-chibi-seven.png"
+    },
+    "serpico": {
+      "asset": "reused-roster-portraits/berserk/serpico.webp",
+      "crop": [
+        1880,
+        55,
+        2154,
+        438
+      ],
+      "source": "Berserk-chibi-seven.png"
+    },
+    "skull-knight": {
+      "asset": "reused-roster-portraits/berserk/skull-knight.webp",
+      "crop": [
+        1287,
+        32,
+        1582,
+        425
+      ],
+      "source": "Berserk-chibi-seven.png"
+    }
+  }
+}

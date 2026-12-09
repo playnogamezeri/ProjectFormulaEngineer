@@ -1,0 +1,39 @@
+/* Shared style for character portraits inserted in existing page layouts. */
+.archive-character-portrait {
+  box-sizing: border-box;
+  width: min(100%, 15rem);
+  margin: 1rem 0 1.25rem;
+  overflow: hidden;
+  border: 1px solid var(--line, #2b4050);
+  border-radius: .55rem;
+  background: var(--panel, #111927);
+}
+.archive-character-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  background: var(--bg, #080b13);
+}
+.archive-character-portrait[data-fan-illustration] {
+  width: min(100%, 21rem);
+}
+.archive-character-portrait[data-fan-illustration] img {
+  aspect-ratio: auto;
+}
+.archive-character-portrait figcaption {
+  padding: .55rem .7rem;
+  color: var(--muted, #a4b4bc);
+  font: .8rem/1.3 system-ui, sans-serif;
+}
+
+/* Let wide profile tables scroll inside their wrapper, not widen the page. */
+@media (max-width: 800px) {
+  body:has([data-character-portrait]) main.layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body:has([data-character-portrait]) main.layout > * {
+    min-width: 0;
+  }
+}
