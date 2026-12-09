@@ -1,4 +1,11 @@
 {
+  "anime/berserk": {
+    "griffith-femto": "fan-illustrations/anime/berserk/griffith-femto.webp",
+    "judeau": "fan-illustrations/anime/berserk/judeau.webp",
+    "nosferatu-zodd": "fan-illustrations/anime/berserk/nosferatu-zodd.webp",
+    "rickert": "fan-illustrations/anime/berserk/rickert.webp",
+    "schierke": "fan-illustrations/anime/berserk/schierke.webp"
+  },
   "anime/bleach": {
     "aaroniero-arruruerie": "fan-illustrations/anime/bleach/aaroniero-arruruerie.webp",
     "abirama-redder": "fan-illustrations/anime/bleach/abirama-redder.webp",
@@ -124,6 +131,18 @@
     "yylfordt-granz": "fan-illustrations/anime/bleach/yylfordt-granz.webp",
     "zommari-rureaux": "fan-illustrations/anime/bleach/zommari-rureaux.webp"
   },
+  "anime/boruto": {
+    "boruto-uzumaki": "fan-illustrations/anime/boruto/boruto-uzumaki.webp",
+    "code": "fan-illustrations/anime/boruto/code.webp",
+    "eida-daemon": "fan-illustrations/anime/boruto/eida-daemon.webp",
+    "jura": "fan-illustrations/anime/boruto/jura.webp",
+    "kawaki": "fan-illustrations/anime/boruto/kawaki.webp",
+    "mitsuki": "fan-illustrations/anime/boruto/mitsuki.webp",
+    "naruto-uzumaki": "fan-illustrations/anime/boruto/naruto-uzumaki.webp",
+    "sarada-uchiha": "fan-illustrations/anime/boruto/sarada-uchiha.webp",
+    "sasuke-uchiha": "fan-illustrations/anime/boruto/sasuke-uchiha.webp",
+    "shikamaru-nara": "fan-illustrations/anime/boruto/shikamaru-nara.webp"
+  },
   "anime/chainsaw-man": {
     "aki-hayakawa": "fan-illustrations/anime/chainsaw-man/aki-hayakawa.webp",
     "asa-mitaka-yoru": "fan-illustrations/anime/chainsaw-man/asa-mitaka-yoru.webp",
@@ -220,6 +239,18 @@
     "yuji-itadori": "fan-illustrations/anime/jujutsu-kaisen/yuji-itadori.webp",
     "yuta-okkotsu": "fan-illustrations/anime/jujutsu-kaisen/yuta-okkotsu.webp"
   },
+  "anime/my-hero-academia": {
+    "all-for-one": "fan-illustrations/anime/my-hero-academia/all-for-one.webp",
+    "enji-todoroki-endeavor": "fan-illustrations/anime/my-hero-academia/enji-todoroki-endeavor.webp",
+    "izuku-midoriya-deku": "fan-illustrations/anime/my-hero-academia/izuku-midoriya-deku.webp",
+    "katsuki-bakugo-dynamight": "fan-illustrations/anime/my-hero-academia/katsuki-bakugo-dynamight.webp",
+    "ochaco-uraraka-uravity": "fan-illustrations/anime/my-hero-academia/ochaco-uraraka-uravity.webp",
+    "shota-aizawa-eraser-head": "fan-illustrations/anime/my-hero-academia/shota-aizawa-eraser-head.webp",
+    "shoto-todoroki": "fan-illustrations/anime/my-hero-academia/shoto-todoroki.webp",
+    "tomura-shigaraki-tenko-shimura": "fan-illustrations/anime/my-hero-academia/tomura-shigaraki-tenko-shimura.webp",
+    "toshinori-yagi-all-might": "fan-illustrations/anime/my-hero-academia/toshinori-yagi-all-might.webp",
+    "toya-todoroki-dabi": "fan-illustrations/anime/my-hero-academia/toya-todoroki-dabi.webp"
+  },
   "anime/naruto": {
     "itachi-uchiha": "fan-illustrations/anime/naruto/itachi-uchiha.webp",
     "jiraiya": "fan-illustrations/anime/naruto/jiraiya.webp",
@@ -240,6 +271,18 @@
     "sanji": "fan-illustrations/anime/one-piece/sanji.webp",
     "shanks": "fan-illustrations/anime/one-piece/shanks.webp"
   },
+  "anime/solo-leveling": {
+    "beru": "fan-illustrations/anime/solo-leveling/beru.webp",
+    "cha-hae-in": "fan-illustrations/anime/solo-leveling/cha-hae-in.webp",
+    "go-gun-hee": "fan-illustrations/anime/solo-leveling/go-gun-hee.webp",
+    "goto-ryuji": "fan-illustrations/anime/solo-leveling/goto-ryuji.webp",
+    "igris": "fan-illustrations/anime/solo-leveling/igris.webp",
+    "sung-il-hwan": "fan-illustrations/anime/solo-leveling/sung-il-hwan.webp",
+    "sung-jin-woo": "fan-illustrations/anime/solo-leveling/sung-jin-woo.webp",
+    "thomas-andre": "fan-illustrations/anime/solo-leveling/thomas-andre.webp",
+    "woo-jin-chul": "fan-illustrations/anime/solo-leveling/woo-jin-chul.webp",
+    "yoo-jin-ho": "fan-illustrations/anime/solo-leveling/yoo-jin-ho.webp"
+  },
   "film/avatar": {
     "grace-augustine": "fan-illustrations/film/avatar/grace-augustine.webp",
     "jake-sully": "fan-illustrations/film/avatar/jake-sully.webp",
@@ -250,6 +293,13 @@
     "trudy-chacon": "fan-illustrations/film/avatar/trudy-chacon.webp",
     "tsutey": "fan-illustrations/film/avatar/tsutey.webp"
   },
+  "film/cast-away": {
+    "bettina-peterson": "fan-illustrations/film/cast-away/bettina-peterson.webp",
+    "chuck-noland": "fan-illustrations/film/cast-away/chuck-noland.webp",
+    "kelly-frears": "fan-illustrations/film/cast-away/kelly-frears.webp",
+    "stan": "fan-illustrations/film/cast-away/stan.webp",
+    "wilson": "fan-illustrations/film/cast-away/wilson.webp"
+  },
   "film/dawn-of-the-planet-of-the-apes": {
     "blue-eyes": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/blue-eyes.webp",
     "caesar": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/caesar.webp",
@@ -259,6 +309,14 @@
     "koba": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/koba.webp",
     "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
     "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
+  },
+  "film/gran-torino": {
+    "father-janovich": "fan-illustrations/film/gran-torino/father-janovich.webp",
+    "mitch-kowalski": "fan-illustrations/film/gran-torino/mitch-kowalski.webp",
+    "spider": "fan-illustrations/film/gran-torino/spider.webp",
+    "sue-lor": "fan-illustrations/film/gran-torino/sue-lor.webp",
+    "thao-vang-lor": "fan-illustrations/film/gran-torino/thao-vang-lor.webp",
+    "walt-kowalski": "fan-illustrations/film/gran-torino/walt-kowalski.webp"
   },
   "film/inception": {
     "ariadne": "fan-illustrations/film/inception/ariadne.webp",
@@ -315,6 +373,14 @@
     "jake-peralta": "fan-illustrations/television/brooklyn-nine-nine/jake-peralta.webp",
     "rosa-diaz": "fan-illustrations/television/brooklyn-nine-nine/rosa-diaz.webp",
     "terry-jeffords": "fan-illustrations/television/brooklyn-nine-nine/terry-jeffords.webp"
+  },
+  "television/friends": {
+    "chandler-bing": "fan-illustrations/television/friends/chandler-bing.webp",
+    "joey-tribbiani": "fan-illustrations/television/friends/joey-tribbiani.webp",
+    "monica-geller": "fan-illustrations/television/friends/monica-geller.webp",
+    "phoebe-buffay": "fan-illustrations/television/friends/phoebe-buffay.webp",
+    "rachel-green": "fan-illustrations/television/friends/rachel-green.webp",
+    "ross-geller": "fan-illustrations/television/friends/ross-geller.webp"
   },
   "television/the-office-us": {
     "andy-bernard": "fan-illustrations/television/the-office-us/andy-bernard.webp",

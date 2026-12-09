@@ -148,3 +148,17 @@ The [official Fullmetal Alchemist: Brotherhood character guide](https://fullmeta
 [Warner Bros.’ Inception film page](https://www.warnerbros.com/movies/inception) was the film reference for the newly illustrated Inception profiles. No production stills were reused.
 
 The [20th Century Studios film guide](https://www.20thcenturystudios.com/movies/rise-of-the-planet-of-the-apes) served as the Rise of the Planet of the Apes reference. Portraits are new fan illustrations for the 2011 film rather than images reused from the later films.
+
+### December 9 portrait sources
+
+Newly illustrated profiles use labeled, original fan art. The source guides below were consulted for identity and continuity only; the draft does not include official stills from them.
+
+- [My Hero Academia character guide](https://heroaca.com/character/)
+- [Solo Leveling anime character guide](https://sololeveling-anime.net/character/)
+- [Friends series guide](https://www.tbs.com/shows/friends)
+- [Warner Bros. Gran Torino film page](https://www.warnerbros.com/movies/gran-torino)
+- [Amblin’s Cast Away film page](https://amblin.com/movie/cast-away/)
+- [Berserk Memorial Edition character guide](https://berserk-me.com/character/)
+- [NARUTO's official Boruto guide](https://naruto-official.com/en/special/tbv)
+
+The Boruto batch depicts the Boruto era instead of reusing younger Naruto-era character portraits. The Berserk batch depicts Femto in his transformed form, separate from Griffith's existing human portrait.
