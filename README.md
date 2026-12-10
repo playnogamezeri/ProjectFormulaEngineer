@@ -162,3 +162,7 @@ Newly illustrated profiles use labeled, original fan art. The source guides belo
 - [NARUTO's official Boruto guide](https://naruto-official.com/en/special/tbv)
 
 The Boruto batch depicts the Boruto era instead of reusing younger Naruto-era character portraits. The Berserk batch depicts Femto in his transformed form, separate from Griffith's existing human portrait.
+
+### December 10 portrait sources
+
+The [VIZ Hunter × Hunter series guide](https://www.viz.com/hunter-x-hunter) and [Sunrise's Inuyasha production guide](https://www.sunrise-inc.co.jp/international/work/detail.php?cid=29) were used for character and continuity reference. The new profile art is original AI-generated fan illustration, not copied studio art.
