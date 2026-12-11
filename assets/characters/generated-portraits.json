@@ -227,6 +227,18 @@
     "van-hohenheim": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/van-hohenheim.webp",
     "winry-rockbell": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/winry-rockbell.webp"
   },
+  "anime/haikyu": {
+    "atsumu-miya": "fan-illustrations/anime/haikyu/atsumu-miya.webp",
+    "daichi-sawamura": "fan-illustrations/anime/haikyu/daichi-sawamura.webp",
+    "kei-tsukishima": "fan-illustrations/anime/haikyu/kei-tsukishima.webp",
+    "kenma-kozume": "fan-illustrations/anime/haikyu/kenma-kozume.webp",
+    "shoyo-hinata": "fan-illustrations/anime/haikyu/shoyo-hinata.webp",
+    "t-ru-oikawa": "fan-illustrations/anime/haikyu/t-ru-oikawa.webp",
+    "tetsur-kuroo": "fan-illustrations/anime/haikyu/tetsur-kuroo.webp",
+    "tobio-kageyama": "fan-illustrations/anime/haikyu/tobio-kageyama.webp",
+    "wakatoshi-ushijima": "fan-illustrations/anime/haikyu/wakatoshi-ushijima.webp",
+    "y-nishinoya": "fan-illustrations/anime/haikyu/y-nishinoya.webp"
+  },
   "anime/hunter-x-hunter": {
     "chrollo-lucilfer": "fan-illustrations/anime/hunter-x-hunter/chrollo-lucilfer.webp",
     "gon-freecss": "fan-illustrations/anime/hunter-x-hunter/gon-freecss.webp",
@@ -294,6 +306,17 @@
     "roronoa-zoro": "fan-illustrations/anime/one-piece/roronoa-zoro.webp",
     "sanji": "fan-illustrations/anime/one-piece/sanji.webp",
     "shanks": "fan-illustrations/anime/one-piece/shanks.webp"
+  },
+  "anime/one-punch-man": {
+    "amai-mask": "fan-illustrations/anime/one-punch-man/amai-mask.webp",
+    "bang-silver-fang": "fan-illustrations/anime/one-punch-man/bang-silver-fang.webp",
+    "blast": "fan-illustrations/anime/one-punch-man/blast.webp",
+    "fubuki": "fan-illustrations/anime/one-punch-man/fubuki.webp",
+    "garou": "fan-illustrations/anime/one-punch-man/garou.webp",
+    "genos-demon-cyborg": "fan-illustrations/anime/one-punch-man/genos-demon-cyborg.webp",
+    "king": "fan-illustrations/anime/one-punch-man/king.webp",
+    "saitama-caped-baldy": "fan-illustrations/anime/one-punch-man/saitama-caped-baldy.webp",
+    "tatsumaki": "fan-illustrations/anime/one-punch-man/tatsumaki.webp"
   },
   "anime/solo-leveling": {
     "beru": "fan-illustrations/anime/solo-leveling/beru.webp",

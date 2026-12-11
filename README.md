@@ -166,3 +166,7 @@ The Boruto batch depicts the Boruto era instead of reusing younger Naruto-era ch
 ### December 10 portrait sources
 
 The [VIZ Hunter × Hunter series guide](https://www.viz.com/hunter-x-hunter) and [Sunrise's Inuyasha production guide](https://www.sunrise-inc.co.jp/international/work/detail.php?cid=29) were used for character and continuity reference. The new profile art is original AI-generated fan illustration, not copied studio art.
+
+### December 11 portrait sources
+
+The [official One-Punch Man character directory](https://onepunchman-anime.net/character/) and [Crunchyroll's HAIKYU!! series guide](https://www.crunchyroll.com/series/GY8VM8MWY) were used to check character identities and continuity. The new images are original, labeled fan illustrations; publisher art was not copied. The combined Lord Boros / “God” dossier was left without a portrait because the reviewed illustration depicts only Boros.
