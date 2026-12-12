@@ -170,3 +170,14 @@ The [VIZ Hunter × Hunter series guide](https://www.viz.com/hunter-x-hunter) and
 ### December 11 portrait sources
 
 The [official One-Punch Man character directory](https://onepunchman-anime.net/character/) and [Crunchyroll's HAIKYU!! series guide](https://www.crunchyroll.com/series/GY8VM8MWY) were used to check character identities and continuity. The new images are original, labeled fan illustrations; publisher art was not copied. The combined Lord Boros / “God” dossier was left without a portrait because the reviewed illustration depicts only Boros.
+
+### December 12 portrait sources
+
+These guides were used to check the characters and their versions. The new portraits are labeled, original AI-generated fan illustrations; the draft does not copy production stills or cosplay photos. Fate/Zero and Fate/stay night use separate illustrations for their respective appearances.
+
+- [Official Mob Psycho 100 character guide](https://mobpsycho100.com/character/) and [second-season character guide](https://mobpsycho100.com/2nd/chara/reigen.html)
+- [Aniplex’s Fate/stay night: Unlimited Blade Works character guide](https://www.fatestaynightusa.com/ubw/chara/) and [Heaven’s Feel character guide](https://www.fatestaynightusa.com/1st/story-chara/chara.html)
+- [Aniplex’s Fate/Zero production listing](https://www.aniplex.co.jp/lineup/fate-zero/) and [Aniplex USA cast guide](https://aniplexusa.com/pdf/PR_0704_FateZero.pdf#page=4)
+- [Sony Pictures Classics’ Crouching Tiger, Hidden Dragon film guide](https://www.sonyclassics.com/film/crouchingtigerhiddendragon/) and [AFI cast listing](https://catalog.afi.com/Film/61115-CROUCHING-TIGER-HIDDEN-DRAGON?cxt=filmography)
+- [Netflix’s The Queen’s Gambit series guide](https://www.netflix.com/tudum/the-queens-gambit-limited-series)
+- [Netflix’s Cobra Kai cast and character guide](https://www.netflix.com/tudum/articles/a-guide-to-cobra-kai)
