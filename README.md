@@ -162,3 +162,22 @@ Newly illustrated profiles use labeled, original fan art. The source guides belo
 - [NARUTO's official Boruto guide](https://naruto-official.com/en/special/tbv)
 
 The Boruto batch depicts the Boruto era instead of reusing younger Naruto-era character portraits. The Berserk batch depicts Femto in his transformed form, separate from Griffith's existing human portrait.
+
+### December 10 portrait sources
+
+The [VIZ Hunter × Hunter series guide](https://www.viz.com/hunter-x-hunter) and [Sunrise's Inuyasha production guide](https://www.sunrise-inc.co.jp/international/work/detail.php?cid=29) were used for character and continuity reference. The new profile art is original AI-generated fan illustration, not copied studio art.
+
+### December 11 portrait sources
+
+The [official One-Punch Man character directory](https://onepunchman-anime.net/character/) and [Crunchyroll's HAIKYU!! series guide](https://www.crunchyroll.com/series/GY8VM8MWY) were used to check character identities and continuity. The new images are original, labeled fan illustrations; publisher art was not copied. The combined Lord Boros / “God” dossier was left without a portrait because the reviewed illustration depicts only Boros.
+
+### December 12 portrait sources
+
+These guides were used to check the characters and their versions. The new portraits are labeled, original AI-generated fan illustrations; the draft does not copy production stills or cosplay photos. Fate/Zero and Fate/stay night use separate illustrations for their respective appearances.
+
+- [Official Mob Psycho 100 character guide](https://mobpsycho100.com/character/) and [second-season character guide](https://mobpsycho100.com/2nd/chara/reigen.html)
+- [Aniplex’s Fate/stay night: Unlimited Blade Works character guide](https://www.fatestaynightusa.com/ubw/chara/) and [Heaven’s Feel character guide](https://www.fatestaynightusa.com/1st/story-chara/chara.html)
+- [Aniplex’s Fate/Zero production listing](https://www.aniplex.co.jp/lineup/fate-zero/) and [Aniplex USA cast guide](https://aniplexusa.com/pdf/PR_0704_FateZero.pdf#page=4)
+- [Sony Pictures Classics’ Crouching Tiger, Hidden Dragon film guide](https://www.sonyclassics.com/film/crouchingtigerhiddendragon/) and [AFI cast listing](https://catalog.afi.com/Film/61115-CROUCHING-TIGER-HIDDEN-DRAGON?cxt=filmography)
+- [Netflix’s The Queen’s Gambit series guide](https://www.netflix.com/tudum/the-queens-gambit-limited-series)
+- [Netflix’s Cobra Kai cast and character guide](https://www.netflix.com/tudum/articles/a-guide-to-cobra-kai)
