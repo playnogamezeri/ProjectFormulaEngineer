@@ -299,6 +299,18 @@
     "yuji-itadori": "fan-illustrations/anime/jujutsu-kaisen/yuji-itadori.webp",
     "yuta-okkotsu": "fan-illustrations/anime/jujutsu-kaisen/yuta-okkotsu.webp"
   },
+  "anime/magi": {
+    "aladdin": "fan-illustrations/anime/magi/aladdin.webp",
+    "alibaba-saluja": "fan-illustrations/anime/magi/alibaba-saluja.webp",
+    "arba-gyokuen-ren": "fan-illustrations/anime/magi/arba-gyokuen-ren.webp",
+    "hakuryuu-ren": "fan-illustrations/anime/magi/hakuryuu-ren.webp",
+    "judar": "fan-illustrations/anime/magi/judar.webp",
+    "kouen-ren": "fan-illustrations/anime/magi/kouen-ren.webp",
+    "kougyoku-ren": "fan-illustrations/anime/magi/kougyoku-ren.webp",
+    "morgiana": "fan-illustrations/anime/magi/morgiana.webp",
+    "sinbad": "fan-illustrations/anime/magi/sinbad.webp",
+    "yunan": "fan-illustrations/anime/magi/yunan.webp"
+  },
   "anime/mob-psycho-100": {
     "arataka-reigen": "fan-illustrations/anime/mob-psycho-100/arataka-reigen.webp",
     "dimple-ekubo": "fan-illustrations/anime/mob-psycho-100/dimple-ekubo.webp",
@@ -365,6 +377,18 @@
     "thomas-andre": "fan-illustrations/anime/solo-leveling/thomas-andre.webp",
     "woo-jin-chul": "fan-illustrations/anime/solo-leveling/woo-jin-chul.webp",
     "yoo-jin-ho": "fan-illustrations/anime/solo-leveling/yoo-jin-ho.webp"
+  },
+  "anime/yu-yu-hakusho": {
+    "botan": "fan-illustrations/anime/yu-yu-hakusho/botan.webp",
+    "genkai": "fan-illustrations/anime/yu-yu-hakusho/genkai.webp",
+    "hiei": "fan-illustrations/anime/yu-yu-hakusho/hiei.webp",
+    "kazuma-kuwabara": "fan-illustrations/anime/yu-yu-hakusho/kazuma-kuwabara.webp",
+    "keiko-yukimura": "fan-illustrations/anime/yu-yu-hakusho/keiko-yukimura.webp",
+    "koenma": "fan-illustrations/anime/yu-yu-hakusho/koenma.webp",
+    "kurama-shuichi-minamino": "fan-illustrations/anime/yu-yu-hakusho/kurama-shuichi-minamino.webp",
+    "shinobu-sensui": "fan-illustrations/anime/yu-yu-hakusho/shinobu-sensui.webp",
+    "younger-toguro": "fan-illustrations/anime/yu-yu-hakusho/younger-toguro.webp",
+    "yusuke-urameshi": "fan-illustrations/anime/yu-yu-hakusho/yusuke-urameshi.webp"
   },
   "film/avatar": {
     "grace-augustine": "fan-illustrations/film/avatar/grace-augustine.webp",
@@ -439,6 +463,32 @@
     "steven-jacobs": "fan-illustrations/film/rise-of-the-planet-of-the-apes/steven-jacobs.webp",
     "will-rodman": "fan-illustrations/film/rise-of-the-planet-of-the-apes/will-rodman.webp"
   },
+  "film/the-departed": {
+    "billy-costigan": "fan-illustrations/film/the-departed/billy-costigan.webp",
+    "colin-sullivan": "fan-illustrations/film/the-departed/colin-sullivan.webp",
+    "frank-costello": "fan-illustrations/film/the-departed/frank-costello.webp",
+    "george-ellerby": "fan-illustrations/film/the-departed/george-ellerby.webp",
+    "madolyn-madden": "fan-illustrations/film/the-departed/madolyn-madden.webp",
+    "mr-french": "fan-illustrations/film/the-departed/mr-french.webp",
+    "oliver-queenan": "fan-illustrations/film/the-departed/oliver-queenan.webp",
+    "sean-dignam": "fan-illustrations/film/the-departed/sean-dignam.webp"
+  },
+  "film/the-lord-of-the-rings-the-return-of-the-king": {
+    "aragorn": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/aragorn.webp",
+    "denethor": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/denethor.webp",
+    "eowyn": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/eowyn.webp",
+    "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
+    "gandalf": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gandalf.webp",
+    "gollum": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gollum.webp",
+    "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp",
+    "theoden": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/theoden.webp"
+  },
+  "film/the-lord-of-the-rings-the-two-towers": {
+    "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
+    "gandalf": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gandalf.webp",
+    "gollum": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gollum.webp",
+    "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp"
+  },
   "film/war-for-the-planet-of-the-apes": {
     "bad-ape": "fan-illustrations/film/war-for-the-planet-of-the-apes/bad-ape.webp",
     "caesar": "fan-illustrations/film/war-for-the-planet-of-the-apes/caesar.webp",
@@ -480,6 +530,14 @@
     "phoebe-buffay": "fan-illustrations/television/friends/phoebe-buffay.webp",
     "rachel-green": "fan-illustrations/television/friends/rachel-green.webp",
     "ross-geller": "fan-illustrations/television/friends/ross-geller.webp"
+  },
+  "television/parks-and-recreation": {
+    "ann-perkins": "fan-illustrations/television/parks-and-recreation/ann-perkins.webp",
+    "april-ludgate-andy-dwyer": "fan-illustrations/television/parks-and-recreation/april-ludgate-andy-dwyer.webp",
+    "ben-wyatt": "fan-illustrations/television/parks-and-recreation/ben-wyatt.webp",
+    "leslie-knope": "fan-illustrations/television/parks-and-recreation/leslie-knope.webp",
+    "ron-swanson": "fan-illustrations/television/parks-and-recreation/ron-swanson.webp",
+    "tom-haverford": "fan-illustrations/television/parks-and-recreation/tom-haverford.webp"
   },
   "television/the-office-us": {
     "andy-bernard": "fan-illustrations/television/the-office-us/andy-bernard.webp",

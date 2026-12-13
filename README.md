@@ -181,3 +181,14 @@ These guides were used to check the characters and their versions. The new portr
 - [Sony Pictures Classics’ Crouching Tiger, Hidden Dragon film guide](https://www.sonyclassics.com/film/crouchingtigerhiddendragon/) and [AFI cast listing](https://catalog.afi.com/Film/61115-CROUCHING-TIGER-HIDDEN-DRAGON?cxt=filmography)
 - [Netflix’s The Queen’s Gambit series guide](https://www.netflix.com/tudum/the-queens-gambit-limited-series)
 - [Netflix’s Cobra Kai cast and character guide](https://www.netflix.com/tudum/articles/a-guide-to-cobra-kai)
+
+### December 13 portrait sources
+
+The following studio, distributor, and cast guides were checked for character identity and continuity. The new artwork is labeled AI-generated fan illustration; no publisher stills, actor event photos, or cosplay photography were copied.
+
+- [Crunchyroll’s Yu Yu Hakusho anime guide](https://www.crunchyroll.com/series/GR9PKENW6/yu-yu-hakusho) and [Aniplex’s Magi character guide](https://www.magi-usa.com/character/)
+- AFI cast records for [The Return of the King](https://catalog.afi.com/Catalog/moviedetails/54279) and [The Two Towers](https://catalog.afi.com/Catalog/MovieDetails/53999)
+- [Warner Bros.’ The Departed listing and cast via Apple TV](https://tv.apple.com/us/movie-bundle/award-winning-contemporary-best-picture-collection/umc.cmr.its.bun.1amhtvcnpqywilcep8p8vlff3)
+- [Peacock’s Parks and Recreation series and cast guide](https://www.peacocktv.com/stream-tv/parks-and-recreation)
+
+Four Two Towers profiles deliberately share their newly illustrated Return of the King portraits: Frodo and Sam in their continuing travel costumes, Gandalf as Gandalf the White, and Gollum in the same film-trilogy form. The Two Towers’ other entries were not inferred from names alone. The Parks and Recreation combined dossier shows both April Ludgate and Andy Dwyer in its portrait.
