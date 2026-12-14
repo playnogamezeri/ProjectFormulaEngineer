@@ -192,3 +192,13 @@ The following studio, distributor, and cast guides were checked for character id
 - [Peacock’s Parks and Recreation series and cast guide](https://www.peacocktv.com/stream-tv/parks-and-recreation)
 
 Four Two Towers profiles deliberately share their newly illustrated Return of the King portraits: Frodo and Sam in their continuing travel costumes, Gandalf as Gandalf the White, and Gollum in the same film-trilogy form. The Two Towers’ other entries were not inferred from names alone. The Parks and Recreation combined dossier shows both April Ludgate and Andy Dwyer in its portrait.
+
+### December 14 portrait sources
+
+These distributor, publisher, and studio guides were used to check character identity and continuity. The portraits added in this batch are labeled AI-generated fan illustrations, not copied official art or photographs. The two shared Soul Eater profiles each show both listed characters.
+
+- [Crunchyroll’s Soul Eater series guide](https://www.crunchyroll.com/series/GYX0ZW80R/soul-eater) and [Yen Press’s Soul Eater manga catalog](https://yenpress.com/series/soul-eater)
+- [Official Re:ZERO anime character guide](https://re-zero-anime.jp/tv/character/)
+- [Production I.G’s Kuroko’s Basketball production listing](https://production-ig.co.jp/works/kurobas/)
+- [20th Century Studios’ I, Robot film guide](https://www.20thcenturystudios.com/movies/i-robot) and [the film’s cast listing](https://tv.apple.com/us/movie/i-robot/umc.cmc.5mffp3n83az89t42qnhew9vn5)
+- [Hulu’s Futurama character guide](https://www.hulu.com/guides/futurama)
