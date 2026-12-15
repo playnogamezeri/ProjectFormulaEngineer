@@ -203,6 +203,14 @@
     "tanjiro-kamado": "fan-illustrations/anime/demon-slayer/tanjiro-kamado.webp",
     "zenitsu-agatsuma": "fan-illustrations/anime/demon-slayer/zenitsu-agatsuma.webp"
   },
+  "anime/durarara": {
+    "anri-sonohara": "fan-illustrations/anime/durarara/anri-sonohara.webp",
+    "celty-sturluson": "fan-illustrations/anime/durarara/celty-sturluson.webp",
+    "izaya-orihara": "fan-illustrations/anime/durarara/izaya-orihara.webp",
+    "masaomi-kida": "fan-illustrations/anime/durarara/masaomi-kida.webp",
+    "shinra-kishitani": "fan-illustrations/anime/durarara/shinra-kishitani.webp",
+    "shizuo-heiwajima": "fan-illustrations/anime/durarara/shizuo-heiwajima.webp"
+  },
   "anime/fairy-tail": {
     "acnologia": "fan-illustrations/anime/fairy-tail/acnologia.webp",
     "erza-scarlet": "fan-illustrations/anime/fairy-tail/erza-scarlet.webp",
@@ -250,6 +258,14 @@
     "scar": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/scar.webp",
     "van-hohenheim": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/van-hohenheim.webp",
     "winry-rockbell": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/winry-rockbell.webp"
+  },
+  "anime/gurren-lagann": {
+    "kamina": "fan-illustrations/anime/gurren-lagann/kamina.webp",
+    "lordgenome": "fan-illustrations/anime/gurren-lagann/lordgenome.webp",
+    "nia-teppelin": "fan-illustrations/anime/gurren-lagann/nia-teppelin.webp",
+    "simon": "fan-illustrations/anime/gurren-lagann/simon.webp",
+    "viral": "fan-illustrations/anime/gurren-lagann/viral.webp",
+    "yoko-littner": "fan-illustrations/anime/gurren-lagann/yoko-littner.webp"
   },
   "anime/haikyu": {
     "atsumu-miya": "fan-illustrations/anime/haikyu/atsumu-miya.webp",
@@ -414,6 +430,14 @@
     "soul-eater-evans": "fan-illustrations/anime/soul-eater/soul-eater-evans.webp",
     "tsubaki-nakatsukasa": "fan-illustrations/anime/soul-eater/tsubaki-nakatsukasa.webp"
   },
+  "anime/vinland-saga": {
+    "askeladd": "fan-illustrations/anime/vinland-saga/askeladd.webp",
+    "canute": "fan-illustrations/anime/vinland-saga/canute.webp",
+    "einar": "fan-illustrations/anime/vinland-saga/einar.webp",
+    "leif-erikson": "fan-illustrations/anime/vinland-saga/leif-erikson.webp",
+    "thorfinn": "fan-illustrations/anime/vinland-saga/thorfinn.webp",
+    "thorkell": "fan-illustrations/anime/vinland-saga/thorkell.webp"
+  },
   "anime/yu-yu-hakusho": {
     "botan": "fan-illustrations/anime/yu-yu-hakusho/botan.webp",
     "genkai": "fan-illustrations/anime/yu-yu-hakusho/genkai.webp",
@@ -516,6 +540,10 @@
     "mr-french": "fan-illustrations/film/the-departed/mr-french.webp",
     "oliver-queenan": "fan-illustrations/film/the-departed/oliver-queenan.webp",
     "sean-dignam": "fan-illustrations/film/the-departed/sean-dignam.webp"
+  },
+  "film/the-lord-of-the-rings-the-fellowship-of-the-ring": {
+    "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
+    "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp"
   },
   "film/the-lord-of-the-rings-the-return-of-the-king": {
     "aragorn": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/aragorn.webp",

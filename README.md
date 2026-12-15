@@ -202,3 +202,12 @@ These distributor, publisher, and studio guides were used to check character ide
 - [Production I.G’s Kuroko’s Basketball production listing](https://production-ig.co.jp/works/kurobas/)
 - [20th Century Studios’ I, Robot film guide](https://www.20thcenturystudios.com/movies/i-robot) and [the film’s cast listing](https://tv.apple.com/us/movie/i-robot/umc.cmc.5mffp3n83az89t42qnhew9vn5)
 - [Hulu’s Futurama character guide](https://www.hulu.com/guides/futurama)
+
+### December 15 portrait sources
+
+- [Official Durarara!!×2 character directory](https://www.durarara.com/character/) and [Aniplex of America's version](https://www.durarara2usa.com/character/)
+- [Aniplex's Gurren Lagann production and cast guide](https://www.aniplex.co.jp/lineup/gurren/)
+- [Official Vinland Saga anime character directory](https://vinlandsaga.jp/character/)
+- [AFI catalog for The Fellowship of the Ring](https://catalog.afi.com/Catalog/MovieDetails/53926)
+
+The anime portraits are newly posed, labeled AI-generated fan illustrations. No publisher frames or cosplay photographs were copied. The Fellowship of the Ring profiles for Frodo and Sam reuse the earlier fan illustrations in their late-Fellowship traveling outfits, which carry across the trilogy. The crowned Return of the King portrait of Aragorn is not reused for his earlier Ranger profile.
