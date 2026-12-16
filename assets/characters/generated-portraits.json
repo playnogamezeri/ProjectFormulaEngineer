@@ -315,6 +315,14 @@
     "yuji-itadori": "fan-illustrations/anime/jujutsu-kaisen/yuji-itadori.webp",
     "yuta-okkotsu": "fan-illustrations/anime/jujutsu-kaisen/yuta-okkotsu.webp"
   },
+  "anime/k-project": {
+    "kuroh-yatogami": "fan-illustrations/anime/k-project/kuroh-yatogami.webp",
+    "mikoto-suoh": "fan-illustrations/anime/k-project/mikoto-suoh.webp",
+    "misaki-yata": "fan-illustrations/anime/k-project/misaki-yata.webp",
+    "reisi-munakata": "fan-illustrations/anime/k-project/reisi-munakata.webp",
+    "saruhiko-fushimi": "fan-illustrations/anime/k-project/saruhiko-fushimi.webp",
+    "yashiro-isana-adolf-k-weismann": "fan-illustrations/anime/k-project/yashiro-isana-adolf-k-weismann.webp"
+  },
   "anime/kurokos-basketball": {
     "atsushi-murasakibara": "fan-illustrations/anime/kurokos-basketball/atsushi-murasakibara.webp",
     "daiki-aomine": "fan-illustrations/anime/kurokos-basketball/daiki-aomine.webp",
@@ -405,6 +413,19 @@
     "rem": "fan-illustrations/anime/rezero/rem.webp",
     "roswaal-l-mathers": "fan-illustrations/anime/rezero/roswaal-l-mathers.webp",
     "subaru-natsuki": "fan-illustrations/anime/rezero/subaru-natsuki.webp"
+  },
+  "anime/rurouni-kenshin": {
+    "aoshi-shinomori": "fan-illustrations/anime/rurouni-kenshin/aoshi-shinomori.webp",
+    "hajime-sait": "fan-illustrations/anime/rurouni-kenshin/hajime-sait.webp",
+    "kaoru-kamiya": "fan-illustrations/anime/rurouni-kenshin/kaoru-kamiya.webp",
+    "kenshin-himura": "fan-illustrations/anime/rurouni-kenshin/kenshin-himura.webp",
+    "megumi-takani": "fan-illustrations/anime/rurouni-kenshin/megumi-takani.webp",
+    "sanosuke-sagara": "fan-illustrations/anime/rurouni-kenshin/sanosuke-sagara.webp"
+  },
+  "anime/samurai-champloo": {
+    "fuu-kasumi": "fan-illustrations/anime/samurai-champloo/fuu-kasumi.webp",
+    "jin": "fan-illustrations/anime/samurai-champloo/jin.webp",
+    "mugen": "fan-illustrations/anime/samurai-champloo/mugen.webp"
   },
   "anime/solo-leveling": {
     "beru": "fan-illustrations/anime/solo-leveling/beru.webp",

@@ -211,3 +211,11 @@ These distributor, publisher, and studio guides were used to check character ide
 - [AFI catalog for The Fellowship of the Ring](https://catalog.afi.com/Catalog/MovieDetails/53926)
 
 The anime portraits are newly posed, labeled AI-generated fan illustrations. No publisher frames or cosplay photographs were copied. The Fellowship of the Ring profiles for Frodo and Sam reuse the earlier fan illustrations in their late-Fellowship traveling outfits, which carry across the trilogy. The crowned Return of the King portrait of Aragorn is not reused for his earlier Ranger profile.
+
+### December 16 portrait sources
+
+These references were used to verify character identity and continuity. The profile art is newly posed, labeled AI-generated fan illustration; no publisher stills or cosplay photographs were copied.
+
+- [Official Rurouni Kenshin USA character guide](https://rurounikenshin-anime.com/character/)
+- [FlyingDog’s Samurai Champloo series listing](https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0793.html) and [Crunchyroll’s series feature](https://www.crunchyroll.com/news/features/2024/7/21/late-to-the-party-samurai-champloo)
+- [MBS’s official K: Return of Kings site](https://www.mbs.jp/k-project/)
