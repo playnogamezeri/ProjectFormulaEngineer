@@ -219,3 +219,11 @@ These references were used to verify character identity and continuity. The prof
 - [Official Rurouni Kenshin USA character guide](https://rurounikenshin-anime.com/character/)
 - [FlyingDog’s Samurai Champloo series listing](https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0793.html) and [Crunchyroll’s series feature](https://www.crunchyroll.com/news/features/2024/7/21/late-to-the-party-samurai-champloo)
 - [MBS’s official K: Return of Kings site](https://www.mbs.jp/k-project/)
+
+### December 17 portrait sources
+
+The Dragon Ball Z dossier for Son Goku (Kakarot) now uses the repository's existing Goku character illustration. The Two Towers dossier for Théoden reuses the trilogy's earlier fan portrait of the restored King of Rohan in his horse-emblazoned helmet, checked against the [Royal Armouries' production helmet reference](https://shop.royalarmouries.org/collections/helmets/products/lord-of-the-rings-helm-of-king-theoden).
+
+The ten Slam Dunk portraits are labeled, newly posed AI fan illustrations. The [official game roster](https://global.slamdunkmobile.com/) and [Toei Animation's film guide](https://www.toei-animation.com/catalog/the-first-slam-dunk/) were identity references; publisher frames were not copied.
+
+The six Peaky Blinders portraits are labeled, newly posed AI fan illustrations checked against [Netflix Tudum's cast guide](https://www.netflix.com/tudum/articles/peaky-blinders-season-6-cast-guide). Production stills were not copied.

@@ -26,6 +26,7 @@ TV_SLOT = re.compile(
 # No fuzzy matches: short names and reused names can point to different characters.
 # Each exception is qualified by series, and has an explicitly selected asset.
 ALIASES = {
+    ('dragon-ball-z', 'son-goku-kakarot'): 'goku.svg',
     # Alternate dossiers for the same existing portrait subjects.
     ('attack-on-titan', 'hange-zo'): 'hange-zoe.jpg',
     ('beelzebub', 'baby-beel-beelzebub-iv'): 'kaiser-iv.jpg',

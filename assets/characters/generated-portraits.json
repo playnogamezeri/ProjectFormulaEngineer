@@ -427,6 +427,18 @@
     "jin": "fan-illustrations/anime/samurai-champloo/jin.webp",
     "mugen": "fan-illustrations/anime/samurai-champloo/mugen.webp"
   },
+  "anime/slam-dunk": {
+    "akira-sendoh": "fan-illustrations/anime/slam-dunk/akira-sendoh.webp",
+    "coach-mitsuyoshi-anzai": "fan-illustrations/anime/slam-dunk/coach-mitsuyoshi-anzai.webp",
+    "hanamichi-sakuragi": "fan-illustrations/anime/slam-dunk/hanamichi-sakuragi.webp",
+    "haruko-akagi": "fan-illustrations/anime/slam-dunk/haruko-akagi.webp",
+    "hisashi-mitsui": "fan-illustrations/anime/slam-dunk/hisashi-mitsui.webp",
+    "kaede-rukawa": "fan-illustrations/anime/slam-dunk/kaede-rukawa.webp",
+    "kiminobu-kogure": "fan-illustrations/anime/slam-dunk/kiminobu-kogure.webp",
+    "ryota-miyagi": "fan-illustrations/anime/slam-dunk/ryota-miyagi.webp",
+    "shinichi-maki": "fan-illustrations/anime/slam-dunk/shinichi-maki.webp",
+    "takenori-akagi": "fan-illustrations/anime/slam-dunk/takenori-akagi.webp"
+  },
   "anime/solo-leveling": {
     "beru": "fan-illustrations/anime/solo-leveling/beru.webp",
     "cha-hae-in": "fan-illustrations/anime/solo-leveling/cha-hae-in.webp",
@@ -580,7 +592,8 @@
     "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
     "gandalf": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gandalf.webp",
     "gollum": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gollum.webp",
-    "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp"
+    "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp",
+    "theoden": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/theoden.webp"
   },
   "film/war-for-the-planet-of-the-apes": {
     "bad-ape": "fan-illustrations/film/war-for-the-planet-of-the-apes/bad-ape.webp",
@@ -639,6 +652,14 @@
     "leslie-knope": "fan-illustrations/television/parks-and-recreation/leslie-knope.webp",
     "ron-swanson": "fan-illustrations/television/parks-and-recreation/ron-swanson.webp",
     "tom-haverford": "fan-illustrations/television/parks-and-recreation/tom-haverford.webp"
+  },
+  "television/peaky-blinders": {
+    "ada-thorne-n-e-shelby": "fan-illustrations/television/peaky-blinders/ada-thorne-n-e-shelby.webp",
+    "alfie-solomons": "fan-illustrations/television/peaky-blinders/alfie-solomons.webp",
+    "arthur-shelby-jr": "fan-illustrations/television/peaky-blinders/arthur-shelby-jr.webp",
+    "elizabeth-polly-gray": "fan-illustrations/television/peaky-blinders/elizabeth-polly-gray.webp",
+    "sir-oswald-mosley": "fan-illustrations/television/peaky-blinders/sir-oswald-mosley.webp",
+    "thomas-tommy-shelby": "fan-illustrations/television/peaky-blinders/thomas-tommy-shelby.webp"
   },
   "television/the-office-us": {
     "andy-bernard": "fan-illustrations/television/the-office-us/andy-bernard.webp",
