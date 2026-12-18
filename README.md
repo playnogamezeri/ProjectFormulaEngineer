@@ -227,3 +227,12 @@ The Dragon Ball Z dossier for Son Goku (Kakarot) now uses the repository's exist
 The ten Slam Dunk portraits are labeled, newly posed AI fan illustrations. The [official game roster](https://global.slamdunkmobile.com/) and [Toei Animation's film guide](https://www.toei-animation.com/catalog/the-first-slam-dunk/) were identity references; publisher frames were not copied.
 
 The six Peaky Blinders portraits are labeled, newly posed AI fan illustrations checked against [Netflix Tudum's cast guide](https://www.netflix.com/tudum/articles/peaky-blinders-season-6-cast-guide). Production stills were not copied.
+
+### December 18 portrait sources
+
+- [Crunchyroll's 1998 Trigun episode and character listing](https://www.crunchyroll.com/watch/G6KE51016/murder-machine). The six reviewed portraits follow the classic anime designs, not the later reboot. Manga-only and ambiguous dossiers remain untouched.
+- [VIZ's Eyeshield 21 series and volume guides](https://www.viz.com/eyeshield-21). The ten portraits use the corresponding school and team identities, including the early Teikoku number 21 depiction for Yamato.
+- [Hulu's How I Met Your Mother cast guide](https://www.hulu.com/guides/how-i-met-your-mother). The complete six-profile site roster uses newly posed fan portraits, not cast stills.
+- [Paramount's School of Rock film and cast guide](https://www.paramountmovies.com/movies/school-of-rock). The eight portraits depict the 2003 film, not the later stage or television adaptations.
+
+All December 18 portraits are labeled AI-generated fan illustrations. Reference materials were not copied into the site.

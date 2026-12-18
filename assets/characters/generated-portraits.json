@@ -211,6 +211,18 @@
     "shinra-kishitani": "fan-illustrations/anime/durarara/shinra-kishitani.webp",
     "shizuo-heiwajima": "fan-illustrations/anime/durarara/shizuo-heiwajima.webp"
   },
+  "anime/eyeshield-21": {
+    "agon-kongo": "fan-illustrations/anime/eyeshield-21/agon-kongo.webp",
+    "gen-musashi-takekura": "fan-illustrations/anime/eyeshield-21/gen-musashi-takekura.webp",
+    "haruto-sakuraba": "fan-illustrations/anime/eyeshield-21/haruto-sakuraba.webp",
+    "mamori-anezaki": "fan-illustrations/anime/eyeshield-21/mamori-anezaki.webp",
+    "ryokan-kurita": "fan-illustrations/anime/eyeshield-21/ryokan-kurita.webp",
+    "seijuro-shin": "fan-illustrations/anime/eyeshield-21/seijuro-shin.webp",
+    "sena-kobayakawa": "fan-illustrations/anime/eyeshield-21/sena-kobayakawa.webp",
+    "takeru-yamato": "fan-illustrations/anime/eyeshield-21/takeru-yamato.webp",
+    "taro-monta-raimon": "fan-illustrations/anime/eyeshield-21/taro-monta-raimon.webp",
+    "yoichi-hiruma": "fan-illustrations/anime/eyeshield-21/yoichi-hiruma.webp"
+  },
   "anime/fairy-tail": {
     "acnologia": "fan-illustrations/anime/fairy-tail/acnologia.webp",
     "erza-scarlet": "fan-illustrations/anime/fairy-tail/erza-scarlet.webp",
@@ -463,6 +475,14 @@
     "soul-eater-evans": "fan-illustrations/anime/soul-eater/soul-eater-evans.webp",
     "tsubaki-nakatsukasa": "fan-illustrations/anime/soul-eater/tsubaki-nakatsukasa.webp"
   },
+  "anime/trigun": {
+    "legato-bluesummers": "fan-illustrations/anime/trigun/legato-bluesummers.webp",
+    "meryl-stryfe": "fan-illustrations/anime/trigun/meryl-stryfe.webp",
+    "milly-thompson": "fan-illustrations/anime/trigun/milly-thompson.webp",
+    "nicholas-d-wolfwood": "fan-illustrations/anime/trigun/nicholas-d-wolfwood.webp",
+    "rem-saverem": "fan-illustrations/anime/trigun/rem-saverem.webp",
+    "vash-the-stampede": "fan-illustrations/anime/trigun/vash-the-stampede.webp"
+  },
   "anime/vinland-saga": {
     "askeladd": "fan-illustrations/anime/vinland-saga/askeladd.webp",
     "canute": "fan-illustrations/anime/vinland-saga/canute.webp",
@@ -564,6 +584,16 @@
     "steven-jacobs": "fan-illustrations/film/rise-of-the-planet-of-the-apes/steven-jacobs.webp",
     "will-rodman": "fan-illustrations/film/rise-of-the-planet-of-the-apes/will-rodman.webp"
   },
+  "film/school-of-rock": {
+    "dewey-finn": "fan-illustrations/film/school-of-rock/dewey-finn.webp",
+    "freddy-jones": "fan-illustrations/film/school-of-rock/freddy-jones.webp",
+    "ned-schneebly": "fan-illustrations/film/school-of-rock/ned-schneebly.webp",
+    "patty-di-marco": "fan-illustrations/film/school-of-rock/patty-di-marco.webp",
+    "rosalie-mullins": "fan-illustrations/film/school-of-rock/rosalie-mullins.webp",
+    "summer-hathaway": "fan-illustrations/film/school-of-rock/summer-hathaway.webp",
+    "tomika": "fan-illustrations/film/school-of-rock/tomika.webp",
+    "zack-mooneyham": "fan-illustrations/film/school-of-rock/zack-mooneyham.webp"
+  },
   "film/the-departed": {
     "billy-costigan": "fan-illustrations/film/the-departed/billy-costigan.webp",
     "colin-sullivan": "fan-illustrations/film/the-departed/colin-sullivan.webp",
@@ -644,6 +674,14 @@
     "philip-j-fry": "fan-illustrations/television/futurama/philip-j-fry.webp",
     "prof-hubert-j-farnsworth": "fan-illustrations/television/futurama/prof-hubert-j-farnsworth.webp",
     "turanga-leela": "fan-illustrations/television/futurama/turanga-leela.webp"
+  },
+  "television/how-i-met-your-mother": {
+    "barney-stinson": "fan-illustrations/television/how-i-met-your-mother/barney-stinson.webp",
+    "lily-aldrin": "fan-illustrations/television/how-i-met-your-mother/lily-aldrin.webp",
+    "marshall-eriksen": "fan-illustrations/television/how-i-met-your-mother/marshall-eriksen.webp",
+    "robin-scherbatsky": "fan-illustrations/television/how-i-met-your-mother/robin-scherbatsky.webp",
+    "ted-mosby": "fan-illustrations/television/how-i-met-your-mother/ted-mosby.webp",
+    "tracy-mcconnell": "fan-illustrations/television/how-i-met-your-mother/tracy-mcconnell.webp"
   },
   "television/parks-and-recreation": {
     "ann-perkins": "fan-illustrations/television/parks-and-recreation/ann-perkins.webp",
