@@ -162,3 +162,77 @@ Newly illustrated profiles use labeled, original fan art. The source guides belo
 - [NARUTO's official Boruto guide](https://naruto-official.com/en/special/tbv)
 
 The Boruto batch depicts the Boruto era instead of reusing younger Naruto-era character portraits. The Berserk batch depicts Femto in his transformed form, separate from Griffith's existing human portrait.
+
+### December 10 portrait sources
+
+The [VIZ Hunter × Hunter series guide](https://www.viz.com/hunter-x-hunter) and [Sunrise's Inuyasha production guide](https://www.sunrise-inc.co.jp/international/work/detail.php?cid=29) were used for character and continuity reference. The new profile art is original AI-generated fan illustration, not copied studio art.
+
+### December 11 portrait sources
+
+The [official One-Punch Man character directory](https://onepunchman-anime.net/character/) and [Crunchyroll's HAIKYU!! series guide](https://www.crunchyroll.com/series/GY8VM8MWY) were used to check character identities and continuity. The new images are original, labeled fan illustrations; publisher art was not copied. The combined Lord Boros / “God” dossier was left without a portrait because the reviewed illustration depicts only Boros.
+
+### December 12 portrait sources
+
+These guides were used to check the characters and their versions. The new portraits are labeled, original AI-generated fan illustrations; the draft does not copy production stills or cosplay photos. Fate/Zero and Fate/stay night use separate illustrations for their respective appearances.
+
+- [Official Mob Psycho 100 character guide](https://mobpsycho100.com/character/) and [second-season character guide](https://mobpsycho100.com/2nd/chara/reigen.html)
+- [Aniplex’s Fate/stay night: Unlimited Blade Works character guide](https://www.fatestaynightusa.com/ubw/chara/) and [Heaven’s Feel character guide](https://www.fatestaynightusa.com/1st/story-chara/chara.html)
+- [Aniplex’s Fate/Zero production listing](https://www.aniplex.co.jp/lineup/fate-zero/) and [Aniplex USA cast guide](https://aniplexusa.com/pdf/PR_0704_FateZero.pdf#page=4)
+- [Sony Pictures Classics’ Crouching Tiger, Hidden Dragon film guide](https://www.sonyclassics.com/film/crouchingtigerhiddendragon/) and [AFI cast listing](https://catalog.afi.com/Film/61115-CROUCHING-TIGER-HIDDEN-DRAGON?cxt=filmography)
+- [Netflix’s The Queen’s Gambit series guide](https://www.netflix.com/tudum/the-queens-gambit-limited-series)
+- [Netflix’s Cobra Kai cast and character guide](https://www.netflix.com/tudum/articles/a-guide-to-cobra-kai)
+
+### December 13 portrait sources
+
+The following studio, distributor, and cast guides were checked for character identity and continuity. The new artwork is labeled AI-generated fan illustration; no publisher stills, actor event photos, or cosplay photography were copied.
+
+- [Crunchyroll’s Yu Yu Hakusho anime guide](https://www.crunchyroll.com/series/GR9PKENW6/yu-yu-hakusho) and [Aniplex’s Magi character guide](https://www.magi-usa.com/character/)
+- AFI cast records for [The Return of the King](https://catalog.afi.com/Catalog/moviedetails/54279) and [The Two Towers](https://catalog.afi.com/Catalog/MovieDetails/53999)
+- [Warner Bros.’ The Departed listing and cast via Apple TV](https://tv.apple.com/us/movie-bundle/award-winning-contemporary-best-picture-collection/umc.cmr.its.bun.1amhtvcnpqywilcep8p8vlff3)
+- [Peacock’s Parks and Recreation series and cast guide](https://www.peacocktv.com/stream-tv/parks-and-recreation)
+
+Four Two Towers profiles deliberately share their newly illustrated Return of the King portraits: Frodo and Sam in their continuing travel costumes, Gandalf as Gandalf the White, and Gollum in the same film-trilogy form. The Two Towers’ other entries were not inferred from names alone. The Parks and Recreation combined dossier shows both April Ludgate and Andy Dwyer in its portrait.
+
+### December 14 portrait sources
+
+These distributor, publisher, and studio guides were used to check character identity and continuity. The portraits added in this batch are labeled AI-generated fan illustrations, not copied official art or photographs. The two shared Soul Eater profiles each show both listed characters.
+
+- [Crunchyroll’s Soul Eater series guide](https://www.crunchyroll.com/series/GYX0ZW80R/soul-eater) and [Yen Press’s Soul Eater manga catalog](https://yenpress.com/series/soul-eater)
+- [Official Re:ZERO anime character guide](https://re-zero-anime.jp/tv/character/)
+- [Production I.G’s Kuroko’s Basketball production listing](https://production-ig.co.jp/works/kurobas/)
+- [20th Century Studios’ I, Robot film guide](https://www.20thcenturystudios.com/movies/i-robot) and [the film’s cast listing](https://tv.apple.com/us/movie/i-robot/umc.cmc.5mffp3n83az89t42qnhew9vn5)
+- [Hulu’s Futurama character guide](https://www.hulu.com/guides/futurama)
+
+### December 15 portrait sources
+
+- [Official Durarara!!×2 character directory](https://www.durarara.com/character/) and [Aniplex of America's version](https://www.durarara2usa.com/character/)
+- [Aniplex's Gurren Lagann production and cast guide](https://www.aniplex.co.jp/lineup/gurren/)
+- [Official Vinland Saga anime character directory](https://vinlandsaga.jp/character/)
+- [AFI catalog for The Fellowship of the Ring](https://catalog.afi.com/Catalog/MovieDetails/53926)
+
+The anime portraits are newly posed, labeled AI-generated fan illustrations. No publisher frames or cosplay photographs were copied. The Fellowship of the Ring profiles for Frodo and Sam reuse the earlier fan illustrations in their late-Fellowship traveling outfits, which carry across the trilogy. The crowned Return of the King portrait of Aragorn is not reused for his earlier Ranger profile.
+
+### December 16 portrait sources
+
+These references were used to verify character identity and continuity. The profile art is newly posed, labeled AI-generated fan illustration; no publisher stills or cosplay photographs were copied.
+
+- [Official Rurouni Kenshin USA character guide](https://rurounikenshin-anime.com/character/)
+- [FlyingDog’s Samurai Champloo series listing](https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0793.html) and [Crunchyroll’s series feature](https://www.crunchyroll.com/news/features/2024/7/21/late-to-the-party-samurai-champloo)
+- [MBS’s official K: Return of Kings site](https://www.mbs.jp/k-project/)
+
+### December 17 portrait sources
+
+The Dragon Ball Z dossier for Son Goku (Kakarot) now uses the repository's existing Goku character illustration. The Two Towers dossier for Théoden reuses the trilogy's earlier fan portrait of the restored King of Rohan in his horse-emblazoned helmet, checked against the [Royal Armouries' production helmet reference](https://shop.royalarmouries.org/collections/helmets/products/lord-of-the-rings-helm-of-king-theoden).
+
+The ten Slam Dunk portraits are labeled, newly posed AI fan illustrations. The [official game roster](https://global.slamdunkmobile.com/) and [Toei Animation's film guide](https://www.toei-animation.com/catalog/the-first-slam-dunk/) were identity references; publisher frames were not copied.
+
+The six Peaky Blinders portraits are labeled, newly posed AI fan illustrations checked against [Netflix Tudum's cast guide](https://www.netflix.com/tudum/articles/peaky-blinders-season-6-cast-guide). Production stills were not copied.
+
+### December 18 portrait sources
+
+- [Crunchyroll's 1998 Trigun episode and character listing](https://www.crunchyroll.com/watch/G6KE51016/murder-machine). The six reviewed portraits follow the classic anime designs, not the later reboot. Manga-only and ambiguous dossiers remain untouched.
+- [VIZ's Eyeshield 21 series and volume guides](https://www.viz.com/eyeshield-21). The ten portraits use the corresponding school and team identities, including the early Teikoku number 21 depiction for Yamato.
+- [Hulu's How I Met Your Mother cast guide](https://www.hulu.com/guides/how-i-met-your-mother). The complete six-profile site roster uses newly posed fan portraits, not cast stills.
+- [Paramount's School of Rock film and cast guide](https://www.paramountmovies.com/movies/school-of-rock). The eight portraits depict the 2003 film, not the later stage or television adaptations.
+
+All December 18 portraits are labeled AI-generated fan illustrations. Reference materials were not copied into the site.
