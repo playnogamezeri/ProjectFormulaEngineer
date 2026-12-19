@@ -203,6 +203,14 @@
     "tanjiro-kamado": "fan-illustrations/anime/demon-slayer/tanjiro-kamado.webp",
     "zenitsu-agatsuma": "fan-illustrations/anime/demon-slayer/zenitsu-agatsuma.webp"
   },
+  "anime/dragon-ball-z": {
+    "bulma": "fan-illustrations/anime/dragon-ball-z/bulma.webp",
+    "cell": "fan-illustrations/anime/dragon-ball-z/cell.webp",
+    "frieza": "fan-illustrations/anime/dragon-ball-z/frieza.webp",
+    "future-trunks": "fan-illustrations/anime/dragon-ball-z/future-trunks.webp",
+    "krillin": "fan-illustrations/anime/dragon-ball-z/krillin.webp",
+    "majin-buu": "fan-illustrations/anime/dragon-ball-z/majin-buu.webp"
+  },
   "anime/durarara": {
     "anri-sonohara": "fan-illustrations/anime/durarara/anri-sonohara.webp",
     "celty-sturluson": "fan-illustrations/anime/durarara/celty-sturluson.webp",
@@ -270,6 +278,18 @@
     "scar": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/scar.webp",
     "van-hohenheim": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/van-hohenheim.webp",
     "winry-rockbell": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/winry-rockbell.webp"
+  },
+  "anime/gintama": {
+    "gintoki-sakata": "fan-illustrations/anime/gintama/gintoki-sakata.webp",
+    "isao-kondo": "fan-illustrations/anime/gintama/isao-kondo.webp",
+    "kagura": "fan-illustrations/anime/gintama/kagura.webp",
+    "kamui": "fan-illustrations/anime/gintama/kamui.webp",
+    "kotaro-katsura": "fan-illustrations/anime/gintama/kotaro-katsura.webp",
+    "shinpachi-shimura": "fan-illustrations/anime/gintama/shinpachi-shimura.webp",
+    "shinsuke-takasugi": "fan-illustrations/anime/gintama/shinsuke-takasugi.webp",
+    "sougo-okita": "fan-illustrations/anime/gintama/sougo-okita.webp",
+    "toshiro-hijikata": "fan-illustrations/anime/gintama/toshiro-hijikata.webp",
+    "utsuro-yoshida-shouyou": "fan-illustrations/anime/gintama/utsuro-yoshida-shouyou.webp"
   },
   "anime/gurren-lagann": {
     "kamina": "fan-illustrations/anime/gurren-lagann/kamina.webp",
@@ -520,6 +540,14 @@
     "stan": "fan-illustrations/film/cast-away/stan.webp",
     "wilson": "fan-illustrations/film/cast-away/wilson.webp"
   },
+  "film/catch-me-if-you-can": {
+    "brenda-strong": "fan-illustrations/film/catch-me-if-you-can/brenda-strong.webp",
+    "carl-hanratty": "fan-illustrations/film/catch-me-if-you-can/carl-hanratty.webp",
+    "frank-abagnale-jr": "fan-illustrations/film/catch-me-if-you-can/frank-abagnale-jr.webp",
+    "frank-abagnale-sr": "fan-illustrations/film/catch-me-if-you-can/frank-abagnale-sr.webp",
+    "paula-abagnale": "fan-illustrations/film/catch-me-if-you-can/paula-abagnale.webp",
+    "roger-strong": "fan-illustrations/film/catch-me-if-you-can/roger-strong.webp"
+  },
   "film/crouching-tiger-hidden-dragon": {
     "jade-fox": "fan-illustrations/film/crouching-tiger-hidden-dragon/jade-fox.webp",
     "jen-yu": "fan-illustrations/film/crouching-tiger-hidden-dragon/jen-yu.webp",
@@ -698,6 +726,14 @@
     "elizabeth-polly-gray": "fan-illustrations/television/peaky-blinders/elizabeth-polly-gray.webp",
     "sir-oswald-mosley": "fan-illustrations/television/peaky-blinders/sir-oswald-mosley.webp",
     "thomas-tommy-shelby": "fan-illustrations/television/peaky-blinders/thomas-tommy-shelby.webp"
+  },
+  "television/the-fresh-prince-of-bel-air": {
+    "carlton-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/carlton-banks.webp",
+    "geoffrey-butler": "fan-illustrations/television/the-fresh-prince-of-bel-air/geoffrey-butler.webp",
+    "hilary-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/hilary-banks.webp",
+    "philip-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/philip-banks.webp",
+    "vivian-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/vivian-banks.webp",
+    "william-will-smith": "fan-illustrations/television/the-fresh-prince-of-bel-air/william-will-smith.webp"
   },
   "television/the-office-us": {
     "andy-bernard": "fan-illustrations/television/the-office-us/andy-bernard.webp",

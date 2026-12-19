@@ -236,3 +236,7 @@ The six Peaky Blinders portraits are labeled, newly posed AI fan illustrations c
 - [Paramount's School of Rock film and cast guide](https://www.paramountmovies.com/movies/school-of-rock). The eight portraits depict the 2003 film, not the later stage or television adaptations.
 
 All December 18 portraits are labeled AI-generated fan illustrations. Reference materials were not copied into the site.
+
+### Portrait batch: Dragon Ball Z, Gintama, Catch Me If You Can, and The Fresh Prince of Bel-Air
+
+The 28 portraits in this batch are AI-generated, unofficial fan illustrations. The [Dragon Ball Official Site](https://en.dragon-ball-official.com/news/01_3864.html), [Shōnen Jump's Gintama guide](https://www.shonenjump.com/j/rensai/gintama/), [Paramount cast listing](https://www.paramountmovies.com/movies/catch-me-if-you-can), and [Warner Bros. Discovery's original cast reunion release](https://press.wbd.com/us/media-release/hbo-max/will-smith-shares-first-trailer-fresh-prince-reunion-special-hbo-max) are identity references, not artwork sources.
