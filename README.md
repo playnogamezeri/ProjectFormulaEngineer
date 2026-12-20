@@ -240,3 +240,7 @@ All December 18 portraits are labeled AI-generated fan illustrations. Reference 
 ### Portrait batch: Dragon Ball Z, Gintama, Catch Me If You Can, and The Fresh Prince of Bel-Air
 
 The 28 portraits in this batch are AI-generated, unofficial fan illustrations. The [Dragon Ball Official Site](https://en.dragon-ball-official.com/news/01_3864.html), [Shōnen Jump's Gintama guide](https://www.shonenjump.com/j/rensai/gintama/), [Paramount cast listing](https://www.paramountmovies.com/movies/catch-me-if-you-can), and [Warner Bros. Discovery's original cast reunion release](https://press.wbd.com/us/media-release/hbo-max/will-smith-shares-first-trailer-fresh-prince-reunion-special-hbo-max) are identity references, not artwork sources.
+
+### Portrait batch: Food Wars! and Shaman King
+
+These 20 newly posed, unofficial AI-generated fan illustrations were checked against the roster identities. [VIZ's Food Wars! catalog](https://www.viz.com/food-wars) and [Kodansha's Shaman King guide](https://kodansha.us/series/shaman-king/) were used as identity references, not as portrait artwork sources.
