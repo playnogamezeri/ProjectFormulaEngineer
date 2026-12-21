@@ -179,6 +179,16 @@
     "vicious": "fan-illustrations/anime/cowboy-bebop/vicious.webp",
     "vincent-volaju": "fan-illustrations/anime/cowboy-bebop/vincent-volaju.webp"
   },
+  "anime/d-gray-man": {
+    "allen-walker": "fan-illustrations/anime/d-gray-man/allen-walker.webp",
+    "cross-marian": "fan-illustrations/anime/d-gray-man/cross-marian.webp",
+    "lavi": "fan-illustrations/anime/d-gray-man/lavi.webp",
+    "lenalee-lee": "fan-illustrations/anime/d-gray-man/lenalee-lee.webp",
+    "road-kamelot": "fan-illustrations/anime/d-gray-man/road-kamelot.webp",
+    "the-millennium-earl": "fan-illustrations/anime/d-gray-man/the-millennium-earl.webp",
+    "tyki-mikk": "fan-illustrations/anime/d-gray-man/tyki-mikk.webp",
+    "yu-kanda": "fan-illustrations/anime/d-gray-man/yu-kanda.webp"
+  },
   "anime/death-note": {
     "l-lawliet": "fan-illustrations/anime/death-note/l-lawliet.webp",
     "light-yagami": "fan-illustrations/anime/death-note/light-yagami.webp",
@@ -519,6 +529,18 @@
     "soul-eater-evans": "fan-illustrations/anime/soul-eater/soul-eater-evans.webp",
     "tsubaki-nakatsukasa": "fan-illustrations/anime/soul-eater/tsubaki-nakatsukasa.webp"
   },
+  "anime/the-prince-of-tennis": {
+    "eiji-kikumaru": "fan-illustrations/anime/the-prince-of-tennis/eiji-kikumaru.webp",
+    "genichiro-sanada": "fan-illustrations/anime/the-prince-of-tennis/genichiro-sanada.webp",
+    "keigo-atobe": "fan-illustrations/anime/the-prince-of-tennis/keigo-atobe.webp",
+    "kunimitsu-tezuka": "fan-illustrations/anime/the-prince-of-tennis/kunimitsu-tezuka.webp",
+    "kuranosuke-shiraishi": "fan-illustrations/anime/the-prince-of-tennis/kuranosuke-shiraishi.webp",
+    "ryoma-echizen": "fan-illustrations/anime/the-prince-of-tennis/ryoma-echizen.webp",
+    "sadaharu-inui": "fan-illustrations/anime/the-prince-of-tennis/sadaharu-inui.webp",
+    "seiichi-yukimura": "fan-illustrations/anime/the-prince-of-tennis/seiichi-yukimura.webp",
+    "shuichiro-oishi": "fan-illustrations/anime/the-prince-of-tennis/shuichiro-oishi.webp",
+    "shusuke-fuji": "fan-illustrations/anime/the-prince-of-tennis/shusuke-fuji.webp"
+  },
   "anime/trigun": {
     "legato-bluesummers": "fan-illustrations/anime/trigun/legato-bluesummers.webp",
     "meryl-stryfe": "fan-illustrations/anime/trigun/meryl-stryfe.webp",
@@ -535,6 +557,16 @@
     "thorfinn": "fan-illustrations/anime/vinland-saga/thorfinn.webp",
     "thorkell": "fan-illustrations/anime/vinland-saga/thorkell.webp"
   },
+  "anime/your-lie-in-april": {
+    "hiroko-seto": "fan-illustrations/anime/your-lie-in-april/hiroko-seto.webp",
+    "k-sei-arima": "fan-illustrations/anime/your-lie-in-april/k-sei-arima.webp",
+    "kaori-miyazono": "fan-illustrations/anime/your-lie-in-april/kaori-miyazono.webp",
+    "nagi-aiza": "fan-illustrations/anime/your-lie-in-april/nagi-aiza.webp",
+    "ry-ta-watari": "fan-illustrations/anime/your-lie-in-april/ry-ta-watari.webp",
+    "saki-arima": "fan-illustrations/anime/your-lie-in-april/saki-arima.webp",
+    "takeshi-aiza": "fan-illustrations/anime/your-lie-in-april/takeshi-aiza.webp",
+    "tsubaki-sawabe": "fan-illustrations/anime/your-lie-in-april/tsubaki-sawabe.webp"
+  },
   "anime/yu-yu-hakusho": {
     "botan": "fan-illustrations/anime/yu-yu-hakusho/botan.webp",
     "genkai": "fan-illustrations/anime/yu-yu-hakusho/genkai.webp",
@@ -546,6 +578,14 @@
     "shinobu-sensui": "fan-illustrations/anime/yu-yu-hakusho/shinobu-sensui.webp",
     "younger-toguro": "fan-illustrations/anime/yu-yu-hakusho/younger-toguro.webp",
     "yusuke-urameshi": "fan-illustrations/anime/yu-yu-hakusho/yusuke-urameshi.webp"
+  },
+  "film/21-jump-street": {
+    "captain-dickson": "fan-illustrations/film/21-jump-street/captain-dickson.webp",
+    "eric-molson": "fan-illustrations/film/21-jump-street/eric-molson.webp",
+    "greg-jenko": "fan-illustrations/film/21-jump-street/greg-jenko.webp",
+    "molly-tracey": "fan-illustrations/film/21-jump-street/molly-tracey.webp",
+    "morton-schmidt": "fan-illustrations/film/21-jump-street/morton-schmidt.webp",
+    "mr-walters": "fan-illustrations/film/21-jump-street/mr-walters.webp"
   },
   "film/avatar": {
     "grace-augustine": "fan-illustrations/film/avatar/grace-augustine.webp",
@@ -625,6 +665,16 @@
     "romilly": "fan-illustrations/film/interstellar/romilly.webp",
     "tars": "fan-illustrations/film/interstellar/tars.webp",
     "tom-cooper": "fan-illustrations/film/interstellar/tom-cooper.webp"
+  },
+  "film/mean-girls": {
+    "aaron-samuels": "fan-illustrations/film/mean-girls/aaron-samuels.webp",
+    "cady-heron": "fan-illustrations/film/mean-girls/cady-heron.webp",
+    "damian-leigh": "fan-illustrations/film/mean-girls/damian-leigh.webp",
+    "gretchen-wieners": "fan-illustrations/film/mean-girls/gretchen-wieners.webp",
+    "janis-ian": "fan-illustrations/film/mean-girls/janis-ian.webp",
+    "karen-smith": "fan-illustrations/film/mean-girls/karen-smith.webp",
+    "ms-norbury": "fan-illustrations/film/mean-girls/ms-norbury.webp",
+    "regina-george": "fan-illustrations/film/mean-girls/regina-george.webp"
   },
   "film/rise-of-the-planet-of-the-apes": {
     "caesar": "fan-illustrations/film/rise-of-the-planet-of-the-apes/caesar.webp",
@@ -711,6 +761,14 @@
     "samantha-larusso": "fan-illustrations/television/cobra-kai/samantha-larusso.webp",
     "tory-nichols": "fan-illustrations/television/cobra-kai/tory-nichols.webp"
   },
+  "television/friday-night-lights": {
+    "eric-taylor": "fan-illustrations/television/friday-night-lights/eric-taylor.webp",
+    "matt-saracen": "fan-illustrations/television/friday-night-lights/matt-saracen.webp",
+    "tami-taylor": "fan-illustrations/television/friday-night-lights/tami-taylor.webp",
+    "tim-riggins": "fan-illustrations/television/friday-night-lights/tim-riggins.webp",
+    "tyra-collette": "fan-illustrations/television/friday-night-lights/tyra-collette.webp",
+    "vince-howard": "fan-illustrations/television/friday-night-lights/vince-howard.webp"
+  },
   "television/friends": {
     "chandler-bing": "fan-illustrations/television/friends/chandler-bing.webp",
     "joey-tribbiani": "fan-illustrations/television/friends/joey-tribbiani.webp",
@@ -750,6 +808,14 @@
     "elizabeth-polly-gray": "fan-illustrations/television/peaky-blinders/elizabeth-polly-gray.webp",
     "sir-oswald-mosley": "fan-illustrations/television/peaky-blinders/sir-oswald-mosley.webp",
     "thomas-tommy-shelby": "fan-illustrations/television/peaky-blinders/thomas-tommy-shelby.webp"
+  },
+  "television/prison-break": {
+    "alexander-mahone": "fan-illustrations/television/prison-break/alexander-mahone.webp",
+    "dr-sara-tancredi": "fan-illustrations/television/prison-break/dr-sara-tancredi.webp",
+    "fernando-sucre": "fan-illustrations/television/prison-break/fernando-sucre.webp",
+    "lincoln-burrows": "fan-illustrations/television/prison-break/lincoln-burrows.webp",
+    "michael-scofield": "fan-illustrations/television/prison-break/michael-scofield.webp",
+    "theodore-t-bag-bagwell": "fan-illustrations/television/prison-break/theodore-t-bag-bagwell.webp"
   },
   "television/the-fresh-prince-of-bel-air": {
     "carlton-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/carlton-banks.webp",

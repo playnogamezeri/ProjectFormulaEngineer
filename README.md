@@ -244,3 +244,7 @@ The 28 portraits in this batch are AI-generated, unofficial fan illustrations. T
 ### Portrait batch: Food Wars! and Shaman King
 
 These 20 newly posed, unofficial AI-generated fan illustrations were checked against the roster identities. [VIZ's Food Wars! catalog](https://www.viz.com/food-wars) and [Kodansha's Shaman King guide](https://kodansha.us/series/shaman-king/) were used as identity references, not as portrait artwork sources.
+
+### Portrait batch: D.Gray-man, The Prince of Tennis, Your Lie in April, 21 Jump Street, Mean Girls, Friday Night Lights, and Prison Break
+
+These 52 newly posed, unofficial AI-generated fan illustrations use the following sources to check character identities and continuity, not as portrait artwork sources: the [D.Gray-man anime character guide](https://dgrayman-anime.com/character/character.html), the [official Prince of Tennis character guide](https://tenipuri.jp/character/rikkai), [A-1 Pictures' Your Lie in April project page](https://a1p.jp/works/kimiuso/), [Sony Pictures' 21 Jump Street page](https://www.sonypictures.com/movies/21jumpstreet), [Paramount's Mean Girls (2004) page](https://www.paramount.com/movies/mean-girls), [Paramount+'s Friday Night Lights series guide](https://www.paramountplus.com/sneak-peak/where-to-watch-friday-night-lights/), and [Netflix Tudum's Prison Break series guide](https://www.netflix.com/tudum/articles/prison-break-release-date-news).
