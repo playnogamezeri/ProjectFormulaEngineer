@@ -1,4 +1,13 @@
 {
+  "anime/akame-ga-kill": {
+    "bols": "fan-illustrations/anime/akame-ga-kill/bols.webp",
+    "dr-stylish": "fan-illustrations/anime/akame-ga-kill/dr-stylish.webp",
+    "honest": "fan-illustrations/anime/akame-ga-kill/honest.webp",
+    "run": "fan-illustrations/anime/akame-ga-kill/run.webp",
+    "susanoo": "fan-illustrations/anime/akame-ga-kill/susanoo.webp",
+    "syura": "fan-illustrations/anime/akame-ga-kill/syura.webp",
+    "the-emperor": "fan-illustrations/anime/akame-ga-kill/the-emperor.webp"
+  },
   "anime/berserk": {
     "griffith-femto": "fan-illustrations/anime/berserk/griffith-femto.webp",
     "judeau": "fan-illustrations/anime/berserk/judeau.webp",
@@ -333,6 +342,18 @@
     "wakatoshi-ushijima": "fan-illustrations/anime/haikyu/wakatoshi-ushijima.webp",
     "y-nishinoya": "fan-illustrations/anime/haikyu/y-nishinoya.webp"
   },
+  "anime/hajime-no-ippo": {
+    "alexander-volg-zangief": "fan-illustrations/anime/hajime-no-ippo/alexander-volg-zangief.webp",
+    "aoki-kimura": "fan-illustrations/anime/hajime-no-ippo/aoki-kimura.webp",
+    "eiji-date": "fan-illustrations/anime/hajime-no-ippo/eiji-date.webp",
+    "genji-kamogawa": "fan-illustrations/anime/hajime-no-ippo/genji-kamogawa.webp",
+    "ichir-miyata": "fan-illustrations/anime/hajime-no-ippo/ichir-miyata.webp",
+    "ippo-makunouchi": "fan-illustrations/anime/hajime-no-ippo/ippo-makunouchi.webp",
+    "mamoru-takamura": "fan-illustrations/anime/hajime-no-ippo/mamoru-takamura.webp",
+    "ricardo-mart-nez": "fan-illustrations/anime/hajime-no-ippo/ricardo-mart-nez.webp",
+    "ry-mashiba": "fan-illustrations/anime/hajime-no-ippo/ry-mashiba.webp",
+    "takeshi-send": "fan-illustrations/anime/hajime-no-ippo/takeshi-send.webp"
+  },
   "anime/hunter-x-hunter": {
     "chrollo-lucilfer": "fan-illustrations/anime/hunter-x-hunter/chrollo-lucilfer.webp",
     "gon-freecss": "fan-illustrations/anime/hunter-x-hunter/gon-freecss.webp",
@@ -597,6 +618,13 @@
     "trudy-chacon": "fan-illustrations/film/avatar/trudy-chacon.webp",
     "tsutey": "fan-illustrations/film/avatar/tsutey.webp"
   },
+  "film/black-swan": {
+    "beth-macintyre": "fan-illustrations/film/black-swan/beth-macintyre.webp",
+    "erica-sayers": "fan-illustrations/film/black-swan/erica-sayers.webp",
+    "lily": "fan-illustrations/film/black-swan/lily.webp",
+    "nina-sayers": "fan-illustrations/film/black-swan/nina-sayers.webp",
+    "thomas-leroy": "fan-illustrations/film/black-swan/thomas-leroy.webp"
+  },
   "film/cast-away": {
     "bettina-peterson": "fan-illustrations/film/cast-away/bettina-peterson.webp",
     "chuck-noland": "fan-illustrations/film/cast-away/chuck-noland.webp",
@@ -696,6 +724,12 @@
     "tomika": "fan-illustrations/film/school-of-rock/tomika.webp",
     "zack-mooneyham": "fan-illustrations/film/school-of-rock/zack-mooneyham.webp"
   },
+  "film/the-dark-knight-rises": {
+    "bane": "fan-illustrations/film/the-dark-knight-rises/bane.webp",
+    "john-blake": "fan-illustrations/film/the-dark-knight-rises/john-blake.webp",
+    "selina-kyle": "fan-illustrations/film/the-dark-knight-rises/selina-kyle.webp",
+    "talia-al-ghul": "fan-illustrations/film/the-dark-knight-rises/talia-al-ghul.webp"
+  },
   "film/the-departed": {
     "billy-costigan": "fan-illustrations/film/the-departed/billy-costigan.webp",
     "colin-sullivan": "fan-illustrations/film/the-departed/colin-sullivan.webp",
@@ -792,6 +826,13 @@
     "robin-scherbatsky": "fan-illustrations/television/how-i-met-your-mother/robin-scherbatsky.webp",
     "ted-mosby": "fan-illustrations/television/how-i-met-your-mother/ted-mosby.webp",
     "tracy-mcconnell": "fan-illustrations/television/how-i-met-your-mother/tracy-mcconnell.webp"
+  },
+  "television/it-s-always-sunny-in-philadelphia": {
+    "charlie-kelly": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/charlie-kelly.webp",
+    "deandra-sweet-dee-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/deandra-sweet-dee-reynolds.webp",
+    "dennis-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/dennis-reynolds.webp",
+    "frank-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/frank-reynolds.webp",
+    "ronald-mac-mcdonald": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/ronald-mac-mcdonald.webp"
   },
   "television/parks-and-recreation": {
     "ann-perkins": "fan-illustrations/television/parks-and-recreation/ann-perkins.webp",
