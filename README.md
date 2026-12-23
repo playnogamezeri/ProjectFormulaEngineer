@@ -252,3 +252,15 @@ These 52 newly posed, unofficial AI-generated fan illustrations use the followin
 ### Portrait batch: Akame ga Kill!, Hajime no Ippo, The Dark Knight Rises, Black Swan, and It's Always Sunny in Philadelphia
 
 These are newly posed, labeled AI-generated fan illustrations. The [Akame ga Kill! character guide](https://akame.tv/character.html), [Nippon TV's Hajime no Ippo guide](https://www.ntv.co.jp/english/pc/2011/03/hajime-no-ippo-the-fighting.html), [DC's The Dark Knight Rises film guide](https://www.dc.com/movies/the-dark-knight-rises-2012), [Searchlight's Black Swan film guide](https://www.searchlightpictures.com/blackswan/), and [FX's Sunny cast guide](https://www.fxnetworks.com/shows/its-always-sunny-in-philadelphia/cast) were consulted as identity and continuity references, not as artwork sources.
+
+### Portrait batch: Tokyo Ghoul, Hitman Reborn!, Fast Five, 2 Fast 2 Furious, (500) Days of Summer, and Arrested Development
+
+All additions are newly posed, labeled AI-generated fan illustrations. The sources below were consulted for identity and continuity, not copied as portrait artwork.
+
+- [Marvelous' Tokyo Ghoul:re guide](https://www.marv.jp/special/tokyoghoul/chara.html) and [Crunchyroll's Tokyo Ghoul series page](https://www.crunchyroll.com/series/G6NV7Z50Y/tokyo-ghoul)
+- [the Reborn! anime character guide](https://www.marv.jp/special/reborn/character/index.html) and [official anniversary roster](https://khreborn-anime.jp/news/30/)
+- [Universal's Fast Five guide](https://www.universalpicturesathome.com/movies/fast-five)
+- [Netflix's Arrested Development cast announcement](https://about.netflix.com/en/news/the-bluths-are-back-again)
+- [Searchlight's (500) Days of Summer guide](https://www.searchlightpictures.com/500daysofsummer/) and [the AFI catalog](https://catalog.afi.com/Film/67259-%28500%29-DAYS-OF-SUMMER)
+
+- [Universal's 2 Fast 2 Furious entry](https://www.universalpicturesathome.com/movies/fast-furious-collection-1-2)

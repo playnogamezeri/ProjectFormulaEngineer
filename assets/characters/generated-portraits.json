@@ -354,6 +354,18 @@
     "ry-mashiba": "fan-illustrations/anime/hajime-no-ippo/ry-mashiba.webp",
     "takeshi-send": "fan-illustrations/anime/hajime-no-ippo/takeshi-send.webp"
   },
+  "anime/hitman-reborn": {
+    "byakuran": "fan-illustrations/anime/hitman-reborn/byakuran.webp",
+    "hayato-gokudera": "fan-illustrations/anime/hitman-reborn/hayato-gokudera.webp",
+    "kyoya-hibari": "fan-illustrations/anime/hitman-reborn/kyoya-hibari.webp",
+    "lambo": "fan-illustrations/anime/hitman-reborn/lambo.webp",
+    "mukuro-rokudo-chrome": "fan-illustrations/anime/hitman-reborn/mukuro-rokudo-chrome.webp",
+    "reborn": "fan-illustrations/anime/hitman-reborn/reborn.webp",
+    "ryohei-sasagawa": "fan-illustrations/anime/hitman-reborn/ryohei-sasagawa.webp",
+    "takeshi-yamamoto": "fan-illustrations/anime/hitman-reborn/takeshi-yamamoto.webp",
+    "tsunayoshi-tsuna-sawada": "fan-illustrations/anime/hitman-reborn/tsunayoshi-tsuna-sawada.webp",
+    "xanxus": "fan-illustrations/anime/hitman-reborn/xanxus.webp"
+  },
   "anime/hunter-x-hunter": {
     "chrollo-lucilfer": "fan-illustrations/anime/hunter-x-hunter/chrollo-lucilfer.webp",
     "gon-freecss": "fan-illustrations/anime/hunter-x-hunter/gon-freecss.webp",
@@ -562,6 +574,18 @@
     "shuichiro-oishi": "fan-illustrations/anime/the-prince-of-tennis/shuichiro-oishi.webp",
     "shusuke-fuji": "fan-illustrations/anime/the-prince-of-tennis/shusuke-fuji.webp"
   },
+  "anime/tokyo-ghoul": {
+    "eto-yoshimura-sen-takatsuki": "fan-illustrations/anime/tokyo-ghoul/eto-yoshimura-sen-takatsuki.webp",
+    "juuzou-suzuya": "fan-illustrations/anime/tokyo-ghoul/juuzou-suzuya.webp",
+    "ken-kaneki-haise-sasaki": "fan-illustrations/anime/tokyo-ghoul/ken-kaneki-haise-sasaki.webp",
+    "kishou-arima": "fan-illustrations/anime/tokyo-ghoul/kishou-arima.webp",
+    "koutarou-amon": "fan-illustrations/anime/tokyo-ghoul/koutarou-amon.webp",
+    "nimura-furuta-kichimura-washuu": "fan-illustrations/anime/tokyo-ghoul/nimura-furuta-kichimura-washuu.webp",
+    "rize-kamishiro": "fan-illustrations/anime/tokyo-ghoul/rize-kamishiro.webp",
+    "shuu-tsukiyama": "fan-illustrations/anime/tokyo-ghoul/shuu-tsukiyama.webp",
+    "touka-kirishima": "fan-illustrations/anime/tokyo-ghoul/touka-kirishima.webp",
+    "yoshimura-kuzen": "fan-illustrations/anime/tokyo-ghoul/yoshimura-kuzen.webp"
+  },
   "anime/trigun": {
     "legato-bluesummers": "fan-illustrations/anime/trigun/legato-bluesummers.webp",
     "meryl-stryfe": "fan-illustrations/anime/trigun/meryl-stryfe.webp",
@@ -600,6 +624,15 @@
     "younger-toguro": "fan-illustrations/anime/yu-yu-hakusho/younger-toguro.webp",
     "yusuke-urameshi": "fan-illustrations/anime/yu-yu-hakusho/yusuke-urameshi.webp"
   },
+  "film/2-fast-2-furious": {
+    "agent-markham": "fan-illustrations/film/2-fast-2-furious/agent-markham.webp",
+    "brian-oconner": "fan-illustrations/film/2-fast-2-furious/brian-oconner.webp",
+    "carter-verone": "fan-illustrations/film/2-fast-2-furious/carter-verone.webp",
+    "monica-fuentes": "fan-illustrations/film/2-fast-2-furious/monica-fuentes.webp",
+    "roman-pearce": "fan-illustrations/film/2-fast-2-furious/roman-pearce.webp",
+    "suki": "fan-illustrations/film/2-fast-2-furious/suki.webp",
+    "tej-parker": "fan-illustrations/film/2-fast-2-furious/tej-parker.webp"
+  },
   "film/21-jump-street": {
     "captain-dickson": "fan-illustrations/film/21-jump-street/captain-dickson.webp",
     "eric-molson": "fan-illustrations/film/21-jump-street/eric-molson.webp",
@@ -607,6 +640,14 @@
     "molly-tracey": "fan-illustrations/film/21-jump-street/molly-tracey.webp",
     "morton-schmidt": "fan-illustrations/film/21-jump-street/morton-schmidt.webp",
     "mr-walters": "fan-illustrations/film/21-jump-street/mr-walters.webp"
+  },
+  "film/500-days-of-summer": {
+    "autumn": "fan-illustrations/film/500-days-of-summer/autumn.webp",
+    "mckenzie": "fan-illustrations/film/500-days-of-summer/mckenzie.webp",
+    "paul": "fan-illustrations/film/500-days-of-summer/paul.webp",
+    "rachel-hansen": "fan-illustrations/film/500-days-of-summer/rachel-hansen.webp",
+    "summer-finn": "fan-illustrations/film/500-days-of-summer/summer-finn.webp",
+    "tom-hansen": "fan-illustrations/film/500-days-of-summer/tom-hansen.webp"
   },
   "film/avatar": {
     "grace-augustine": "fan-illustrations/film/avatar/grace-augustine.webp",
@@ -657,6 +698,16 @@
     "koba": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/koba.webp",
     "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
     "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
+  },
+  "film/fast-five": {
+    "brian-o-conner": "fan-illustrations/film/fast-five/brian-o-conner.webp",
+    "dominic-toretto": "fan-illustrations/film/fast-five/dominic-toretto.webp",
+    "elena-neves": "fan-illustrations/film/fast-five/elena-neves.webp",
+    "gisele-yashar": "fan-illustrations/film/fast-five/gisele-yashar.webp",
+    "hernan-reyes": "fan-illustrations/film/fast-five/hernan-reyes.webp",
+    "luke-hobbs": "fan-illustrations/film/fast-five/luke-hobbs.webp",
+    "mia-toretto": "fan-illustrations/film/fast-five/mia-toretto.webp",
+    "vince": "fan-illustrations/film/fast-five/vince.webp"
   },
   "film/gran-torino": {
     "father-janovich": "fan-illustrations/film/gran-torino/father-janovich.webp",
@@ -770,6 +821,14 @@
     "red": "fan-illustrations/film/war-for-the-planet-of-the-apes/red.webp",
     "rocket": "fan-illustrations/film/war-for-the-planet-of-the-apes/rocket.webp",
     "winter": "fan-illustrations/film/war-for-the-planet-of-the-apes/winter.webp"
+  },
+  "television/arrested-development": {
+    "george-bluth-sr": "fan-illustrations/television/arrested-development/george-bluth-sr.webp",
+    "george-michael-buster-maeby": "fan-illustrations/television/arrested-development/george-michael-buster-maeby.webp",
+    "gob-bluth": "fan-illustrations/television/arrested-development/gob-bluth.webp",
+    "lindsay-tobias-f-nke": "fan-illustrations/television/arrested-development/lindsay-tobias-f-nke.webp",
+    "lucille-bluth": "fan-illustrations/television/arrested-development/lucille-bluth.webp",
+    "michael-bluth": "fan-illustrations/television/arrested-development/michael-bluth.webp"
   },
   "television/breaking-bad": {
     "gustavo-gus-fring": "fan-illustrations/television/breaking-bad/gustavo-gus-fring.webp",
