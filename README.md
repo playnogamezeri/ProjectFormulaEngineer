@@ -264,3 +264,14 @@ All additions are newly posed, labeled AI-generated fan illustrations. The sourc
 - [Searchlight's (500) Days of Summer guide](https://www.searchlightpictures.com/500daysofsummer/) and [the AFI catalog](https://catalog.afi.com/Film/67259-%28500%29-DAYS-OF-SUMMER)
 
 - [Universal's 2 Fast 2 Furious entry](https://www.universalpicturesathome.com/movies/fast-furious-collection-1-2)
+
+### Portrait batch: The Seven Deadly Sins, Noblesse, Coach Carter, Forgetting Sarah Marshall, House of Cards, and The Big Bang Theory
+
+These are newly posed, labeled AI-generated fan illustrations. The source pages below were used as identity and continuity references, not as artwork sources.
+
+- [The Seven Deadly Sins official character guide](https://2nd.7-taizai.net/character/)
+- [Noblesse anime cast](https://noblesse-anime.com/caststaff/) and [the source WEBTOON](https://www.webtoons.com/en/action/noblesse/list?title_no=87)
+- [Paramount's Coach Carter guide](https://www.paramount.com/movies/coach-carter)
+- [Netflix's House of Cards guide](https://www.netflix.com/title/70178217)
+- [The Big Bang Theory official cast overview](https://www.youtube.com/watch?v=uYoEv_lI6Xw)
+- [Universal's Forgetting Sarah Marshall film guide](https://www.universalpicturesathome.com/movies/forgetting-sarah-marshall)

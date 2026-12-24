@@ -466,6 +466,15 @@
     "obito-uchiha": "fan-illustrations/anime/naruto/obito-uchiha.webp",
     "orochimaru": "fan-illustrations/anime/naruto/orochimaru.webp"
   },
+  "anime/noblesse": {
+    "cadis-etrama-di-raizel-rai": "fan-illustrations/anime/noblesse/cadis-etrama-di-raizel-rai.webp",
+    "frankenstein": "fan-illustrations/anime/noblesse/frankenstein.webp",
+    "m-21": "fan-illustrations/anime/noblesse/m-21.webp",
+    "muzaka": "fan-illustrations/anime/noblesse/muzaka.webp",
+    "raskreia": "fan-illustrations/anime/noblesse/raskreia.webp",
+    "seira-j-loyard": "fan-illustrations/anime/noblesse/seira-j-loyard.webp",
+    "shinwoo-ik-han": "fan-illustrations/anime/noblesse/shinwoo-ik-han.webp"
+  },
   "anime/one-piece": {
     "dr-vegapunk": "fan-illustrations/anime/one-piece/dr-vegapunk.webp",
     "imu": "fan-illustrations/anime/one-piece/imu.webp",
@@ -574,6 +583,18 @@
     "shuichiro-oishi": "fan-illustrations/anime/the-prince-of-tennis/shuichiro-oishi.webp",
     "shusuke-fuji": "fan-illustrations/anime/the-prince-of-tennis/shusuke-fuji.webp"
   },
+  "anime/the-seven-deadly-sins": {
+    "ban": "fan-illustrations/anime/the-seven-deadly-sins/ban.webp",
+    "diane": "fan-illustrations/anime/the-seven-deadly-sins/diane.webp",
+    "elizabeth-liones": "fan-illustrations/anime/the-seven-deadly-sins/elizabeth-liones.webp",
+    "escanor": "fan-illustrations/anime/the-seven-deadly-sins/escanor.webp",
+    "gowther": "fan-illustrations/anime/the-seven-deadly-sins/gowther.webp",
+    "king-harlequin": "fan-illustrations/anime/the-seven-deadly-sins/king-harlequin.webp",
+    "mael-estarossa": "fan-illustrations/anime/the-seven-deadly-sins/mael-estarossa.webp",
+    "meliodas": "fan-illustrations/anime/the-seven-deadly-sins/meliodas.webp",
+    "merlin": "fan-illustrations/anime/the-seven-deadly-sins/merlin.webp",
+    "zeldris": "fan-illustrations/anime/the-seven-deadly-sins/zeldris.webp"
+  },
   "anime/tokyo-ghoul": {
     "eto-yoshimura-sen-takatsuki": "fan-illustrations/anime/tokyo-ghoul/eto-yoshimura-sen-takatsuki.webp",
     "juuzou-suzuya": "fan-illustrations/anime/tokyo-ghoul/juuzou-suzuya.webp",
@@ -681,6 +702,15 @@
     "paula-abagnale": "fan-illustrations/film/catch-me-if-you-can/paula-abagnale.webp",
     "roger-strong": "fan-illustrations/film/catch-me-if-you-can/roger-strong.webp"
   },
+  "film/coach-carter": {
+    "damien-carter": "fan-illustrations/film/coach-carter/damien-carter.webp",
+    "jason-lyle": "fan-illustrations/film/coach-carter/jason-lyle.webp",
+    "junior-battle": "fan-illustrations/film/coach-carter/junior-battle.webp",
+    "ken-carter": "fan-illustrations/film/coach-carter/ken-carter.webp",
+    "kenyon-stone": "fan-illustrations/film/coach-carter/kenyon-stone.webp",
+    "kyra": "fan-illustrations/film/coach-carter/kyra.webp",
+    "timo-cruz": "fan-illustrations/film/coach-carter/timo-cruz.webp"
+  },
   "film/crouching-tiger-hidden-dragon": {
     "jade-fox": "fan-illustrations/film/crouching-tiger-hidden-dragon/jade-fox.webp",
     "jen-yu": "fan-illustrations/film/crouching-tiger-hidden-dragon/jen-yu.webp",
@@ -708,6 +738,13 @@
     "luke-hobbs": "fan-illustrations/film/fast-five/luke-hobbs.webp",
     "mia-toretto": "fan-illustrations/film/fast-five/mia-toretto.webp",
     "vince": "fan-illustrations/film/fast-five/vince.webp"
+  },
+  "film/forgetting-sarah-marshall": {
+    "aldous-snow": "fan-illustrations/film/forgetting-sarah-marshall/aldous-snow.webp",
+    "brian-bretter": "fan-illustrations/film/forgetting-sarah-marshall/brian-bretter.webp",
+    "peter-bretter": "fan-illustrations/film/forgetting-sarah-marshall/peter-bretter.webp",
+    "rachel-jansen": "fan-illustrations/film/forgetting-sarah-marshall/rachel-jansen.webp",
+    "sarah-marshall": "fan-illustrations/film/forgetting-sarah-marshall/sarah-marshall.webp"
   },
   "film/gran-torino": {
     "father-janovich": "fan-illustrations/film/gran-torino/father-janovich.webp",
@@ -878,6 +915,14 @@
     "prof-hubert-j-farnsworth": "fan-illustrations/television/futurama/prof-hubert-j-farnsworth.webp",
     "turanga-leela": "fan-illustrations/television/futurama/turanga-leela.webp"
   },
+  "television/house-of-cards": {
+    "claire-underwood": "fan-illustrations/television/house-of-cards/claire-underwood.webp",
+    "doug-stamper": "fan-illustrations/television/house-of-cards/doug-stamper.webp",
+    "frank-underwood": "fan-illustrations/television/house-of-cards/frank-underwood.webp",
+    "peter-russo": "fan-illustrations/television/house-of-cards/peter-russo.webp",
+    "remy-danton": "fan-illustrations/television/house-of-cards/remy-danton.webp",
+    "zoe-barnes": "fan-illustrations/television/house-of-cards/zoe-barnes.webp"
+  },
   "television/how-i-met-your-mother": {
     "barney-stinson": "fan-illustrations/television/how-i-met-your-mother/barney-stinson.webp",
     "lily-aldrin": "fan-illustrations/television/how-i-met-your-mother/lily-aldrin.webp",
@@ -916,6 +961,14 @@
     "lincoln-burrows": "fan-illustrations/television/prison-break/lincoln-burrows.webp",
     "michael-scofield": "fan-illustrations/television/prison-break/michael-scofield.webp",
     "theodore-t-bag-bagwell": "fan-illustrations/television/prison-break/theodore-t-bag-bagwell.webp"
+  },
+  "television/the-big-bang-theory": {
+    "amy-bernadette": "fan-illustrations/television/the-big-bang-theory/amy-bernadette.webp",
+    "howard-wolowitz": "fan-illustrations/television/the-big-bang-theory/howard-wolowitz.webp",
+    "leonard-hofstadter": "fan-illustrations/television/the-big-bang-theory/leonard-hofstadter.webp",
+    "penny": "fan-illustrations/television/the-big-bang-theory/penny.webp",
+    "rajesh-raj-koothrappali": "fan-illustrations/television/the-big-bang-theory/rajesh-raj-koothrappali.webp",
+    "sheldon-cooper": "fan-illustrations/television/the-big-bang-theory/sheldon-cooper.webp"
   },
   "television/the-fresh-prince-of-bel-air": {
     "carlton-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/carlton-banks.webp",
