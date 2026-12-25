@@ -1,4 +1,13 @@
 {
+  "anime/akame-ga-kill": {
+    "bols": "fan-illustrations/anime/akame-ga-kill/bols.webp",
+    "dr-stylish": "fan-illustrations/anime/akame-ga-kill/dr-stylish.webp",
+    "honest": "fan-illustrations/anime/akame-ga-kill/honest.webp",
+    "run": "fan-illustrations/anime/akame-ga-kill/run.webp",
+    "susanoo": "fan-illustrations/anime/akame-ga-kill/susanoo.webp",
+    "syura": "fan-illustrations/anime/akame-ga-kill/syura.webp",
+    "the-emperor": "fan-illustrations/anime/akame-ga-kill/the-emperor.webp"
+  },
   "anime/berserk": {
     "griffith-femto": "fan-illustrations/anime/berserk/griffith-femto.webp",
     "judeau": "fan-illustrations/anime/berserk/judeau.webp",
@@ -179,6 +188,16 @@
     "vicious": "fan-illustrations/anime/cowboy-bebop/vicious.webp",
     "vincent-volaju": "fan-illustrations/anime/cowboy-bebop/vincent-volaju.webp"
   },
+  "anime/d-gray-man": {
+    "allen-walker": "fan-illustrations/anime/d-gray-man/allen-walker.webp",
+    "cross-marian": "fan-illustrations/anime/d-gray-man/cross-marian.webp",
+    "lavi": "fan-illustrations/anime/d-gray-man/lavi.webp",
+    "lenalee-lee": "fan-illustrations/anime/d-gray-man/lenalee-lee.webp",
+    "road-kamelot": "fan-illustrations/anime/d-gray-man/road-kamelot.webp",
+    "the-millennium-earl": "fan-illustrations/anime/d-gray-man/the-millennium-earl.webp",
+    "tyki-mikk": "fan-illustrations/anime/d-gray-man/tyki-mikk.webp",
+    "yu-kanda": "fan-illustrations/anime/d-gray-man/yu-kanda.webp"
+  },
   "anime/death-note": {
     "l-lawliet": "fan-illustrations/anime/death-note/l-lawliet.webp",
     "light-yagami": "fan-illustrations/anime/death-note/light-yagami.webp",
@@ -203,6 +222,38 @@
     "tanjiro-kamado": "fan-illustrations/anime/demon-slayer/tanjiro-kamado.webp",
     "zenitsu-agatsuma": "fan-illustrations/anime/demon-slayer/zenitsu-agatsuma.webp"
   },
+  "anime/dragon-ball-z": {
+    "bulma": "fan-illustrations/anime/dragon-ball-z/bulma.webp",
+    "cell": "fan-illustrations/anime/dragon-ball-z/cell.webp",
+    "frieza": "fan-illustrations/anime/dragon-ball-z/frieza.webp",
+    "future-trunks": "fan-illustrations/anime/dragon-ball-z/future-trunks.webp",
+    "krillin": "fan-illustrations/anime/dragon-ball-z/krillin.webp",
+    "majin-buu": "fan-illustrations/anime/dragon-ball-z/majin-buu.webp"
+  },
+  "anime/durarara": {
+    "anri-sonohara": "fan-illustrations/anime/durarara/anri-sonohara.webp",
+    "aoba-kuronuma": "fan-illustrations/anime/durarara/aoba-kuronuma.webp",
+    "celty-sturluson": "fan-illustrations/anime/durarara/celty-sturluson.webp",
+    "izaya-orihara": "fan-illustrations/anime/durarara/izaya-orihara.webp",
+    "ky-hei-kadota": "fan-illustrations/anime/durarara/ky-hei-kadota.webp",
+    "masaomi-kida": "fan-illustrations/anime/durarara/masaomi-kida.webp",
+    "mikado-ry-gamine": "fan-illustrations/anime/durarara/mikado-ry-gamine.webp",
+    "shinra-kishitani": "fan-illustrations/anime/durarara/shinra-kishitani.webp",
+    "shizuo-heiwajima": "fan-illustrations/anime/durarara/shizuo-heiwajima.webp",
+    "vorona": "fan-illustrations/anime/durarara/vorona.webp"
+  },
+  "anime/eyeshield-21": {
+    "agon-kongo": "fan-illustrations/anime/eyeshield-21/agon-kongo.webp",
+    "gen-musashi-takekura": "fan-illustrations/anime/eyeshield-21/gen-musashi-takekura.webp",
+    "haruto-sakuraba": "fan-illustrations/anime/eyeshield-21/haruto-sakuraba.webp",
+    "mamori-anezaki": "fan-illustrations/anime/eyeshield-21/mamori-anezaki.webp",
+    "ryokan-kurita": "fan-illustrations/anime/eyeshield-21/ryokan-kurita.webp",
+    "seijuro-shin": "fan-illustrations/anime/eyeshield-21/seijuro-shin.webp",
+    "sena-kobayakawa": "fan-illustrations/anime/eyeshield-21/sena-kobayakawa.webp",
+    "takeru-yamato": "fan-illustrations/anime/eyeshield-21/takeru-yamato.webp",
+    "taro-monta-raimon": "fan-illustrations/anime/eyeshield-21/taro-monta-raimon.webp",
+    "yoichi-hiruma": "fan-illustrations/anime/eyeshield-21/yoichi-hiruma.webp"
+  },
   "anime/fairy-tail": {
     "acnologia": "fan-illustrations/anime/fairy-tail/acnologia.webp",
     "erza-scarlet": "fan-illustrations/anime/fairy-tail/erza-scarlet.webp",
@@ -214,6 +265,42 @@
     "natsu-dragneel": "fan-illustrations/anime/fairy-tail/natsu-dragneel.webp",
     "wendy-marvell": "fan-illustrations/anime/fairy-tail/wendy-marvell.webp",
     "zeref-dragneel": "fan-illustrations/anime/fairy-tail/zeref-dragneel.webp"
+  },
+  "anime/fate-stay-night": {
+    "archer-emiya": "fan-illustrations/anime/fate-stay-night/archer-emiya.webp",
+    "gilgamesh": "fan-illustrations/anime/fate-stay-night/gilgamesh.webp",
+    "illyasviel-von-einzbern": "fan-illustrations/anime/fate-stay-night/illyasviel-von-einzbern.webp",
+    "kirei-kotomine": "fan-illustrations/anime/fate-stay-night/kirei-kotomine.webp",
+    "rider-medusa": "fan-illustrations/anime/fate-stay-night/rider-medusa.webp",
+    "rin-tohsaka": "fan-illustrations/anime/fate-stay-night/rin-tohsaka.webp",
+    "saber-artoria-pendragon": "fan-illustrations/anime/fate-stay-night/saber-artoria-pendragon.webp",
+    "sakura-matou": "fan-illustrations/anime/fate-stay-night/sakura-matou.webp",
+    "shirou-emiya": "fan-illustrations/anime/fate-stay-night/shirou-emiya.webp",
+    "zouken-matou": "fan-illustrations/anime/fate-stay-night/zouken-matou.webp"
+  },
+  "anime/fate-zero": {
+    "archer-gilgamesh": "fan-illustrations/anime/fate-zero/archer-gilgamesh.webp",
+    "irisviel-von-einzbern": "fan-illustrations/anime/fate-zero/irisviel-von-einzbern.webp",
+    "kariya-matou": "fan-illustrations/anime/fate-zero/kariya-matou.webp",
+    "kayneth-el-melloi-archibald": "fan-illustrations/anime/fate-zero/kayneth-el-melloi-archibald.webp",
+    "kirei-kotomine": "fan-illustrations/anime/fate-zero/kirei-kotomine.webp",
+    "kiritsugu-emiya": "fan-illustrations/anime/fate-zero/kiritsugu-emiya.webp",
+    "rider-iskander": "fan-illustrations/anime/fate-zero/rider-iskander.webp",
+    "saber-artoria-pendragon": "fan-illustrations/anime/fate-zero/saber-artoria-pendragon.webp",
+    "tokiomi-tohsaka": "fan-illustrations/anime/fate-zero/tokiomi-tohsaka.webp",
+    "waver-velvet": "fan-illustrations/anime/fate-zero/waver-velvet.webp"
+  },
+  "anime/food-wars": {
+    "akira-hayama": "fan-illustrations/anime/food-wars/akira-hayama.webp",
+    "alice-nakiri": "fan-illustrations/anime/food-wars/alice-nakiri.webp",
+    "asahi-saiba": "fan-illustrations/anime/food-wars/asahi-saiba.webp",
+    "azami-nakiri": "fan-illustrations/anime/food-wars/azami-nakiri.webp",
+    "erina-nakiri": "fan-illustrations/anime/food-wars/erina-nakiri.webp",
+    "j-ichir-yukihira": "fan-illustrations/anime/food-wars/j-ichir-yukihira.webp",
+    "megumi-tadokoro": "fan-illustrations/anime/food-wars/megumi-tadokoro.webp",
+    "s-ma-yukihira": "fan-illustrations/anime/food-wars/s-ma-yukihira.webp",
+    "satoshi-isshiki": "fan-illustrations/anime/food-wars/satoshi-isshiki.webp",
+    "takumi-aldini": "fan-illustrations/anime/food-wars/takumi-aldini.webp"
   },
   "anime/fullmetal-alchemist-brotherhood": {
     "alphonse-elric": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/alphonse-elric.webp",
@@ -227,6 +314,90 @@
     "van-hohenheim": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/van-hohenheim.webp",
     "winry-rockbell": "fan-illustrations/anime/fullmetal-alchemist-brotherhood/winry-rockbell.webp"
   },
+  "anime/gintama": {
+    "gintoki-sakata": "fan-illustrations/anime/gintama/gintoki-sakata.webp",
+    "isao-kondo": "fan-illustrations/anime/gintama/isao-kondo.webp",
+    "kagura": "fan-illustrations/anime/gintama/kagura.webp",
+    "kamui": "fan-illustrations/anime/gintama/kamui.webp",
+    "kotaro-katsura": "fan-illustrations/anime/gintama/kotaro-katsura.webp",
+    "shinpachi-shimura": "fan-illustrations/anime/gintama/shinpachi-shimura.webp",
+    "shinsuke-takasugi": "fan-illustrations/anime/gintama/shinsuke-takasugi.webp",
+    "sougo-okita": "fan-illustrations/anime/gintama/sougo-okita.webp",
+    "toshiro-hijikata": "fan-illustrations/anime/gintama/toshiro-hijikata.webp",
+    "utsuro-yoshida-shouyou": "fan-illustrations/anime/gintama/utsuro-yoshida-shouyou.webp"
+  },
+  "anime/gurren-lagann": {
+    "antispiral": "fan-illustrations/anime/gurren-lagann/antispiral.webp",
+    "kamina": "fan-illustrations/anime/gurren-lagann/kamina.webp",
+    "kittan-bachika": "fan-illustrations/anime/gurren-lagann/kittan-bachika.webp",
+    "leeron-littner": "fan-illustrations/anime/gurren-lagann/leeron-littner.webp",
+    "lordgenome": "fan-illustrations/anime/gurren-lagann/lordgenome.webp",
+    "nia-teppelin": "fan-illustrations/anime/gurren-lagann/nia-teppelin.webp",
+    "rossiu-adai": "fan-illustrations/anime/gurren-lagann/rossiu-adai.webp",
+    "simon": "fan-illustrations/anime/gurren-lagann/simon.webp",
+    "viral": "fan-illustrations/anime/gurren-lagann/viral.webp",
+    "yoko-littner": "fan-illustrations/anime/gurren-lagann/yoko-littner.webp"
+  },
+  "anime/haikyu": {
+    "atsumu-miya": "fan-illustrations/anime/haikyu/atsumu-miya.webp",
+    "daichi-sawamura": "fan-illustrations/anime/haikyu/daichi-sawamura.webp",
+    "kei-tsukishima": "fan-illustrations/anime/haikyu/kei-tsukishima.webp",
+    "kenma-kozume": "fan-illustrations/anime/haikyu/kenma-kozume.webp",
+    "shoyo-hinata": "fan-illustrations/anime/haikyu/shoyo-hinata.webp",
+    "t-ru-oikawa": "fan-illustrations/anime/haikyu/t-ru-oikawa.webp",
+    "tetsur-kuroo": "fan-illustrations/anime/haikyu/tetsur-kuroo.webp",
+    "tobio-kageyama": "fan-illustrations/anime/haikyu/tobio-kageyama.webp",
+    "wakatoshi-ushijima": "fan-illustrations/anime/haikyu/wakatoshi-ushijima.webp",
+    "y-nishinoya": "fan-illustrations/anime/haikyu/y-nishinoya.webp"
+  },
+  "anime/hajime-no-ippo": {
+    "alexander-volg-zangief": "fan-illustrations/anime/hajime-no-ippo/alexander-volg-zangief.webp",
+    "aoki-kimura": "fan-illustrations/anime/hajime-no-ippo/aoki-kimura.webp",
+    "eiji-date": "fan-illustrations/anime/hajime-no-ippo/eiji-date.webp",
+    "genji-kamogawa": "fan-illustrations/anime/hajime-no-ippo/genji-kamogawa.webp",
+    "ichir-miyata": "fan-illustrations/anime/hajime-no-ippo/ichir-miyata.webp",
+    "ippo-makunouchi": "fan-illustrations/anime/hajime-no-ippo/ippo-makunouchi.webp",
+    "mamoru-takamura": "fan-illustrations/anime/hajime-no-ippo/mamoru-takamura.webp",
+    "ricardo-mart-nez": "fan-illustrations/anime/hajime-no-ippo/ricardo-mart-nez.webp",
+    "ry-mashiba": "fan-illustrations/anime/hajime-no-ippo/ry-mashiba.webp",
+    "takeshi-send": "fan-illustrations/anime/hajime-no-ippo/takeshi-send.webp"
+  },
+  "anime/hitman-reborn": {
+    "byakuran": "fan-illustrations/anime/hitman-reborn/byakuran.webp",
+    "hayato-gokudera": "fan-illustrations/anime/hitman-reborn/hayato-gokudera.webp",
+    "kyoya-hibari": "fan-illustrations/anime/hitman-reborn/kyoya-hibari.webp",
+    "lambo": "fan-illustrations/anime/hitman-reborn/lambo.webp",
+    "mukuro-rokudo-chrome": "fan-illustrations/anime/hitman-reborn/mukuro-rokudo-chrome.webp",
+    "reborn": "fan-illustrations/anime/hitman-reborn/reborn.webp",
+    "ryohei-sasagawa": "fan-illustrations/anime/hitman-reborn/ryohei-sasagawa.webp",
+    "takeshi-yamamoto": "fan-illustrations/anime/hitman-reborn/takeshi-yamamoto.webp",
+    "tsunayoshi-tsuna-sawada": "fan-illustrations/anime/hitman-reborn/tsunayoshi-tsuna-sawada.webp",
+    "xanxus": "fan-illustrations/anime/hitman-reborn/xanxus.webp"
+  },
+  "anime/hunter-x-hunter": {
+    "chrollo-lucilfer": "fan-illustrations/anime/hunter-x-hunter/chrollo-lucilfer.webp",
+    "gon-freecss": "fan-illustrations/anime/hunter-x-hunter/gon-freecss.webp",
+    "hisoka-morow": "fan-illustrations/anime/hunter-x-hunter/hisoka-morow.webp",
+    "illumi-zoldyck": "fan-illustrations/anime/hunter-x-hunter/illumi-zoldyck.webp",
+    "isaac-netero": "fan-illustrations/anime/hunter-x-hunter/isaac-netero.webp",
+    "killua-zoldyck": "fan-illustrations/anime/hunter-x-hunter/killua-zoldyck.webp",
+    "kurapika": "fan-illustrations/anime/hunter-x-hunter/kurapika.webp",
+    "leorio-paradinight": "fan-illustrations/anime/hunter-x-hunter/leorio-paradinight.webp",
+    "meruem": "fan-illustrations/anime/hunter-x-hunter/meruem.webp",
+    "neferpitou": "fan-illustrations/anime/hunter-x-hunter/neferpitou.webp"
+  },
+  "anime/inuyasha": {
+    "inuyasha": "fan-illustrations/anime/inuyasha/inuyasha.webp",
+    "k-ga": "fan-illustrations/anime/inuyasha/k-ga.webp",
+    "kagome-higurashi": "fan-illustrations/anime/inuyasha/kagome-higurashi.webp",
+    "kagura": "fan-illustrations/anime/inuyasha/kagura.webp",
+    "kikyo": "fan-illustrations/anime/inuyasha/kikyo.webp",
+    "kohaku": "fan-illustrations/anime/inuyasha/kohaku.webp",
+    "miroku": "fan-illustrations/anime/inuyasha/miroku.webp",
+    "naraku": "fan-illustrations/anime/inuyasha/naraku.webp",
+    "sango": "fan-illustrations/anime/inuyasha/sango.webp",
+    "sesshomaru": "fan-illustrations/anime/inuyasha/sesshomaru.webp"
+  },
   "anime/jujutsu-kaisen": {
     "choso": "fan-illustrations/anime/jujutsu-kaisen/choso.webp",
     "kenjaku": "fan-illustrations/anime/jujutsu-kaisen/kenjaku.webp",
@@ -238,6 +409,54 @@
     "satoru-gojo": "fan-illustrations/anime/jujutsu-kaisen/satoru-gojo.webp",
     "yuji-itadori": "fan-illustrations/anime/jujutsu-kaisen/yuji-itadori.webp",
     "yuta-okkotsu": "fan-illustrations/anime/jujutsu-kaisen/yuta-okkotsu.webp"
+  },
+  "anime/k-project": {
+    "anna-kushina": "fan-illustrations/anime/k-project/anna-kushina.webp",
+    "kuroh-yatogami": "fan-illustrations/anime/k-project/kuroh-yatogami.webp",
+    "mikoto-suoh": "fan-illustrations/anime/k-project/mikoto-suoh.webp",
+    "misaki-yata": "fan-illustrations/anime/k-project/misaki-yata.webp",
+    "nagare-hisui": "fan-illustrations/anime/k-project/nagare-hisui.webp",
+    "neko-miyabi-ameno": "fan-illustrations/anime/k-project/neko-miyabi-ameno.webp",
+    "reisi-munakata": "fan-illustrations/anime/k-project/reisi-munakata.webp",
+    "saruhiko-fushimi": "fan-illustrations/anime/k-project/saruhiko-fushimi.webp",
+    "tenkei-iwafune": "fan-illustrations/anime/k-project/tenkei-iwafune.webp",
+    "yashiro-isana-adolf-k-weismann": "fan-illustrations/anime/k-project/yashiro-isana-adolf-k-weismann.webp"
+  },
+  "anime/kurokos-basketball": {
+    "atsushi-murasakibara": "fan-illustrations/anime/kurokos-basketball/atsushi-murasakibara.webp",
+    "daiki-aomine": "fan-illustrations/anime/kurokos-basketball/daiki-aomine.webp",
+    "junpei-hy-ga": "fan-illustrations/anime/kurokos-basketball/junpei-hy-ga.webp",
+    "ry-ta-kise": "fan-illustrations/anime/kurokos-basketball/ry-ta-kise.webp",
+    "seij-r-akashi": "fan-illustrations/anime/kurokos-basketball/seij-r-akashi.webp",
+    "shintar-midorima": "fan-illustrations/anime/kurokos-basketball/shintar-midorima.webp",
+    "taiga-kagami": "fan-illustrations/anime/kurokos-basketball/taiga-kagami.webp",
+    "tatsuya-himuro": "fan-illustrations/anime/kurokos-basketball/tatsuya-himuro.webp",
+    "teppei-kiyoshi": "fan-illustrations/anime/kurokos-basketball/teppei-kiyoshi.webp",
+    "tetsuya-kuroko": "fan-illustrations/anime/kurokos-basketball/tetsuya-kuroko.webp"
+  },
+  "anime/magi": {
+    "aladdin": "fan-illustrations/anime/magi/aladdin.webp",
+    "alibaba-saluja": "fan-illustrations/anime/magi/alibaba-saluja.webp",
+    "arba-gyokuen-ren": "fan-illustrations/anime/magi/arba-gyokuen-ren.webp",
+    "hakuryuu-ren": "fan-illustrations/anime/magi/hakuryuu-ren.webp",
+    "judar": "fan-illustrations/anime/magi/judar.webp",
+    "kouen-ren": "fan-illustrations/anime/magi/kouen-ren.webp",
+    "kougyoku-ren": "fan-illustrations/anime/magi/kougyoku-ren.webp",
+    "morgiana": "fan-illustrations/anime/magi/morgiana.webp",
+    "sinbad": "fan-illustrations/anime/magi/sinbad.webp",
+    "yunan": "fan-illustrations/anime/magi/yunan.webp"
+  },
+  "anime/mob-psycho-100": {
+    "arataka-reigen": "fan-illustrations/anime/mob-psycho-100/arataka-reigen.webp",
+    "dimple-ekubo": "fan-illustrations/anime/mob-psycho-100/dimple-ekubo.webp",
+    "katsuya-serizawa": "fan-illustrations/anime/mob-psycho-100/katsuya-serizawa.webp",
+    "keiji-mogami": "fan-illustrations/anime/mob-psycho-100/keiji-mogami.webp",
+    "ritsu-kageyama": "fan-illustrations/anime/mob-psycho-100/ritsu-kageyama.webp",
+    "shigeo-mob-kageyama": "fan-illustrations/anime/mob-psycho-100/shigeo-mob-kageyama.webp",
+    "sho-suzuki": "fan-illustrations/anime/mob-psycho-100/sho-suzuki.webp",
+    "teruki-teru-hanazawa": "fan-illustrations/anime/mob-psycho-100/teruki-teru-hanazawa.webp",
+    "toichiro-suzuki": "fan-illustrations/anime/mob-psycho-100/toichiro-suzuki.webp",
+    "tome-kurata": "fan-illustrations/anime/mob-psycho-100/tome-kurata.webp"
   },
   "anime/my-hero-academia": {
     "all-for-one": "fan-illustrations/anime/my-hero-academia/all-for-one.webp",
@@ -259,6 +478,15 @@
     "obito-uchiha": "fan-illustrations/anime/naruto/obito-uchiha.webp",
     "orochimaru": "fan-illustrations/anime/naruto/orochimaru.webp"
   },
+  "anime/noblesse": {
+    "cadis-etrama-di-raizel-rai": "fan-illustrations/anime/noblesse/cadis-etrama-di-raizel-rai.webp",
+    "frankenstein": "fan-illustrations/anime/noblesse/frankenstein.webp",
+    "m-21": "fan-illustrations/anime/noblesse/m-21.webp",
+    "muzaka": "fan-illustrations/anime/noblesse/muzaka.webp",
+    "raskreia": "fan-illustrations/anime/noblesse/raskreia.webp",
+    "seira-j-loyard": "fan-illustrations/anime/noblesse/seira-j-loyard.webp",
+    "shinwoo-ik-han": "fan-illustrations/anime/noblesse/shinwoo-ik-han.webp"
+  },
   "anime/one-piece": {
     "dr-vegapunk": "fan-illustrations/anime/one-piece/dr-vegapunk.webp",
     "imu": "fan-illustrations/anime/one-piece/imu.webp",
@@ -270,6 +498,66 @@
     "roronoa-zoro": "fan-illustrations/anime/one-piece/roronoa-zoro.webp",
     "sanji": "fan-illustrations/anime/one-piece/sanji.webp",
     "shanks": "fan-illustrations/anime/one-piece/shanks.webp"
+  },
+  "anime/one-punch-man": {
+    "amai-mask": "fan-illustrations/anime/one-punch-man/amai-mask.webp",
+    "bang-silver-fang": "fan-illustrations/anime/one-punch-man/bang-silver-fang.webp",
+    "blast": "fan-illustrations/anime/one-punch-man/blast.webp",
+    "fubuki": "fan-illustrations/anime/one-punch-man/fubuki.webp",
+    "garou": "fan-illustrations/anime/one-punch-man/garou.webp",
+    "genos-demon-cyborg": "fan-illustrations/anime/one-punch-man/genos-demon-cyborg.webp",
+    "king": "fan-illustrations/anime/one-punch-man/king.webp",
+    "saitama-caped-baldy": "fan-illustrations/anime/one-punch-man/saitama-caped-baldy.webp",
+    "tatsumaki": "fan-illustrations/anime/one-punch-man/tatsumaki.webp"
+  },
+  "anime/rezero": {
+    "beatrice": "fan-illustrations/anime/rezero/beatrice.webp",
+    "echidna": "fan-illustrations/anime/rezero/echidna.webp",
+    "emilia": "fan-illustrations/anime/rezero/emilia.webp",
+    "julius-juukulius": "fan-illustrations/anime/rezero/julius-juukulius.webp",
+    "ram": "fan-illustrations/anime/rezero/ram.webp",
+    "regulus-corneas": "fan-illustrations/anime/rezero/regulus-corneas.webp",
+    "reinhard-van-astrea": "fan-illustrations/anime/rezero/reinhard-van-astrea.webp",
+    "rem": "fan-illustrations/anime/rezero/rem.webp",
+    "roswaal-l-mathers": "fan-illustrations/anime/rezero/roswaal-l-mathers.webp",
+    "subaru-natsuki": "fan-illustrations/anime/rezero/subaru-natsuki.webp"
+  },
+  "anime/rurouni-kenshin": {
+    "aoshi-shinomori": "fan-illustrations/anime/rurouni-kenshin/aoshi-shinomori.webp",
+    "hajime-sait": "fan-illustrations/anime/rurouni-kenshin/hajime-sait.webp",
+    "kaoru-kamiya": "fan-illustrations/anime/rurouni-kenshin/kaoru-kamiya.webp",
+    "kenshin-himura": "fan-illustrations/anime/rurouni-kenshin/kenshin-himura.webp",
+    "megumi-takani": "fan-illustrations/anime/rurouni-kenshin/megumi-takani.webp",
+    "sanosuke-sagara": "fan-illustrations/anime/rurouni-kenshin/sanosuke-sagara.webp"
+  },
+  "anime/samurai-champloo": {
+    "fuu-kasumi": "fan-illustrations/anime/samurai-champloo/fuu-kasumi.webp",
+    "jin": "fan-illustrations/anime/samurai-champloo/jin.webp",
+    "mugen": "fan-illustrations/anime/samurai-champloo/mugen.webp"
+  },
+  "anime/shaman-king": {
+    "anna-kyoyama": "fan-illustrations/anime/shaman-king/anna-kyoyama.webp",
+    "chocolove-mcdonnell": "fan-illustrations/anime/shaman-king/chocolove-mcdonnell.webp",
+    "hao-asakura": "fan-illustrations/anime/shaman-king/hao-asakura.webp",
+    "horohoro": "fan-illustrations/anime/shaman-king/horohoro.webp",
+    "johann-faust-viii": "fan-illustrations/anime/shaman-king/johann-faust-viii.webp",
+    "lyserg-diethel": "fan-illustrations/anime/shaman-king/lyserg-diethel.webp",
+    "manta-oyamada": "fan-illustrations/anime/shaman-king/manta-oyamada.webp",
+    "ryunosuke-ryu-umemiya": "fan-illustrations/anime/shaman-king/ryunosuke-ryu-umemiya.webp",
+    "tao-ren": "fan-illustrations/anime/shaman-king/tao-ren.webp",
+    "yoh-asakura": "fan-illustrations/anime/shaman-king/yoh-asakura.webp"
+  },
+  "anime/slam-dunk": {
+    "akira-sendoh": "fan-illustrations/anime/slam-dunk/akira-sendoh.webp",
+    "coach-mitsuyoshi-anzai": "fan-illustrations/anime/slam-dunk/coach-mitsuyoshi-anzai.webp",
+    "hanamichi-sakuragi": "fan-illustrations/anime/slam-dunk/hanamichi-sakuragi.webp",
+    "haruko-akagi": "fan-illustrations/anime/slam-dunk/haruko-akagi.webp",
+    "hisashi-mitsui": "fan-illustrations/anime/slam-dunk/hisashi-mitsui.webp",
+    "kaede-rukawa": "fan-illustrations/anime/slam-dunk/kaede-rukawa.webp",
+    "kiminobu-kogure": "fan-illustrations/anime/slam-dunk/kiminobu-kogure.webp",
+    "ryota-miyagi": "fan-illustrations/anime/slam-dunk/ryota-miyagi.webp",
+    "shinichi-maki": "fan-illustrations/anime/slam-dunk/shinichi-maki.webp",
+    "takenori-akagi": "fan-illustrations/anime/slam-dunk/takenori-akagi.webp"
   },
   "anime/solo-leveling": {
     "beru": "fan-illustrations/anime/solo-leveling/beru.webp",
@@ -283,6 +571,121 @@
     "woo-jin-chul": "fan-illustrations/anime/solo-leveling/woo-jin-chul.webp",
     "yoo-jin-ho": "fan-illustrations/anime/solo-leveling/yoo-jin-ho.webp"
   },
+  "anime/soul-eater": {
+    "black-star": "fan-illustrations/anime/soul-eater/black-star.webp",
+    "crona-ragnarok": "fan-illustrations/anime/soul-eater/crona-ragnarok.webp",
+    "death-the-kid": "fan-illustrations/anime/soul-eater/death-the-kid.webp",
+    "dr-franken-stein": "fan-illustrations/anime/soul-eater/dr-franken-stein.webp",
+    "liz-patty-thompson": "fan-illustrations/anime/soul-eater/liz-patty-thompson.webp",
+    "maka-albarn": "fan-illustrations/anime/soul-eater/maka-albarn.webp",
+    "medusa-gorgon": "fan-illustrations/anime/soul-eater/medusa-gorgon.webp",
+    "shinigami-lord-death": "fan-illustrations/anime/soul-eater/shinigami-lord-death.webp",
+    "soul-eater-evans": "fan-illustrations/anime/soul-eater/soul-eater-evans.webp",
+    "tsubaki-nakatsukasa": "fan-illustrations/anime/soul-eater/tsubaki-nakatsukasa.webp"
+  },
+  "anime/the-prince-of-tennis": {
+    "eiji-kikumaru": "fan-illustrations/anime/the-prince-of-tennis/eiji-kikumaru.webp",
+    "genichiro-sanada": "fan-illustrations/anime/the-prince-of-tennis/genichiro-sanada.webp",
+    "keigo-atobe": "fan-illustrations/anime/the-prince-of-tennis/keigo-atobe.webp",
+    "kunimitsu-tezuka": "fan-illustrations/anime/the-prince-of-tennis/kunimitsu-tezuka.webp",
+    "kuranosuke-shiraishi": "fan-illustrations/anime/the-prince-of-tennis/kuranosuke-shiraishi.webp",
+    "ryoma-echizen": "fan-illustrations/anime/the-prince-of-tennis/ryoma-echizen.webp",
+    "sadaharu-inui": "fan-illustrations/anime/the-prince-of-tennis/sadaharu-inui.webp",
+    "seiichi-yukimura": "fan-illustrations/anime/the-prince-of-tennis/seiichi-yukimura.webp",
+    "shuichiro-oishi": "fan-illustrations/anime/the-prince-of-tennis/shuichiro-oishi.webp",
+    "shusuke-fuji": "fan-illustrations/anime/the-prince-of-tennis/shusuke-fuji.webp"
+  },
+  "anime/the-seven-deadly-sins": {
+    "ban": "fan-illustrations/anime/the-seven-deadly-sins/ban.webp",
+    "diane": "fan-illustrations/anime/the-seven-deadly-sins/diane.webp",
+    "elizabeth-liones": "fan-illustrations/anime/the-seven-deadly-sins/elizabeth-liones.webp",
+    "escanor": "fan-illustrations/anime/the-seven-deadly-sins/escanor.webp",
+    "gowther": "fan-illustrations/anime/the-seven-deadly-sins/gowther.webp",
+    "king-harlequin": "fan-illustrations/anime/the-seven-deadly-sins/king-harlequin.webp",
+    "mael-estarossa": "fan-illustrations/anime/the-seven-deadly-sins/mael-estarossa.webp",
+    "meliodas": "fan-illustrations/anime/the-seven-deadly-sins/meliodas.webp",
+    "merlin": "fan-illustrations/anime/the-seven-deadly-sins/merlin.webp",
+    "zeldris": "fan-illustrations/anime/the-seven-deadly-sins/zeldris.webp"
+  },
+  "anime/tokyo-ghoul": {
+    "eto-yoshimura-sen-takatsuki": "fan-illustrations/anime/tokyo-ghoul/eto-yoshimura-sen-takatsuki.webp",
+    "juuzou-suzuya": "fan-illustrations/anime/tokyo-ghoul/juuzou-suzuya.webp",
+    "ken-kaneki-haise-sasaki": "fan-illustrations/anime/tokyo-ghoul/ken-kaneki-haise-sasaki.webp",
+    "kishou-arima": "fan-illustrations/anime/tokyo-ghoul/kishou-arima.webp",
+    "koutarou-amon": "fan-illustrations/anime/tokyo-ghoul/koutarou-amon.webp",
+    "nimura-furuta-kichimura-washuu": "fan-illustrations/anime/tokyo-ghoul/nimura-furuta-kichimura-washuu.webp",
+    "rize-kamishiro": "fan-illustrations/anime/tokyo-ghoul/rize-kamishiro.webp",
+    "shuu-tsukiyama": "fan-illustrations/anime/tokyo-ghoul/shuu-tsukiyama.webp",
+    "touka-kirishima": "fan-illustrations/anime/tokyo-ghoul/touka-kirishima.webp",
+    "yoshimura-kuzen": "fan-illustrations/anime/tokyo-ghoul/yoshimura-kuzen.webp"
+  },
+  "anime/trigun": {
+    "legato-bluesummers": "fan-illustrations/anime/trigun/legato-bluesummers.webp",
+    "meryl-stryfe": "fan-illustrations/anime/trigun/meryl-stryfe.webp",
+    "milly-thompson": "fan-illustrations/anime/trigun/milly-thompson.webp",
+    "nicholas-d-wolfwood": "fan-illustrations/anime/trigun/nicholas-d-wolfwood.webp",
+    "rem-saverem": "fan-illustrations/anime/trigun/rem-saverem.webp",
+    "vash-the-stampede": "fan-illustrations/anime/trigun/vash-the-stampede.webp"
+  },
+  "anime/vinland-saga": {
+    "askeladd": "fan-illustrations/anime/vinland-saga/askeladd.webp",
+    "canute": "fan-illustrations/anime/vinland-saga/canute.webp",
+    "einar": "fan-illustrations/anime/vinland-saga/einar.webp",
+    "gudrid": "fan-illustrations/anime/vinland-saga/gudrid.webp",
+    "hild": "fan-illustrations/anime/vinland-saga/hild.webp",
+    "ketil": "fan-illustrations/anime/vinland-saga/ketil.webp",
+    "leif-erikson": "fan-illustrations/anime/vinland-saga/leif-erikson.webp",
+    "thorfinn": "fan-illustrations/anime/vinland-saga/thorfinn.webp",
+    "thorkell": "fan-illustrations/anime/vinland-saga/thorkell.webp",
+    "thors": "fan-illustrations/anime/vinland-saga/thors.webp"
+  },
+  "anime/your-lie-in-april": {
+    "hiroko-seto": "fan-illustrations/anime/your-lie-in-april/hiroko-seto.webp",
+    "k-sei-arima": "fan-illustrations/anime/your-lie-in-april/k-sei-arima.webp",
+    "kaori-miyazono": "fan-illustrations/anime/your-lie-in-april/kaori-miyazono.webp",
+    "nagi-aiza": "fan-illustrations/anime/your-lie-in-april/nagi-aiza.webp",
+    "ry-ta-watari": "fan-illustrations/anime/your-lie-in-april/ry-ta-watari.webp",
+    "saki-arima": "fan-illustrations/anime/your-lie-in-april/saki-arima.webp",
+    "takeshi-aiza": "fan-illustrations/anime/your-lie-in-april/takeshi-aiza.webp",
+    "tsubaki-sawabe": "fan-illustrations/anime/your-lie-in-april/tsubaki-sawabe.webp"
+  },
+  "anime/yu-yu-hakusho": {
+    "botan": "fan-illustrations/anime/yu-yu-hakusho/botan.webp",
+    "genkai": "fan-illustrations/anime/yu-yu-hakusho/genkai.webp",
+    "hiei": "fan-illustrations/anime/yu-yu-hakusho/hiei.webp",
+    "kazuma-kuwabara": "fan-illustrations/anime/yu-yu-hakusho/kazuma-kuwabara.webp",
+    "keiko-yukimura": "fan-illustrations/anime/yu-yu-hakusho/keiko-yukimura.webp",
+    "koenma": "fan-illustrations/anime/yu-yu-hakusho/koenma.webp",
+    "kurama-shuichi-minamino": "fan-illustrations/anime/yu-yu-hakusho/kurama-shuichi-minamino.webp",
+    "shinobu-sensui": "fan-illustrations/anime/yu-yu-hakusho/shinobu-sensui.webp",
+    "younger-toguro": "fan-illustrations/anime/yu-yu-hakusho/younger-toguro.webp",
+    "yusuke-urameshi": "fan-illustrations/anime/yu-yu-hakusho/yusuke-urameshi.webp"
+  },
+  "film/2-fast-2-furious": {
+    "agent-markham": "fan-illustrations/film/2-fast-2-furious/agent-markham.webp",
+    "brian-oconner": "fan-illustrations/film/2-fast-2-furious/brian-oconner.webp",
+    "carter-verone": "fan-illustrations/film/2-fast-2-furious/carter-verone.webp",
+    "monica-fuentes": "fan-illustrations/film/2-fast-2-furious/monica-fuentes.webp",
+    "roman-pearce": "fan-illustrations/film/2-fast-2-furious/roman-pearce.webp",
+    "suki": "fan-illustrations/film/2-fast-2-furious/suki.webp",
+    "tej-parker": "fan-illustrations/film/2-fast-2-furious/tej-parker.webp"
+  },
+  "film/21-jump-street": {
+    "captain-dickson": "fan-illustrations/film/21-jump-street/captain-dickson.webp",
+    "eric-molson": "fan-illustrations/film/21-jump-street/eric-molson.webp",
+    "greg-jenko": "fan-illustrations/film/21-jump-street/greg-jenko.webp",
+    "molly-tracey": "fan-illustrations/film/21-jump-street/molly-tracey.webp",
+    "morton-schmidt": "fan-illustrations/film/21-jump-street/morton-schmidt.webp",
+    "mr-walters": "fan-illustrations/film/21-jump-street/mr-walters.webp"
+  },
+  "film/500-days-of-summer": {
+    "autumn": "fan-illustrations/film/500-days-of-summer/autumn.webp",
+    "mckenzie": "fan-illustrations/film/500-days-of-summer/mckenzie.webp",
+    "paul": "fan-illustrations/film/500-days-of-summer/paul.webp",
+    "rachel-hansen": "fan-illustrations/film/500-days-of-summer/rachel-hansen.webp",
+    "summer-finn": "fan-illustrations/film/500-days-of-summer/summer-finn.webp",
+    "tom-hansen": "fan-illustrations/film/500-days-of-summer/tom-hansen.webp"
+  },
   "film/avatar": {
     "grace-augustine": "fan-illustrations/film/avatar/grace-augustine.webp",
     "jake-sully": "fan-illustrations/film/avatar/jake-sully.webp",
@@ -293,12 +696,44 @@
     "trudy-chacon": "fan-illustrations/film/avatar/trudy-chacon.webp",
     "tsutey": "fan-illustrations/film/avatar/tsutey.webp"
   },
+  "film/black-swan": {
+    "beth-macintyre": "fan-illustrations/film/black-swan/beth-macintyre.webp",
+    "erica-sayers": "fan-illustrations/film/black-swan/erica-sayers.webp",
+    "lily": "fan-illustrations/film/black-swan/lily.webp",
+    "nina-sayers": "fan-illustrations/film/black-swan/nina-sayers.webp",
+    "thomas-leroy": "fan-illustrations/film/black-swan/thomas-leroy.webp"
+  },
   "film/cast-away": {
     "bettina-peterson": "fan-illustrations/film/cast-away/bettina-peterson.webp",
     "chuck-noland": "fan-illustrations/film/cast-away/chuck-noland.webp",
     "kelly-frears": "fan-illustrations/film/cast-away/kelly-frears.webp",
     "stan": "fan-illustrations/film/cast-away/stan.webp",
     "wilson": "fan-illustrations/film/cast-away/wilson.webp"
+  },
+  "film/catch-me-if-you-can": {
+    "brenda-strong": "fan-illustrations/film/catch-me-if-you-can/brenda-strong.webp",
+    "carl-hanratty": "fan-illustrations/film/catch-me-if-you-can/carl-hanratty.webp",
+    "frank-abagnale-jr": "fan-illustrations/film/catch-me-if-you-can/frank-abagnale-jr.webp",
+    "frank-abagnale-sr": "fan-illustrations/film/catch-me-if-you-can/frank-abagnale-sr.webp",
+    "paula-abagnale": "fan-illustrations/film/catch-me-if-you-can/paula-abagnale.webp",
+    "roger-strong": "fan-illustrations/film/catch-me-if-you-can/roger-strong.webp"
+  },
+  "film/coach-carter": {
+    "damien-carter": "fan-illustrations/film/coach-carter/damien-carter.webp",
+    "jason-lyle": "fan-illustrations/film/coach-carter/jason-lyle.webp",
+    "junior-battle": "fan-illustrations/film/coach-carter/junior-battle.webp",
+    "ken-carter": "fan-illustrations/film/coach-carter/ken-carter.webp",
+    "kenyon-stone": "fan-illustrations/film/coach-carter/kenyon-stone.webp",
+    "kyra": "fan-illustrations/film/coach-carter/kyra.webp",
+    "timo-cruz": "fan-illustrations/film/coach-carter/timo-cruz.webp"
+  },
+  "film/crouching-tiger-hidden-dragon": {
+    "jade-fox": "fan-illustrations/film/crouching-tiger-hidden-dragon/jade-fox.webp",
+    "jen-yu": "fan-illustrations/film/crouching-tiger-hidden-dragon/jen-yu.webp",
+    "li-mu-bai": "fan-illustrations/film/crouching-tiger-hidden-dragon/li-mu-bai.webp",
+    "lo-dark-cloud": "fan-illustrations/film/crouching-tiger-hidden-dragon/lo-dark-cloud.webp",
+    "sir-te": "fan-illustrations/film/crouching-tiger-hidden-dragon/sir-te.webp",
+    "yu-shu-lien": "fan-illustrations/film/crouching-tiger-hidden-dragon/yu-shu-lien.webp"
   },
   "film/dawn-of-the-planet-of-the-apes": {
     "blue-eyes": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/blue-eyes.webp",
@@ -310,6 +745,23 @@
     "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
     "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
   },
+  "film/fast-five": {
+    "brian-o-conner": "fan-illustrations/film/fast-five/brian-o-conner.webp",
+    "dominic-toretto": "fan-illustrations/film/fast-five/dominic-toretto.webp",
+    "elena-neves": "fan-illustrations/film/fast-five/elena-neves.webp",
+    "gisele-yashar": "fan-illustrations/film/fast-five/gisele-yashar.webp",
+    "hernan-reyes": "fan-illustrations/film/fast-five/hernan-reyes.webp",
+    "luke-hobbs": "fan-illustrations/film/fast-five/luke-hobbs.webp",
+    "mia-toretto": "fan-illustrations/film/fast-five/mia-toretto.webp",
+    "vince": "fan-illustrations/film/fast-five/vince.webp"
+  },
+  "film/forgetting-sarah-marshall": {
+    "aldous-snow": "fan-illustrations/film/forgetting-sarah-marshall/aldous-snow.webp",
+    "brian-bretter": "fan-illustrations/film/forgetting-sarah-marshall/brian-bretter.webp",
+    "peter-bretter": "fan-illustrations/film/forgetting-sarah-marshall/peter-bretter.webp",
+    "rachel-jansen": "fan-illustrations/film/forgetting-sarah-marshall/rachel-jansen.webp",
+    "sarah-marshall": "fan-illustrations/film/forgetting-sarah-marshall/sarah-marshall.webp"
+  },
   "film/gran-torino": {
     "father-janovich": "fan-illustrations/film/gran-torino/father-janovich.webp",
     "mitch-kowalski": "fan-illustrations/film/gran-torino/mitch-kowalski.webp",
@@ -317,6 +769,14 @@
     "sue-lor": "fan-illustrations/film/gran-torino/sue-lor.webp",
     "thao-vang-lor": "fan-illustrations/film/gran-torino/thao-vang-lor.webp",
     "walt-kowalski": "fan-illustrations/film/gran-torino/walt-kowalski.webp"
+  },
+  "film/i-robot": {
+    "alfred-lanning": "fan-illustrations/film/i-robot/alfred-lanning.webp",
+    "del-spooner": "fan-illustrations/film/i-robot/del-spooner.webp",
+    "lawrence-robertson": "fan-illustrations/film/i-robot/lawrence-robertson.webp",
+    "sonny": "fan-illustrations/film/i-robot/sonny.webp",
+    "susan-calvin": "fan-illustrations/film/i-robot/susan-calvin.webp",
+    "viki": "fan-illustrations/film/i-robot/viki.webp"
   },
   "film/inception": {
     "ariadne": "fan-illustrations/film/inception/ariadne.webp",
@@ -338,6 +798,16 @@
     "tars": "fan-illustrations/film/interstellar/tars.webp",
     "tom-cooper": "fan-illustrations/film/interstellar/tom-cooper.webp"
   },
+  "film/mean-girls": {
+    "aaron-samuels": "fan-illustrations/film/mean-girls/aaron-samuels.webp",
+    "cady-heron": "fan-illustrations/film/mean-girls/cady-heron.webp",
+    "damian-leigh": "fan-illustrations/film/mean-girls/damian-leigh.webp",
+    "gretchen-wieners": "fan-illustrations/film/mean-girls/gretchen-wieners.webp",
+    "janis-ian": "fan-illustrations/film/mean-girls/janis-ian.webp",
+    "karen-smith": "fan-illustrations/film/mean-girls/karen-smith.webp",
+    "ms-norbury": "fan-illustrations/film/mean-girls/ms-norbury.webp",
+    "regina-george": "fan-illustrations/film/mean-girls/regina-george.webp"
+  },
   "film/rise-of-the-planet-of-the-apes": {
     "caesar": "fan-illustrations/film/rise-of-the-planet-of-the-apes/caesar.webp",
     "caroline-aranha": "fan-illustrations/film/rise-of-the-planet-of-the-apes/caroline-aranha.webp",
@@ -348,6 +818,82 @@
     "steven-jacobs": "fan-illustrations/film/rise-of-the-planet-of-the-apes/steven-jacobs.webp",
     "will-rodman": "fan-illustrations/film/rise-of-the-planet-of-the-apes/will-rodman.webp"
   },
+  "film/school-of-rock": {
+    "dewey-finn": "fan-illustrations/film/school-of-rock/dewey-finn.webp",
+    "freddy-jones": "fan-illustrations/film/school-of-rock/freddy-jones.webp",
+    "ned-schneebly": "fan-illustrations/film/school-of-rock/ned-schneebly.webp",
+    "patty-di-marco": "fan-illustrations/film/school-of-rock/patty-di-marco.webp",
+    "rosalie-mullins": "fan-illustrations/film/school-of-rock/rosalie-mullins.webp",
+    "summer-hathaway": "fan-illustrations/film/school-of-rock/summer-hathaway.webp",
+    "tomika": "fan-illustrations/film/school-of-rock/tomika.webp",
+    "zack-mooneyham": "fan-illustrations/film/school-of-rock/zack-mooneyham.webp"
+  },
+  "film/the-dark-knight-rises": {
+    "bane": "fan-illustrations/film/the-dark-knight-rises/bane.webp",
+    "john-blake": "fan-illustrations/film/the-dark-knight-rises/john-blake.webp",
+    "selina-kyle": "fan-illustrations/film/the-dark-knight-rises/selina-kyle.webp",
+    "talia-al-ghul": "fan-illustrations/film/the-dark-knight-rises/talia-al-ghul.webp"
+  },
+  "film/the-departed": {
+    "billy-costigan": "fan-illustrations/film/the-departed/billy-costigan.webp",
+    "colin-sullivan": "fan-illustrations/film/the-departed/colin-sullivan.webp",
+    "frank-costello": "fan-illustrations/film/the-departed/frank-costello.webp",
+    "george-ellerby": "fan-illustrations/film/the-departed/george-ellerby.webp",
+    "madolyn-madden": "fan-illustrations/film/the-departed/madolyn-madden.webp",
+    "mr-french": "fan-illustrations/film/the-departed/mr-french.webp",
+    "oliver-queenan": "fan-illustrations/film/the-departed/oliver-queenan.webp",
+    "sean-dignam": "fan-illustrations/film/the-departed/sean-dignam.webp"
+  },
+  "film/the-hangover": {
+    "alan-garner": "fan-illustrations/film/the-hangover/alan-garner.webp",
+    "doug-billings": "fan-illustrations/film/the-hangover/doug-billings.webp",
+    "jade": "fan-illustrations/film/the-hangover/jade.webp",
+    "leslie-chow": "fan-illustrations/film/the-hangover/leslie-chow.webp",
+    "melissa": "fan-illustrations/film/the-hangover/melissa.webp",
+    "phil-wenneck": "fan-illustrations/film/the-hangover/phil-wenneck.webp",
+    "stu-price": "fan-illustrations/film/the-hangover/stu-price.webp",
+    "tracy-billings": "fan-illustrations/film/the-hangover/tracy-billings.webp"
+  },
+  "film/the-hunger-games": {
+    "cato": "fan-illustrations/film/the-hunger-games/cato.webp",
+    "cinna": "fan-illustrations/film/the-hunger-games/cinna.webp",
+    "coriolanus-snow": "fan-illustrations/film/the-hunger-games/coriolanus-snow.webp",
+    "gale-hawthorne": "fan-illustrations/film/the-hunger-games/gale-hawthorne.webp",
+    "haymitch-abernathy": "fan-illustrations/film/the-hunger-games/haymitch-abernathy.webp",
+    "katniss-everdeen": "fan-illustrations/film/the-hunger-games/katniss-everdeen.webp",
+    "peeta-mellark": "fan-illustrations/film/the-hunger-games/peeta-mellark.webp",
+    "rue": "fan-illustrations/film/the-hunger-games/rue.webp"
+  },
+  "film/the-hunger-games-catching-fire": {
+    "beetee-latier": "fan-illustrations/film/the-hunger-games-catching-fire/beetee-latier.webp",
+    "coriolanus-snow": "fan-illustrations/film/the-hunger-games/coriolanus-snow.webp",
+    "finnick-odair": "fan-illustrations/film/the-hunger-games-catching-fire/finnick-odair.webp",
+    "gale-hawthorne": "fan-illustrations/film/the-hunger-games/gale-hawthorne.webp",
+    "haymitch-abernathy": "fan-illustrations/film/the-hunger-games/haymitch-abernathy.webp",
+    "johanna-mason": "fan-illustrations/film/the-hunger-games-catching-fire/johanna-mason.webp",
+    "katniss-everdeen": "fan-illustrations/film/the-hunger-games/katniss-everdeen.webp"
+  },
+  "film/the-lord-of-the-rings-the-fellowship-of-the-ring": {
+    "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
+    "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp"
+  },
+  "film/the-lord-of-the-rings-the-return-of-the-king": {
+    "aragorn": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/aragorn.webp",
+    "denethor": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/denethor.webp",
+    "eowyn": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/eowyn.webp",
+    "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
+    "gandalf": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gandalf.webp",
+    "gollum": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gollum.webp",
+    "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp",
+    "theoden": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/theoden.webp"
+  },
+  "film/the-lord-of-the-rings-the-two-towers": {
+    "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
+    "gandalf": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gandalf.webp",
+    "gollum": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/gollum.webp",
+    "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp",
+    "theoden": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/theoden.webp"
+  },
   "film/war-for-the-planet-of-the-apes": {
     "bad-ape": "fan-illustrations/film/war-for-the-planet-of-the-apes/bad-ape.webp",
     "caesar": "fan-illustrations/film/war-for-the-planet-of-the-apes/caesar.webp",
@@ -357,6 +903,14 @@
     "red": "fan-illustrations/film/war-for-the-planet-of-the-apes/red.webp",
     "rocket": "fan-illustrations/film/war-for-the-planet-of-the-apes/rocket.webp",
     "winter": "fan-illustrations/film/war-for-the-planet-of-the-apes/winter.webp"
+  },
+  "television/arrested-development": {
+    "george-bluth-sr": "fan-illustrations/television/arrested-development/george-bluth-sr.webp",
+    "george-michael-buster-maeby": "fan-illustrations/television/arrested-development/george-michael-buster-maeby.webp",
+    "gob-bluth": "fan-illustrations/television/arrested-development/gob-bluth.webp",
+    "lindsay-tobias-f-nke": "fan-illustrations/television/arrested-development/lindsay-tobias-f-nke.webp",
+    "lucille-bluth": "fan-illustrations/television/arrested-development/lucille-bluth.webp",
+    "michael-bluth": "fan-illustrations/television/arrested-development/michael-bluth.webp"
   },
   "television/breaking-bad": {
     "gustavo-gus-fring": "fan-illustrations/television/breaking-bad/gustavo-gus-fring.webp",
@@ -374,6 +928,22 @@
     "rosa-diaz": "fan-illustrations/television/brooklyn-nine-nine/rosa-diaz.webp",
     "terry-jeffords": "fan-illustrations/television/brooklyn-nine-nine/terry-jeffords.webp"
   },
+  "television/cobra-kai": {
+    "daniel-larusso": "fan-illustrations/television/cobra-kai/daniel-larusso.webp",
+    "johnny-lawrence": "fan-illustrations/television/cobra-kai/johnny-lawrence.webp",
+    "miguel-diaz": "fan-illustrations/television/cobra-kai/miguel-diaz.webp",
+    "robby-keene": "fan-illustrations/television/cobra-kai/robby-keene.webp",
+    "samantha-larusso": "fan-illustrations/television/cobra-kai/samantha-larusso.webp",
+    "tory-nichols": "fan-illustrations/television/cobra-kai/tory-nichols.webp"
+  },
+  "television/friday-night-lights": {
+    "eric-taylor": "fan-illustrations/television/friday-night-lights/eric-taylor.webp",
+    "matt-saracen": "fan-illustrations/television/friday-night-lights/matt-saracen.webp",
+    "tami-taylor": "fan-illustrations/television/friday-night-lights/tami-taylor.webp",
+    "tim-riggins": "fan-illustrations/television/friday-night-lights/tim-riggins.webp",
+    "tyra-collette": "fan-illustrations/television/friday-night-lights/tyra-collette.webp",
+    "vince-howard": "fan-illustrations/television/friday-night-lights/vince-howard.webp"
+  },
   "television/friends": {
     "chandler-bing": "fan-illustrations/television/friends/chandler-bing.webp",
     "joey-tribbiani": "fan-illustrations/television/friends/joey-tribbiani.webp",
@@ -382,6 +952,93 @@
     "rachel-green": "fan-illustrations/television/friends/rachel-green.webp",
     "ross-geller": "fan-illustrations/television/friends/ross-geller.webp"
   },
+  "television/futurama": {
+    "bender-bending-rodr-guez": "fan-illustrations/television/futurama/bender-bending-rodr-guez.webp",
+    "dr-john-a-zoidberg": "fan-illustrations/television/futurama/dr-john-a-zoidberg.webp",
+    "hermes-conrad": "fan-illustrations/television/futurama/hermes-conrad.webp",
+    "philip-j-fry": "fan-illustrations/television/futurama/philip-j-fry.webp",
+    "prof-hubert-j-farnsworth": "fan-illustrations/television/futurama/prof-hubert-j-farnsworth.webp",
+    "turanga-leela": "fan-illustrations/television/futurama/turanga-leela.webp"
+  },
+  "television/house-of-cards": {
+    "claire-underwood": "fan-illustrations/television/house-of-cards/claire-underwood.webp",
+    "doug-stamper": "fan-illustrations/television/house-of-cards/doug-stamper.webp",
+    "frank-underwood": "fan-illustrations/television/house-of-cards/frank-underwood.webp",
+    "peter-russo": "fan-illustrations/television/house-of-cards/peter-russo.webp",
+    "remy-danton": "fan-illustrations/television/house-of-cards/remy-danton.webp",
+    "zoe-barnes": "fan-illustrations/television/house-of-cards/zoe-barnes.webp"
+  },
+  "television/how-i-met-your-mother": {
+    "barney-stinson": "fan-illustrations/television/how-i-met-your-mother/barney-stinson.webp",
+    "lily-aldrin": "fan-illustrations/television/how-i-met-your-mother/lily-aldrin.webp",
+    "marshall-eriksen": "fan-illustrations/television/how-i-met-your-mother/marshall-eriksen.webp",
+    "robin-scherbatsky": "fan-illustrations/television/how-i-met-your-mother/robin-scherbatsky.webp",
+    "ted-mosby": "fan-illustrations/television/how-i-met-your-mother/ted-mosby.webp",
+    "tracy-mcconnell": "fan-illustrations/television/how-i-met-your-mother/tracy-mcconnell.webp"
+  },
+  "television/it-s-always-sunny-in-philadelphia": {
+    "charlie-kelly": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/charlie-kelly.webp",
+    "deandra-sweet-dee-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/deandra-sweet-dee-reynolds.webp",
+    "dennis-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/dennis-reynolds.webp",
+    "frank-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/frank-reynolds.webp",
+    "ronald-mac-mcdonald": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/ronald-mac-mcdonald.webp"
+  },
+  "television/malcolm-in-the-middle": {
+    "dewey": "fan-illustrations/television/malcolm-in-the-middle/dewey.webp",
+    "francis": "fan-illustrations/television/malcolm-in-the-middle/francis.webp",
+    "hal": "fan-illustrations/television/malcolm-in-the-middle/hal.webp",
+    "lois": "fan-illustrations/television/malcolm-in-the-middle/lois.webp",
+    "malcolm": "fan-illustrations/television/malcolm-in-the-middle/malcolm.webp",
+    "reese": "fan-illustrations/television/malcolm-in-the-middle/reese.webp"
+  },
+  "television/parks-and-recreation": {
+    "ann-perkins": "fan-illustrations/television/parks-and-recreation/ann-perkins.webp",
+    "april-ludgate-andy-dwyer": "fan-illustrations/television/parks-and-recreation/april-ludgate-andy-dwyer.webp",
+    "ben-wyatt": "fan-illustrations/television/parks-and-recreation/ben-wyatt.webp",
+    "leslie-knope": "fan-illustrations/television/parks-and-recreation/leslie-knope.webp",
+    "ron-swanson": "fan-illustrations/television/parks-and-recreation/ron-swanson.webp",
+    "tom-haverford": "fan-illustrations/television/parks-and-recreation/tom-haverford.webp"
+  },
+  "television/peaky-blinders": {
+    "ada-thorne-n-e-shelby": "fan-illustrations/television/peaky-blinders/ada-thorne-n-e-shelby.webp",
+    "alfie-solomons": "fan-illustrations/television/peaky-blinders/alfie-solomons.webp",
+    "arthur-shelby-jr": "fan-illustrations/television/peaky-blinders/arthur-shelby-jr.webp",
+    "elizabeth-polly-gray": "fan-illustrations/television/peaky-blinders/elizabeth-polly-gray.webp",
+    "sir-oswald-mosley": "fan-illustrations/television/peaky-blinders/sir-oswald-mosley.webp",
+    "thomas-tommy-shelby": "fan-illustrations/television/peaky-blinders/thomas-tommy-shelby.webp"
+  },
+  "television/prison-break": {
+    "alexander-mahone": "fan-illustrations/television/prison-break/alexander-mahone.webp",
+    "dr-sara-tancredi": "fan-illustrations/television/prison-break/dr-sara-tancredi.webp",
+    "fernando-sucre": "fan-illustrations/television/prison-break/fernando-sucre.webp",
+    "lincoln-burrows": "fan-illustrations/television/prison-break/lincoln-burrows.webp",
+    "michael-scofield": "fan-illustrations/television/prison-break/michael-scofield.webp",
+    "theodore-t-bag-bagwell": "fan-illustrations/television/prison-break/theodore-t-bag-bagwell.webp"
+  },
+  "television/sons-of-anarchy": {
+    "clarence-clay-morrow": "fan-illustrations/television/sons-of-anarchy/clarence-clay-morrow.webp",
+    "dr-tara-knowles": "fan-illustrations/television/sons-of-anarchy/dr-tara-knowles.webp",
+    "filip-chibs-telford": "fan-illustrations/television/sons-of-anarchy/filip-chibs-telford.webp",
+    "gemma-teller-morrow": "fan-illustrations/television/sons-of-anarchy/gemma-teller-morrow.webp",
+    "harry-opie-winston": "fan-illustrations/television/sons-of-anarchy/harry-opie-winston.webp",
+    "jackson-jax-teller": "fan-illustrations/television/sons-of-anarchy/jackson-jax-teller.webp"
+  },
+  "television/the-big-bang-theory": {
+    "amy-bernadette": "fan-illustrations/television/the-big-bang-theory/amy-bernadette.webp",
+    "howard-wolowitz": "fan-illustrations/television/the-big-bang-theory/howard-wolowitz.webp",
+    "leonard-hofstadter": "fan-illustrations/television/the-big-bang-theory/leonard-hofstadter.webp",
+    "penny": "fan-illustrations/television/the-big-bang-theory/penny.webp",
+    "rajesh-raj-koothrappali": "fan-illustrations/television/the-big-bang-theory/rajesh-raj-koothrappali.webp",
+    "sheldon-cooper": "fan-illustrations/television/the-big-bang-theory/sheldon-cooper.webp"
+  },
+  "television/the-fresh-prince-of-bel-air": {
+    "carlton-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/carlton-banks.webp",
+    "geoffrey-butler": "fan-illustrations/television/the-fresh-prince-of-bel-air/geoffrey-butler.webp",
+    "hilary-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/hilary-banks.webp",
+    "philip-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/philip-banks.webp",
+    "vivian-banks": "fan-illustrations/television/the-fresh-prince-of-bel-air/vivian-banks.webp",
+    "william-will-smith": "fan-illustrations/television/the-fresh-prince-of-bel-air/william-will-smith.webp"
+  },
   "television/the-office-us": {
     "andy-bernard": "fan-illustrations/television/the-office-us/andy-bernard.webp",
     "dwight-schrute": "fan-illustrations/television/the-office-us/dwight-schrute.webp",
@@ -389,6 +1046,14 @@
     "michael-scott": "fan-illustrations/television/the-office-us/michael-scott.webp",
     "pam-beesly": "fan-illustrations/television/the-office-us/pam-beesly.webp",
     "ryan-howard": "fan-illustrations/television/the-office-us/ryan-howard.webp"
+  },
+  "television/the-queen-s-gambit": {
+    "alma-wheatley": "fan-illustrations/television/the-queen-s-gambit/alma-wheatley.webp",
+    "benny-watts": "fan-illustrations/television/the-queen-s-gambit/benny-watts.webp",
+    "beth-harmon": "fan-illustrations/television/the-queen-s-gambit/beth-harmon.webp",
+    "jolene": "fan-illustrations/television/the-queen-s-gambit/jolene.webp",
+    "vasily-borgov": "fan-illustrations/television/the-queen-s-gambit/vasily-borgov.webp",
+    "william-shaibel": "fan-illustrations/television/the-queen-s-gambit/william-shaibel.webp"
   },
   "television/the-wire": {
     "det-bunk-moreland": "fan-illustrations/television/the-wire/det-bunk-moreland.webp",
