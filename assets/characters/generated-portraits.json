@@ -232,11 +232,15 @@
   },
   "anime/durarara": {
     "anri-sonohara": "fan-illustrations/anime/durarara/anri-sonohara.webp",
+    "aoba-kuronuma": "fan-illustrations/anime/durarara/aoba-kuronuma.webp",
     "celty-sturluson": "fan-illustrations/anime/durarara/celty-sturluson.webp",
     "izaya-orihara": "fan-illustrations/anime/durarara/izaya-orihara.webp",
+    "ky-hei-kadota": "fan-illustrations/anime/durarara/ky-hei-kadota.webp",
     "masaomi-kida": "fan-illustrations/anime/durarara/masaomi-kida.webp",
+    "mikado-ry-gamine": "fan-illustrations/anime/durarara/mikado-ry-gamine.webp",
     "shinra-kishitani": "fan-illustrations/anime/durarara/shinra-kishitani.webp",
-    "shizuo-heiwajima": "fan-illustrations/anime/durarara/shizuo-heiwajima.webp"
+    "shizuo-heiwajima": "fan-illustrations/anime/durarara/shizuo-heiwajima.webp",
+    "vorona": "fan-illustrations/anime/durarara/vorona.webp"
   },
   "anime/eyeshield-21": {
     "agon-kongo": "fan-illustrations/anime/eyeshield-21/agon-kongo.webp",
@@ -323,9 +327,13 @@
     "utsuro-yoshida-shouyou": "fan-illustrations/anime/gintama/utsuro-yoshida-shouyou.webp"
   },
   "anime/gurren-lagann": {
+    "antispiral": "fan-illustrations/anime/gurren-lagann/antispiral.webp",
     "kamina": "fan-illustrations/anime/gurren-lagann/kamina.webp",
+    "kittan-bachika": "fan-illustrations/anime/gurren-lagann/kittan-bachika.webp",
+    "leeron-littner": "fan-illustrations/anime/gurren-lagann/leeron-littner.webp",
     "lordgenome": "fan-illustrations/anime/gurren-lagann/lordgenome.webp",
     "nia-teppelin": "fan-illustrations/anime/gurren-lagann/nia-teppelin.webp",
+    "rossiu-adai": "fan-illustrations/anime/gurren-lagann/rossiu-adai.webp",
     "simon": "fan-illustrations/anime/gurren-lagann/simon.webp",
     "viral": "fan-illustrations/anime/gurren-lagann/viral.webp",
     "yoko-littner": "fan-illustrations/anime/gurren-lagann/yoko-littner.webp"
@@ -403,11 +411,15 @@
     "yuta-okkotsu": "fan-illustrations/anime/jujutsu-kaisen/yuta-okkotsu.webp"
   },
   "anime/k-project": {
+    "anna-kushina": "fan-illustrations/anime/k-project/anna-kushina.webp",
     "kuroh-yatogami": "fan-illustrations/anime/k-project/kuroh-yatogami.webp",
     "mikoto-suoh": "fan-illustrations/anime/k-project/mikoto-suoh.webp",
     "misaki-yata": "fan-illustrations/anime/k-project/misaki-yata.webp",
+    "nagare-hisui": "fan-illustrations/anime/k-project/nagare-hisui.webp",
+    "neko-miyabi-ameno": "fan-illustrations/anime/k-project/neko-miyabi-ameno.webp",
     "reisi-munakata": "fan-illustrations/anime/k-project/reisi-munakata.webp",
     "saruhiko-fushimi": "fan-illustrations/anime/k-project/saruhiko-fushimi.webp",
+    "tenkei-iwafune": "fan-illustrations/anime/k-project/tenkei-iwafune.webp",
     "yashiro-isana-adolf-k-weismann": "fan-illustrations/anime/k-project/yashiro-isana-adolf-k-weismann.webp"
   },
   "anime/kurokos-basketball": {
@@ -619,9 +631,13 @@
     "askeladd": "fan-illustrations/anime/vinland-saga/askeladd.webp",
     "canute": "fan-illustrations/anime/vinland-saga/canute.webp",
     "einar": "fan-illustrations/anime/vinland-saga/einar.webp",
+    "gudrid": "fan-illustrations/anime/vinland-saga/gudrid.webp",
+    "hild": "fan-illustrations/anime/vinland-saga/hild.webp",
+    "ketil": "fan-illustrations/anime/vinland-saga/ketil.webp",
     "leif-erikson": "fan-illustrations/anime/vinland-saga/leif-erikson.webp",
     "thorfinn": "fan-illustrations/anime/vinland-saga/thorfinn.webp",
-    "thorkell": "fan-illustrations/anime/vinland-saga/thorkell.webp"
+    "thorkell": "fan-illustrations/anime/vinland-saga/thorkell.webp",
+    "thors": "fan-illustrations/anime/vinland-saga/thors.webp"
   },
   "anime/your-lie-in-april": {
     "hiroko-seto": "fan-illustrations/anime/your-lie-in-april/hiroko-seto.webp",
@@ -828,6 +844,35 @@
     "oliver-queenan": "fan-illustrations/film/the-departed/oliver-queenan.webp",
     "sean-dignam": "fan-illustrations/film/the-departed/sean-dignam.webp"
   },
+  "film/the-hangover": {
+    "alan-garner": "fan-illustrations/film/the-hangover/alan-garner.webp",
+    "doug-billings": "fan-illustrations/film/the-hangover/doug-billings.webp",
+    "jade": "fan-illustrations/film/the-hangover/jade.webp",
+    "leslie-chow": "fan-illustrations/film/the-hangover/leslie-chow.webp",
+    "melissa": "fan-illustrations/film/the-hangover/melissa.webp",
+    "phil-wenneck": "fan-illustrations/film/the-hangover/phil-wenneck.webp",
+    "stu-price": "fan-illustrations/film/the-hangover/stu-price.webp",
+    "tracy-billings": "fan-illustrations/film/the-hangover/tracy-billings.webp"
+  },
+  "film/the-hunger-games": {
+    "cato": "fan-illustrations/film/the-hunger-games/cato.webp",
+    "cinna": "fan-illustrations/film/the-hunger-games/cinna.webp",
+    "coriolanus-snow": "fan-illustrations/film/the-hunger-games/coriolanus-snow.webp",
+    "gale-hawthorne": "fan-illustrations/film/the-hunger-games/gale-hawthorne.webp",
+    "haymitch-abernathy": "fan-illustrations/film/the-hunger-games/haymitch-abernathy.webp",
+    "katniss-everdeen": "fan-illustrations/film/the-hunger-games/katniss-everdeen.webp",
+    "peeta-mellark": "fan-illustrations/film/the-hunger-games/peeta-mellark.webp",
+    "rue": "fan-illustrations/film/the-hunger-games/rue.webp"
+  },
+  "film/the-hunger-games-catching-fire": {
+    "beetee-latier": "fan-illustrations/film/the-hunger-games-catching-fire/beetee-latier.webp",
+    "coriolanus-snow": "fan-illustrations/film/the-hunger-games/coriolanus-snow.webp",
+    "finnick-odair": "fan-illustrations/film/the-hunger-games-catching-fire/finnick-odair.webp",
+    "gale-hawthorne": "fan-illustrations/film/the-hunger-games/gale-hawthorne.webp",
+    "haymitch-abernathy": "fan-illustrations/film/the-hunger-games/haymitch-abernathy.webp",
+    "johanna-mason": "fan-illustrations/film/the-hunger-games-catching-fire/johanna-mason.webp",
+    "katniss-everdeen": "fan-illustrations/film/the-hunger-games/katniss-everdeen.webp"
+  },
   "film/the-lord-of-the-rings-the-fellowship-of-the-ring": {
     "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
     "samwise-gamgee": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/samwise-gamgee.webp"
@@ -938,6 +983,14 @@
     "frank-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/frank-reynolds.webp",
     "ronald-mac-mcdonald": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/ronald-mac-mcdonald.webp"
   },
+  "television/malcolm-in-the-middle": {
+    "dewey": "fan-illustrations/television/malcolm-in-the-middle/dewey.webp",
+    "francis": "fan-illustrations/television/malcolm-in-the-middle/francis.webp",
+    "hal": "fan-illustrations/television/malcolm-in-the-middle/hal.webp",
+    "lois": "fan-illustrations/television/malcolm-in-the-middle/lois.webp",
+    "malcolm": "fan-illustrations/television/malcolm-in-the-middle/malcolm.webp",
+    "reese": "fan-illustrations/television/malcolm-in-the-middle/reese.webp"
+  },
   "television/parks-and-recreation": {
     "ann-perkins": "fan-illustrations/television/parks-and-recreation/ann-perkins.webp",
     "april-ludgate-andy-dwyer": "fan-illustrations/television/parks-and-recreation/april-ludgate-andy-dwyer.webp",
@@ -961,6 +1014,14 @@
     "lincoln-burrows": "fan-illustrations/television/prison-break/lincoln-burrows.webp",
     "michael-scofield": "fan-illustrations/television/prison-break/michael-scofield.webp",
     "theodore-t-bag-bagwell": "fan-illustrations/television/prison-break/theodore-t-bag-bagwell.webp"
+  },
+  "television/sons-of-anarchy": {
+    "clarence-clay-morrow": "fan-illustrations/television/sons-of-anarchy/clarence-clay-morrow.webp",
+    "dr-tara-knowles": "fan-illustrations/television/sons-of-anarchy/dr-tara-knowles.webp",
+    "filip-chibs-telford": "fan-illustrations/television/sons-of-anarchy/filip-chibs-telford.webp",
+    "gemma-teller-morrow": "fan-illustrations/television/sons-of-anarchy/gemma-teller-morrow.webp",
+    "harry-opie-winston": "fan-illustrations/television/sons-of-anarchy/harry-opie-winston.webp",
+    "jackson-jax-teller": "fan-illustrations/television/sons-of-anarchy/jackson-jax-teller.webp"
   },
   "television/the-big-bang-theory": {
     "amy-bernadette": "fan-illustrations/television/the-big-bang-theory/amy-bernadette.webp",
