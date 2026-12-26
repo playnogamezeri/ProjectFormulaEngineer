@@ -362,6 +362,17 @@
     "ry-mashiba": "fan-illustrations/anime/hajime-no-ippo/ry-mashiba.webp",
     "takeshi-send": "fan-illustrations/anime/hajime-no-ippo/takeshi-send.webp"
   },
+  "anime/historys-strongest-disciple-kenichi": {
+    "akisame-k-etsuji": "fan-illustrations/anime/historys-strongest-disciple-kenichi/akisame-k-etsuji.webp",
+    "apachai-hopachai": "fan-illustrations/anime/historys-strongest-disciple-kenichi/apachai-hopachai.webp",
+    "haruo-niijima": "fan-illustrations/anime/historys-strongest-disciple-kenichi/haruo-niijima.webp",
+    "hayato-f-rinji": "fan-illustrations/anime/historys-strongest-disciple-kenichi/hayato-f-rinji.webp",
+    "kenichi-shirahama": "fan-illustrations/anime/historys-strongest-disciple-kenichi/kenichi-shirahama.webp",
+    "kensei-ma": "fan-illustrations/anime/historys-strongest-disciple-kenichi/kensei-ma.webp",
+    "miu-f-rinji": "fan-illustrations/anime/historys-strongest-disciple-kenichi/miu-f-rinji.webp",
+    "shigure-k-saka": "fan-illustrations/anime/historys-strongest-disciple-kenichi/shigure-k-saka.webp",
+    "shio-sakaki": "fan-illustrations/anime/historys-strongest-disciple-kenichi/shio-sakaki.webp"
+  },
   "anime/hitman-reborn": {
     "byakuran": "fan-illustrations/anime/hitman-reborn/byakuran.webp",
     "hayato-gokudera": "fan-illustrations/anime/hitman-reborn/hayato-gokudera.webp",
@@ -524,11 +535,15 @@
   },
   "anime/rurouni-kenshin": {
     "aoshi-shinomori": "fan-illustrations/anime/rurouni-kenshin/aoshi-shinomori.webp",
+    "enishi-yukishiro": "fan-illustrations/anime/rurouni-kenshin/enishi-yukishiro.webp",
     "hajime-sait": "fan-illustrations/anime/rurouni-kenshin/hajime-sait.webp",
     "kaoru-kamiya": "fan-illustrations/anime/rurouni-kenshin/kaoru-kamiya.webp",
     "kenshin-himura": "fan-illustrations/anime/rurouni-kenshin/kenshin-himura.webp",
+    "makoto-shishio": "fan-illustrations/anime/rurouni-kenshin/makoto-shishio.webp",
     "megumi-takani": "fan-illustrations/anime/rurouni-kenshin/megumi-takani.webp",
-    "sanosuke-sagara": "fan-illustrations/anime/rurouni-kenshin/sanosuke-sagara.webp"
+    "s-jir-seta": "fan-illustrations/anime/rurouni-kenshin/s-jir-seta.webp",
+    "sanosuke-sagara": "fan-illustrations/anime/rurouni-kenshin/sanosuke-sagara.webp",
+    "yahiko-my-jin": "fan-illustrations/anime/rurouni-kenshin/yahiko-my-jin.webp"
   },
   "anime/samurai-champloo": {
     "fuu-kasumi": "fan-illustrations/anime/samurai-champloo/fuu-kasumi.webp",
@@ -745,6 +760,25 @@
     "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
     "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
   },
+  "film/fast-and-furious": {
+    "arturo-braga": "fan-illustrations/film/fast-and-furious/arturo-braga.webp",
+    "brian-oconner": "fan-illustrations/film/fast-five/brian-o-conner.webp",
+    "dominic-toretto": "fan-illustrations/film/fast-five/dominic-toretto.webp",
+    "fenix-calderon": "fan-illustrations/film/fast-and-furious/fenix-calderon.webp",
+    "gisele-yashar": "fan-illustrations/film/fast-five/gisele-yashar.webp",
+    "letty-ortiz": "fan-illustrations/film/fast-and-furious/letty-ortiz.webp",
+    "mia-toretto": "fan-illustrations/film/fast-five/mia-toretto.webp"
+  },
+  "film/fast-and-furious-6": {
+    "brian-oconner": "fan-illustrations/film/fast-five/brian-o-conner.webp",
+    "dominic-toretto": "fan-illustrations/film/fast-five/dominic-toretto.webp",
+    "gisele-yashar": "fan-illustrations/film/fast-five/gisele-yashar.webp",
+    "letty-ortiz": "fan-illustrations/film/fast-and-furious/letty-ortiz.webp",
+    "luke-hobbs": "fan-illustrations/film/fast-five/luke-hobbs.webp",
+    "mia-toretto": "fan-illustrations/film/fast-five/mia-toretto.webp",
+    "owen-shaw": "fan-illustrations/film/fast-and-furious-6/owen-shaw.webp",
+    "riley-hicks": "fan-illustrations/film/fast-and-furious-6/riley-hicks.webp"
+  },
   "film/fast-five": {
     "brian-o-conner": "fan-illustrations/film/fast-five/brian-o-conner.webp",
     "dominic-toretto": "fan-illustrations/film/fast-five/dominic-toretto.webp",
@@ -844,6 +878,15 @@
     "oliver-queenan": "fan-illustrations/film/the-departed/oliver-queenan.webp",
     "sean-dignam": "fan-illustrations/film/the-departed/sean-dignam.webp"
   },
+  "film/the-fast-and-the-furious": {
+    "brian-oconner": "fan-illustrations/film/the-fast-and-the-furious/brian-oconner.webp",
+    "dominic-toretto": "fan-illustrations/film/the-fast-and-the-furious/dominic-toretto.webp",
+    "jesse": "fan-illustrations/film/the-fast-and-the-furious/jesse.webp",
+    "johnny-tran": "fan-illustrations/film/the-fast-and-the-furious/johnny-tran.webp",
+    "letty-ortiz": "fan-illustrations/film/the-fast-and-the-furious/letty-ortiz.webp",
+    "mia-toretto": "fan-illustrations/film/the-fast-and-the-furious/mia-toretto.webp",
+    "vince": "fan-illustrations/film/the-fast-and-the-furious/vince.webp"
+  },
   "film/the-hangover": {
     "alan-garner": "fan-illustrations/film/the-hangover/alan-garner.webp",
     "doug-billings": "fan-illustrations/film/the-hangover/doug-billings.webp",
@@ -872,6 +915,25 @@
     "haymitch-abernathy": "fan-illustrations/film/the-hunger-games/haymitch-abernathy.webp",
     "johanna-mason": "fan-illustrations/film/the-hunger-games-catching-fire/johanna-mason.webp",
     "katniss-everdeen": "fan-illustrations/film/the-hunger-games/katniss-everdeen.webp"
+  },
+  "film/the-hunger-games-mockingjay-part-1": {
+    "alma-coin": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/alma-coin.webp",
+    "effie-trinket": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/effie-trinket.webp",
+    "finnick-odair": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/finnick-odair.webp",
+    "gale-hawthorne": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/gale-hawthorne.webp",
+    "haymitch-abernathy": "fan-illustrations/film/the-hunger-games/haymitch-abernathy.webp",
+    "katniss-everdeen": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/katniss-everdeen.webp",
+    "peeta-mellark": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/peeta-mellark.webp",
+    "plutarch-heavensbee": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/plutarch-heavensbee.webp"
+  },
+  "film/the-hunger-games-mockingjay-part-2": {
+    "alma-coin": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/alma-coin.webp",
+    "coriolanus-snow": "fan-illustrations/film/the-hunger-games/coriolanus-snow.webp",
+    "finnick-odair": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/finnick-odair.webp",
+    "gale-hawthorne": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/gale-hawthorne.webp",
+    "haymitch-abernathy": "fan-illustrations/film/the-hunger-games/haymitch-abernathy.webp",
+    "katniss-everdeen": "fan-illustrations/film/the-hunger-games-mockingjay-part-1/katniss-everdeen.webp",
+    "primrose-everdeen": "fan-illustrations/film/the-hunger-games-mockingjay-part-2/primrose-everdeen.webp"
   },
   "film/the-lord-of-the-rings-the-fellowship-of-the-ring": {
     "frodo-baggins": "fan-illustrations/film/the-lord-of-the-rings-the-return-of-the-king/frodo-baggins.webp",
@@ -1022,6 +1084,14 @@
     "gemma-teller-morrow": "fan-illustrations/television/sons-of-anarchy/gemma-teller-morrow.webp",
     "harry-opie-winston": "fan-illustrations/television/sons-of-anarchy/harry-opie-winston.webp",
     "jackson-jax-teller": "fan-illustrations/television/sons-of-anarchy/jackson-jax-teller.webp"
+  },
+  "television/that-70s-show": {
+    "donna-pinciotti": "fan-illustrations/television/that-70s-show/donna-pinciotti.webp",
+    "eric-forman": "fan-illustrations/television/that-70s-show/eric-forman.webp",
+    "fez": "fan-illustrations/television/that-70s-show/fez.webp",
+    "jackie-burkhart": "fan-illustrations/television/that-70s-show/jackie-burkhart.webp",
+    "michael-kelso": "fan-illustrations/television/that-70s-show/michael-kelso.webp",
+    "steven-hyde": "fan-illustrations/television/that-70s-show/steven-hyde.webp"
   },
   "television/the-big-bang-theory": {
     "amy-bernadette": "fan-illustrations/television/the-big-bang-theory/amy-bernadette.webp",
