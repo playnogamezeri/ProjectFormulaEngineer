@@ -635,12 +635,28 @@
     "yoshimura-kuzen": "fan-illustrations/anime/tokyo-ghoul/yoshimura-kuzen.webp"
   },
   "anime/trigun": {
+    "chapel-the-evergreen": "fan-illustrations/anime/trigun/chapel-the-evergreen.webp",
+    "elendira-the-crimsonnail": "fan-illustrations/anime/trigun/elendira-the-crimsonnail.webp",
     "legato-bluesummers": "fan-illustrations/anime/trigun/legato-bluesummers.webp",
+    "livio-razlo": "fan-illustrations/anime/trigun/livio-razlo.webp",
     "meryl-stryfe": "fan-illustrations/anime/trigun/meryl-stryfe.webp",
+    "millions-knives-nai": "fan-illustrations/anime/trigun/millions-knives-nai.webp",
     "milly-thompson": "fan-illustrations/anime/trigun/milly-thompson.webp",
     "nicholas-d-wolfwood": "fan-illustrations/anime/trigun/nicholas-d-wolfwood.webp",
     "rem-saverem": "fan-illustrations/anime/trigun/rem-saverem.webp",
     "vash-the-stampede": "fan-illustrations/anime/trigun/vash-the-stampede.webp"
+  },
+  "anime/vampire-knight": {
+    "hanabusa-aido": "fan-illustrations/anime/vampire-knight/hanabusa-aido.webp",
+    "ichiru-kiryu": "fan-illustrations/anime/vampire-knight/ichiru-kiryu.webp",
+    "kaien-cross": "fan-illustrations/anime/vampire-knight/kaien-cross.webp",
+    "kaname-kuran": "fan-illustrations/anime/vampire-knight/kaname-kuran.webp",
+    "rido-kuran": "fan-illustrations/anime/vampire-knight/rido-kuran.webp",
+    "sara-shirabuki": "fan-illustrations/anime/vampire-knight/sara-shirabuki.webp",
+    "shizuka-hio": "fan-illustrations/anime/vampire-knight/shizuka-hio.webp",
+    "takuma-ichijo": "fan-illustrations/anime/vampire-knight/takuma-ichijo.webp",
+    "yuki-cross-yuki-kuran": "fan-illustrations/anime/vampire-knight/yuki-cross-yuki-kuran.webp",
+    "zero-kiryu": "fan-illustrations/anime/vampire-knight/zero-kiryu.webp"
   },
   "anime/vinland-saga": {
     "askeladd": "fan-illustrations/anime/vinland-saga/askeladd.webp",
@@ -759,6 +775,16 @@
     "koba": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/koba.webp",
     "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
     "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
+  },
+  "film/elf": {
+    "buddy": "fan-illustrations/film/elf/buddy.webp",
+    "emily-hobbs": "fan-illustrations/film/elf/emily-hobbs.webp",
+    "jovie": "fan-illustrations/film/elf/jovie.webp",
+    "michael-hobbs": "fan-illustrations/film/elf/michael-hobbs.webp",
+    "miles-finch": "fan-illustrations/film/elf/miles-finch.webp",
+    "papa-elf": "fan-illustrations/film/elf/papa-elf.webp",
+    "santa": "fan-illustrations/film/elf/santa.webp",
+    "walter-hobbs": "fan-illustrations/film/elf/walter-hobbs.webp"
   },
   "film/fast-and-furious": {
     "arturo-braga": "fan-illustrations/film/fast-and-furious/arturo-braga.webp",
@@ -1022,6 +1048,14 @@
     "prof-hubert-j-farnsworth": "fan-illustrations/television/futurama/prof-hubert-j-farnsworth.webp",
     "turanga-leela": "fan-illustrations/television/futurama/turanga-leela.webp"
   },
+  "television/glee": {
+    "finn-hudson": "fan-illustrations/television/glee/finn-hudson.webp",
+    "kurt-hummel": "fan-illustrations/television/glee/kurt-hummel.webp",
+    "rachel-berry": "fan-illustrations/television/glee/rachel-berry.webp",
+    "santana-lopez": "fan-illustrations/television/glee/santana-lopez.webp",
+    "sue-sylvester": "fan-illustrations/television/glee/sue-sylvester.webp",
+    "will-schuester": "fan-illustrations/television/glee/will-schuester.webp"
+  },
   "television/house-of-cards": {
     "claire-underwood": "fan-illustrations/television/house-of-cards/claire-underwood.webp",
     "doug-stamper": "fan-illustrations/television/house-of-cards/doug-stamper.webp",
@@ -1052,6 +1086,14 @@
     "lois": "fan-illustrations/television/malcolm-in-the-middle/lois.webp",
     "malcolm": "fan-illustrations/television/malcolm-in-the-middle/malcolm.webp",
     "reese": "fan-illustrations/television/malcolm-in-the-middle/reese.webp"
+  },
+  "television/ozark": {
+    "charlotte-jonah-byrde": "fan-illustrations/television/ozark/charlotte-jonah-byrde.webp",
+    "darlene-snell": "fan-illustrations/television/ozark/darlene-snell.webp",
+    "martin-marty-byrde": "fan-illustrations/television/ozark/martin-marty-byrde.webp",
+    "omar-navarro": "fan-illustrations/television/ozark/omar-navarro.webp",
+    "ruth-langmore": "fan-illustrations/television/ozark/ruth-langmore.webp",
+    "wendy-byrde": "fan-illustrations/television/ozark/wendy-byrde.webp"
   },
   "television/parks-and-recreation": {
     "ann-perkins": "fan-illustrations/television/parks-and-recreation/ann-perkins.webp",

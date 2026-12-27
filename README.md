@@ -275,3 +275,13 @@ These are newly posed, labeled AI-generated fan illustrations. The source pages 
 - [Netflix's House of Cards guide](https://www.netflix.com/title/70178217)
 - [The Big Bang Theory official cast overview](https://www.youtube.com/watch?v=uYoEv_lI6Xw)
 - [Universal's Forgetting Sarah Marshall film guide](https://www.universalpicturesathome.com/movies/forgetting-sarah-marshall)
+
+### Portrait batch: Vampire Knight, Trigun, Elf, Glee, and Ozark
+
+These 34 portraits are labeled, unofficial AI-generated fan illustrations. The sources below are identity and continuity references; no clips, photos, or production stills were copied into the site. The four new Trigun dossiers specifically depict the Trigun Maximum continuity noted on those pages; the previously illustrated 1998 anime dossiers are unchanged. Ozark's combined profile depicts both Byrde siblings.
+
+- [TV Tokyo's Vampire Knight guide](https://www.tv-tokyo.co.jp/contents/vampire-knight/chara/index.html), [Vampire Knight Guilty](https://www.tv-tokyo.co.jp/contents/vampire-knight2/chara/index.html), and [VIZ's Vampire Knight volume 17](https://www.viz.com/manga-books/manga/vampire-knight-volume-17/product/3038/digital)
+- [Dark Horse's Trigun Maximum editions](https://prhcomics.com/book/?isbn=9781506738727) and [related volume](https://prhcomics.com/book/?isbn=9781506738765)
+- [Warner Bros.' Elf trailer](https://www.youtube.com/watch?v=14o38xfHlXc)
+- [Disney+'s Glee listing](https://www.disneyplus.com/browse/entity-4d0efcb0-960f-426b-9b38-2ff50ae4c9ab)
+- [Netflix's Ozark guide](https://www.netflix.com/tudum/articles/ozark-season-4-preview-spoilers) and [Byrde siblings cast interview](https://www.netflix.com/tudum/articles/an-interview-with-ozark-kids-sofia-hublitz-and-skylar-gaertner)
