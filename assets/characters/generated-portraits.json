@@ -634,6 +634,14 @@
     "touka-kirishima": "fan-illustrations/anime/tokyo-ghoul/touka-kirishima.webp",
     "yoshimura-kuzen": "fan-illustrations/anime/tokyo-ghoul/yoshimura-kuzen.webp"
   },
+  "anime/toriko": {
+    "coco": "fan-illustrations/anime/toriko/coco.webp",
+    "komatsu": "fan-illustrations/anime/toriko/komatsu.webp",
+    "starjun": "fan-illustrations/anime/toriko/starjun.webp",
+    "sunny": "fan-illustrations/anime/toriko/sunny.webp",
+    "toriko": "fan-illustrations/anime/toriko/toriko.webp",
+    "zebra": "fan-illustrations/anime/toriko/zebra.webp"
+  },
   "anime/trigun": {
     "chapel-the-evergreen": "fan-illustrations/anime/trigun/chapel-the-evergreen.webp",
     "elendira-the-crimsonnail": "fan-illustrations/anime/trigun/elendira-the-crimsonnail.webp",
@@ -999,6 +1007,14 @@
     "lindsay-tobias-f-nke": "fan-illustrations/television/arrested-development/lindsay-tobias-f-nke.webp",
     "lucille-bluth": "fan-illustrations/television/arrested-development/lucille-bluth.webp",
     "michael-bluth": "fan-illustrations/television/arrested-development/michael-bluth.webp"
+  },
+  "television/bob-s-burgers": {
+    "bob-belcher": "fan-illustrations/television/bob-s-burgers/bob-belcher.webp",
+    "gene-belcher": "fan-illustrations/television/bob-s-burgers/gene-belcher.webp",
+    "linda-belcher": "fan-illustrations/television/bob-s-burgers/linda-belcher.webp",
+    "louise-belcher": "fan-illustrations/television/bob-s-burgers/louise-belcher.webp",
+    "teddy": "fan-illustrations/television/bob-s-burgers/teddy.webp",
+    "tina-belcher": "fan-illustrations/television/bob-s-burgers/tina-belcher.webp"
   },
   "television/breaking-bad": {
     "gustavo-gus-fring": "fan-illustrations/television/breaking-bad/gustavo-gus-fring.webp",
