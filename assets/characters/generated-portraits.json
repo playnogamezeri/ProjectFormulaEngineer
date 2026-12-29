@@ -489,6 +489,16 @@
     "obito-uchiha": "fan-illustrations/anime/naruto/obito-uchiha.webp",
     "orochimaru": "fan-illustrations/anime/naruto/orochimaru.webp"
   },
+  "anime/natsumes-book-of-friends": {
+    "kaname-tanuma": "fan-illustrations/anime/natsumes-book-of-friends/kaname-tanuma.webp",
+    "madara-nyanko-sensei": "fan-illustrations/anime/natsumes-book-of-friends/madara-nyanko-sensei.webp",
+    "reiko-natsume": "fan-illustrations/anime/natsumes-book-of-friends/reiko-natsume.webp",
+    "seiji-matoba": "fan-illustrations/anime/natsumes-book-of-friends/seiji-matoba.webp",
+    "sh-ichi-natori": "fan-illustrations/anime/natsumes-book-of-friends/sh-ichi-natori.webp",
+    "t-ko-shigeru-fujiwara": "fan-illustrations/anime/natsumes-book-of-friends/t-ko-shigeru-fujiwara.webp",
+    "t-ru-taki": "fan-illustrations/anime/natsumes-book-of-friends/t-ru-taki.webp",
+    "takashi-natsume": "fan-illustrations/anime/natsumes-book-of-friends/takashi-natsume.webp"
+  },
   "anime/noblesse": {
     "cadis-etrama-di-raizel-rai": "fan-illustrations/anime/noblesse/cadis-etrama-di-raizel-rai.webp",
     "frankenstein": "fan-illustrations/anime/noblesse/frankenstein.webp",
@@ -597,6 +607,11 @@
     "shinigami-lord-death": "fan-illustrations/anime/soul-eater/shinigami-lord-death.webp",
     "soul-eater-evans": "fan-illustrations/anime/soul-eater/soul-eater-evans.webp",
     "tsubaki-nakatsukasa": "fan-illustrations/anime/soul-eater/tsubaki-nakatsukasa.webp"
+  },
+  "anime/the-god-of-high-school": {
+    "han-daewi": "fan-illustrations/anime/the-god-of-high-school/han-daewi.webp",
+    "jin-mori-sun-wukong-dan-mori": "fan-illustrations/anime/the-god-of-high-school/jin-mori-sun-wukong-dan-mori.webp",
+    "yoo-mira": "fan-illustrations/anime/the-god-of-high-school/yoo-mira.webp"
   },
   "anime/the-prince-of-tennis": {
     "eiji-kikumaru": "fan-illustrations/anime/the-prince-of-tennis/eiji-kikumaru.webp",
@@ -783,6 +798,16 @@
     "koba": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/koba.webp",
     "malcolm": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/malcolm.webp",
     "maurice": "fan-illustrations/film/dawn-of-the-planet-of-the-apes/maurice.webp"
+  },
+  "film/easy-a": {
+    "brandon": "fan-illustrations/film/easy-a/brandon.webp",
+    "marianne-bryant": "fan-illustrations/film/easy-a/marianne-bryant.webp",
+    "micah": "fan-illustrations/film/easy-a/micah.webp",
+    "mr-griffith": "fan-illustrations/film/easy-a/mr-griffith.webp",
+    "mrs-griffith": "fan-illustrations/film/easy-a/mrs-griffith.webp",
+    "olive-penderghast": "fan-illustrations/film/easy-a/olive-penderghast.webp",
+    "rhiannon-abernathy": "fan-illustrations/film/easy-a/rhiannon-abernathy.webp",
+    "todd": "fan-illustrations/film/easy-a/todd.webp"
   },
   "film/elf": {
     "buddy": "fan-illustrations/film/elf/buddy.webp",
@@ -1094,6 +1119,14 @@
     "dennis-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/dennis-reynolds.webp",
     "frank-reynolds": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/frank-reynolds.webp",
     "ronald-mac-mcdonald": "fan-illustrations/television/it-s-always-sunny-in-philadelphia/ronald-mac-mcdonald.webp"
+  },
+  "television/king-of-the-hill": {
+    "bill-dauterive": "fan-illustrations/television/king-of-the-hill/bill-dauterive.webp",
+    "bobby-hill": "fan-illustrations/television/king-of-the-hill/bobby-hill.webp",
+    "dale-gribble": "fan-illustrations/television/king-of-the-hill/dale-gribble.webp",
+    "hank-hill": "fan-illustrations/television/king-of-the-hill/hank-hill.webp",
+    "jeff-boomhauer": "fan-illustrations/television/king-of-the-hill/jeff-boomhauer.webp",
+    "peggy-hill": "fan-illustrations/television/king-of-the-hill/peggy-hill.webp"
   },
   "television/malcolm-in-the-middle": {
     "dewey": "fan-illustrations/television/malcolm-in-the-middle/dewey.webp",
